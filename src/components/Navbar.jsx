@@ -325,6 +325,46 @@ export default function Navbar() {
               </NavLink>
 
               <NavLink
+                to="/offcut"
+                style={({ isActive }) => ({
+                  fontSize: '0.88rem',
+                  fontWeight: 600,
+                  color: isActive ? '#b3121b' : 'var(--color-charcoal)',
+                  position: 'relative',
+                  padding: '6px 12px',
+                  borderRadius: '20px',
+                  backgroundColor: 'rgba(0,0,0,0.04)',
+                  letterSpacing: '0.04em',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '4px'
+                })}
+              >
+                <span>Offcut 3D</span>
+                <span style={{ fontSize: '9px', backgroundColor: '#0b0b0c', color: '#f1efec', padding: '1px 5px', borderRadius: '4px', textTransform: 'uppercase' }}>DROP</span>
+              </NavLink>
+
+              <NavLink
+                to="/try-on"
+                style={({ isActive }) => ({
+                  fontSize: '0.88rem',
+                  fontWeight: 600,
+                  color: isActive ? 'var(--color-terracotta)' : 'var(--color-charcoal)',
+                  position: 'relative',
+                  padding: '6px 12px',
+                  borderRadius: '20px',
+                  backgroundColor: 'rgba(196, 112, 79, 0.08)',
+                  letterSpacing: '0.04em',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '4px'
+                })}
+              >
+                <Sparkles size={13} color="var(--color-terracotta)" />
+                <span>Virtual Try-On</span>
+              </NavLink>
+
+              <NavLink
                 to="/about"
                 style={({ isActive }) => ({
                   fontSize: '0.88rem',
@@ -680,6 +720,40 @@ export default function Navbar() {
                   }}
                 >
                   Customer Favorites
+                </NavLink>
+
+                <NavLink
+                  to="/offcut"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  style={{
+                    fontSize: '1.1rem',
+                    fontWeight: 600,
+                    color: '#b3121b',
+                    padding: '0.5rem 0',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '8px'
+                  }}
+                >
+                  <span>Offcut 3D Clothing Rail</span>
+                  <span style={{ fontSize: '10px', backgroundColor: '#0b0b0c', color: '#f1efec', padding: '2px 6px', borderRadius: '4px' }}>DROP</span>
+                </NavLink>
+
+                <NavLink
+                  to="/try-on"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  style={{
+                    fontSize: '1.1rem',
+                    fontWeight: 600,
+                    color: 'var(--color-terracotta)',
+                    padding: '0.5rem 0',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '8px'
+                  }}
+                >
+                  <Sparkles size={16} />
+                  <span>Maison Virtual Try-On</span>
                 </NavLink>
 
                 <NavLink
