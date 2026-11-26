@@ -325,43 +325,55 @@ export default function Navbar() {
               </NavLink>
 
               <NavLink
-                to="/offcut"
-                style={({ isActive }) => ({
-                  fontSize: '0.88rem',
-                  fontWeight: 600,
-                  color: isActive ? '#b3121b' : 'var(--color-charcoal)',
-                  position: 'relative',
-                  padding: '6px 12px',
-                  borderRadius: '20px',
-                  backgroundColor: 'rgba(0,0,0,0.04)',
-                  letterSpacing: '0.04em',
-                  display: 'flex',
-                  alignItems: 'center',
-                  gap: '4px'
-                })}
-              >
-                <span>Offcut 3D</span>
-                <span style={{ fontSize: '9px', backgroundColor: '#0b0b0c', color: '#f1efec', padding: '1px 5px', borderRadius: '4px', textTransform: 'uppercase' }}>DROP</span>
-              </NavLink>
-
-              <NavLink
-                to="/try-on"
+                to="/atelier"
                 style={({ isActive }) => ({
                   fontSize: '0.88rem',
                   fontWeight: 600,
                   color: isActive ? 'var(--color-terracotta)' : 'var(--color-charcoal)',
                   position: 'relative',
                   padding: '6px 12px',
-                  borderRadius: '20px',
-                  backgroundColor: 'rgba(196, 112, 79, 0.08)',
-                  letterSpacing: '0.04em',
+                  borderRadius: 'var(--radius-full)',
+                  backgroundColor: isActive ? 'var(--color-terracotta-soft)' : 'var(--color-cream-subtle)',
+                  letterSpacing: '0.02em',
                   display: 'flex',
                   alignItems: 'center',
-                  gap: '4px'
+                  gap: '6px'
                 })}
               >
-                <Sparkles size={13} color="var(--color-terracotta)" />
-                <span>Virtual Try-On</span>
+                <span>Atelier Rail</span>
+                <span
+                  style={{
+                    fontSize: '9px',
+                    backgroundColor: 'var(--color-terracotta)',
+                    color: 'var(--color-white)',
+                    padding: '2px 6px',
+                    borderRadius: 'var(--radius-xs)',
+                    textTransform: 'uppercase',
+                    letterSpacing: '0.06em'
+                  }}
+                >
+                  3D
+                </span>
+              </NavLink>
+
+              <NavLink
+                to="/fitting-room"
+                style={({ isActive }) => ({
+                  fontSize: '0.88rem',
+                  fontWeight: 600,
+                  color: isActive ? 'var(--color-sage-dark)' : 'var(--color-charcoal)',
+                  position: 'relative',
+                  padding: '6px 12px',
+                  borderRadius: 'var(--radius-full)',
+                  backgroundColor: 'var(--color-soft-sage-light)',
+                  letterSpacing: '0.02em',
+                  display: 'flex',
+                  alignItems: 'center',
+                  gap: '5px'
+                })}
+              >
+                <Sparkles size={13} style={{ color: 'var(--color-sage-dark)' }} />
+                <span>Fitting Room</span>
               </NavLink>
 
               <NavLink
@@ -723,24 +735,7 @@ export default function Navbar() {
                 </NavLink>
 
                 <NavLink
-                  to="/offcut"
-                  onClick={() => setIsMobileMenuOpen(false)}
-                  style={{
-                    fontSize: '1.1rem',
-                    fontWeight: 600,
-                    color: '#b3121b',
-                    padding: '0.5rem 0',
-                    display: 'flex',
-                    alignItems: 'center',
-                    gap: '8px'
-                  }}
-                >
-                  <span>Offcut 3D Clothing Rail</span>
-                  <span style={{ fontSize: '10px', backgroundColor: '#0b0b0c', color: '#f1efec', padding: '2px 6px', borderRadius: '4px' }}>DROP</span>
-                </NavLink>
-
-                <NavLink
-                  to="/try-on"
+                  to="/atelier"
                   onClick={() => setIsMobileMenuOpen(false)}
                   style={{
                     fontSize: '1.1rem',
@@ -752,8 +747,25 @@ export default function Navbar() {
                     gap: '8px'
                   }}
                 >
+                  <span>The Atelier Rail</span>
+                  <span style={{ fontSize: '10px', backgroundColor: 'var(--color-terracotta)', color: 'var(--color-white)', padding: '2px 7px', borderRadius: 'var(--radius-xs)' }}>3D</span>
+                </NavLink>
+
+                <NavLink
+                  to="/fitting-room"
+                  onClick={() => setIsMobileMenuOpen(false)}
+                  style={{
+                    fontSize: '1.1rem',
+                    fontWeight: 600,
+                    color: 'var(--color-sage-dark)',
+                    padding: '0.5rem 0',
+                    display: 'flex',
+                    alignItems: 'center',
+                    gap: '8px'
+                  }}
+                >
                   <Sparkles size={16} />
-                  <span>Maison Virtual Try-On</span>
+                  <span>Velora Fitting Room</span>
                 </NavLink>
 
                 <NavLink

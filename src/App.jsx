@@ -1,5 +1,5 @@
 import React from 'react';
-import { BrowserRouter, Routes, Route } from 'react-router-dom';
+import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import Navbar from './components/Navbar';
 import Footer from './components/Footer';
 import Toast from './components/Toast';
@@ -25,18 +25,22 @@ import PrivacyPolicy from './pages/PrivacyPolicy';
 import TermsAndConditions from './pages/TermsAndConditions';
 import ReturnPolicy from './pages/ReturnPolicy';
 import NotFound from './pages/NotFound';
-import OffcutPage from './pages/OffcutPage';
-import MaisonEditPage from './pages/MaisonEditPage';
+import AtelierPage from './pages/AtelierPage';
+import FittingRoomPage from './pages/FittingRoomPage';
 
 export default function App() {
   return (
     <BrowserRouter>
       <ScrollToTop />
       <Routes>
-        {/* Fullscreen Interactive Experiences */}
-        <Route path="/offcut" element={<OffcutPage />} />
-        <Route path="/try-on" element={<MaisonEditPage />} />
-        <Route path="/maison-edit" element={<MaisonEditPage />} />
+        {/* Fullscreen Interactive Studio Experiences */}
+        <Route path="/atelier" element={<AtelierPage />} />
+        <Route path="/fitting-room" element={<FittingRoomPage />} />
+
+        {/* Legacy Route Redirects */}
+        <Route path="/offcut" element={<Navigate to="/atelier" replace />} />
+        <Route path="/try-on" element={<Navigate to="/fitting-room" replace />} />
+        <Route path="/maison-edit" element={<Navigate to="/fitting-room" replace />} />
 
         {/* Standard Store Layout */}
         <Route

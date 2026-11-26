@@ -1,9 +1,9 @@
-import React, { useState } from 'react';
+import React from 'react';
 import { Link } from 'react-router-dom';
-import { ArrowRight, Sparkles, Maximize2, Flame } from 'lucide-react';
+import { ArrowRight, Sparkles, Maximize2 } from 'lucide-react';
 import Hero from '../components/Hero';
-import OffcutRail from '../components/OffcutRail';
-import MaisonEdit from '../components/MaisonEdit';
+import AtelierRail from '../components/AtelierRail';
+import FittingRoom from '../components/FittingRoom';
 import CategoryCard from '../components/CategoryCard';
 import ProductCard from '../components/ProductCard';
 import PromoBanner from '../components/PromoBanner';
@@ -15,102 +15,124 @@ import { categories } from '../data/categories';
 import { products } from '../data/products';
 
 export default function Home() {
-  const [heroMode, setHeroMode] = useState('offcut'); // 'offcut' or 'velora'
-
-  // New Arrivals: 8 latest products (or marked isNew)
+  // New Arrivals: 8 latest products
   const newArrivals = products
-    .filter((p) => p.isNew || p.id.endsWith('03') || p.id.endsWith('07'))
+    .filter((p) => p.isNew && p.collection !== 'maison' && p.collection !== 'offcut')
+    .concat(products.filter((p) => p.isNew && (p.collection === 'maison' || p.collection === 'offcut')))
     .slice(0, 8);
 
   // Best Sellers: 8 bestselling products
   const bestSellers = products
-    .filter((p) => p.bestseller)
+    .filter((p) => p.bestseller && p.collection !== 'maison' && p.collection !== 'offcut')
+    .concat(products.filter((p) => p.bestseller && (p.collection === 'maison' || p.collection === 'offcut')))
     .slice(0, 8);
 
   return (
     <div className="home-page">
-      {/* 5.A. Interactive Hero Section with Switcher */}
-      <div style={{ position: 'relative', backgroundColor: heroMode === 'offcut' ? '#0b0b0c' : 'var(--color-cream)' }}>
-        {/* Hero Mode Switcher Bar */}
-        <div
-          style={{
-            position: 'absolute',
-            top: '16px',
-            right: '24px',
-            zIndex: 100,
-            display: 'flex',
-            alignItems: 'center',
-            gap: '8px',
-            backgroundColor: heroMode === 'offcut' ? 'rgba(255,255,255,0.08)' : 'rgba(0,0,0,0.05)',
-            padding: '4px 8px',
-            borderRadius: '30px',
-            backdropFilter: 'blur(10px)',
-            border: heroMode === 'offcut' ? '1px solid rgba(255,255,255,0.15)' : '1px solid rgba(0,0,0,0.08)',
-          }}
-        >
-          <button
-            onClick={() => setHeroMode('offcut')}
-            style={{
-              padding: '6px 14px',
-              borderRadius: '20px',
-              border: 'none',
-              backgroundColor: heroMode === 'offcut' ? '#b3121b' : 'transparent',
-              color: '#ffffff',
-              fontSize: '11px',
-              fontWeight: 600,
-              letterSpacing: '0.04em',
-              cursor: 'pointer',
-              display: 'flex',
-              alignItems: 'center',
-              gap: '4px',
-              transition: 'all 0.2s',
-            }}
-          >
-            <Flame size={12} />
-            <span>Offcut 3D Rail</span>
-          </button>
-          <button
-            onClick={() => setHeroMode('velora')}
-            style={{
-              padding: '6px 14px',
-              borderRadius: '20px',
-              border: 'none',
-              backgroundColor: heroMode === 'velora' ? 'var(--color-charcoal)' : 'transparent',
-              color: heroMode === 'offcut' ? '#8d8a86' : 'var(--color-charcoal)',
-              fontSize: '11px',
-              fontWeight: 600,
-              letterSpacing: '0.04em',
-              cursor: 'pointer',
-              transition: 'all 0.2s',
-            }}
-          >
-            Velora Editorial
-          </button>
-          {heroMode === 'offcut' && (
-            <Link
-              to="/offcut"
-              title="Open full screen"
-              style={{
-                display: 'grid',
-                placeItems: 'center',
-                padding: '4px',
-                color: '#f1efec',
-                opacity: 0.8,
-              }}
-            >
-              <Maximize2 size={13} />
-            </Link>
-          )}
+      {/* 5.A. Editorial Brand Hero */}
+      <Hero />
+
+      {/* 5.A.2. The Atelier Rail Section */}
+      <section
+        id="atelier-rail"
+        style={{
+          backgroundColor: 'var(--color-cream)',
+          borderTop: '1px solid var(--border-subtle)',
+          paddingTop: '4rem',
+          paddingBottom: '3.5rem',
+        }}
+      >
+        <div className="container">
+          <div className="section-header" style={{ marginBottom: '2.25rem' }}>
+            <span className="section-label">THE ATELIER RAIL</span>
+            <h2 className="section-title">Tactile Knits & Heavy Jersey</h2>
+            <p className="section-subtitle">
+              Slide along the rail · take a piece down to see it close.
+            </p>
+          </div>
         </div>
 
-        {heroMode === 'offcut' ? (
-          <div style={{ position: 'relative' }}>
-            <OffcutRail />
-          </div>
-        ) : (
-          <Hero />
-        )}
-      </div>
+        <div
+          style={{
+            maxWidth: '1440px',
+            margin: '0 auto',
+            borderRadius: 'var(--radius-lg)',
+            overflow: 'hidden',
+            boxShadow: 'var(--shadow-md)',
+            border: '1px solid var(--border-subtle)',
+          }}
+        >
+          <AtelierRail />
+        </div>
+
+        <div className="container" style={{ textAlign: 'center', marginTop: '2rem' }}>
+          <Link to="/atelier" className="btn btn-secondary">
+            <span>Open Full-Screen Atelier Rail</span>
+            <Maximize2 size={14} />
+          </Link>
+        </div>
+      </section>
+
+      {/* Connected Experience Storyline */}
+      <section
+        style={{
+          backgroundColor: 'var(--color-soft-sage-light)',
+          borderTop: '1px solid var(--border-subtle)',
+          borderBottom: '1px solid var(--border-subtle)',
+          padding: '1.6rem 0',
+        }}
+      >
+        <div
+          className="container"
+          style={{
+            display: 'flex',
+            alignItems: 'center',
+            justifyContent: 'center',
+            flexWrap: 'wrap',
+            gap: '1rem 1.75rem',
+            textAlign: 'center',
+          }}
+        >
+          <a
+            href="#atelier-rail"
+            style={{
+              fontFamily: 'var(--font-serif)',
+              fontStyle: 'italic',
+              fontSize: '1.08rem',
+              color: 'var(--color-charcoal)',
+              textDecoration: 'none',
+            }}
+          >
+            01. Pick from the rail
+          </a>
+          <span style={{ color: 'var(--color-terracotta)', fontWeight: 600 }}>→</span>
+          <a
+            href="#fitting-room"
+            style={{
+              fontFamily: 'var(--font-serif)',
+              fontStyle: 'italic',
+              fontSize: '1.08rem',
+              color: 'var(--color-charcoal)',
+              textDecoration: 'none',
+            }}
+          >
+            02. Try it in the fitting room
+          </a>
+          <span style={{ color: 'var(--color-terracotta)', fontWeight: 600 }}>→</span>
+          <Link
+            to="/cart"
+            style={{
+              fontFamily: 'var(--font-serif)',
+              fontStyle: 'italic',
+              fontSize: '1.08rem',
+              color: 'var(--color-charcoal)',
+              textDecoration: 'none',
+            }}
+          >
+            03. Add the look to your bag
+          </Link>
+        </div>
+      </section>
 
       {/* 5.B. Shop by Category */}
       <section className="section-padding" style={{ backgroundColor: 'var(--color-cream-light)' }}>
@@ -198,50 +220,66 @@ export default function Home() {
       {/* 5.D. Promotional Banner */}
       <PromoBanner />
 
-      {/* 5.D.2. Maison Edit Virtual Try-On Studio */}
-      <section style={{ backgroundColor: '#efede9', padding: '4rem 0 3rem', borderTop: '1px solid #e4e1dc', borderBottom: '1px solid #e4e1dc' }}>
-        <div className="container" style={{ marginBottom: '2rem' }}>
-          <div style={{ display: 'flex', alignItems: 'flex-end', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem' }}>
+      {/* 5.D.2. The Velora Fitting Room */}
+      <section
+        id="fitting-room"
+        style={{
+          backgroundColor: 'var(--color-cream-subtle)',
+          padding: '4.5rem 0 3.5rem',
+          borderTop: '1px solid var(--border-subtle)',
+          borderBottom: '1px solid var(--border-subtle)',
+        }}
+      >
+        <div className="container" style={{ marginBottom: '2.25rem' }}>
+          <div
+            style={{
+              display: 'flex',
+              alignItems: 'flex-end',
+              justifyContent: 'space-between',
+              flexWrap: 'wrap',
+              gap: '1.25rem',
+            }}
+          >
             <div>
-              <div style={{ display: 'flex', alignItems: 'center', gap: '6px', marginBottom: '0.4rem' }}>
-                <Sparkles size={14} color="#b3121b" />
-                <span style={{ fontSize: '0.75rem', fontWeight: 700, letterSpacing: '0.14em', textTransform: 'uppercase', color: '#b3121b' }}>
-                  INTERACTIVE TRY-ON LAB
-                </span>
-              </div>
-              <h2 style={{ fontFamily: '"Bodoni Moda", "Playfair Display", serif', fontSize: 'clamp(1.8rem, 3vw, 2.6rem)', fontWeight: 600, color: '#151515', margin: '0 0 0.5rem' }}>
-                Maison Edit — Build Your Look
+              <span
+                className="section-label"
+                style={{ display: 'inline-flex', alignItems: 'center', gap: '6px' }}
+              >
+                <Sparkles size={13} />
+                <span>THE FITTING ROOM</span>
+              </span>
+              <h2 className="section-title" style={{ marginBottom: '0.5rem' }}>
+                Style Pieces Together
               </h2>
-              <p style={{ fontSize: '0.95rem', color: '#5e5c58', maxWidth: '620px', margin: 0, lineHeight: 1.5 }}>
-                Mix 81 outfit combinations live on our photoreal 360° turntable. Drag to rotate, test styling scores with an AI stylist, and add full looks directly to your cart.
+              <p className="section-subtitle" style={{ maxWidth: '620px', margin: 0 }}>
+                Pair tops, skirts, footwear, and leather bags on the turntable. Turn the look to
+                check proportions, review your fit notes, and add every piece straight to your bag.
               </p>
             </div>
 
             <Link
-              to="/try-on"
-              style={{
-                display: 'inline-flex',
-                alignItems: 'center',
-                gap: '8px',
-                padding: '10px 20px',
-                borderRadius: '30px',
-                backgroundColor: '#151515',
-                color: '#ffffff',
-                fontSize: '0.85rem',
-                fontWeight: 600,
-                textDecoration: 'none',
-                letterSpacing: '0.04em',
-              }}
+              to="/fitting-room"
+              className="btn btn-dark"
+              style={{ borderRadius: 'var(--radius-full)' }}
             >
-              <span>Full Screen Studio</span>
+              <span>Full-Screen Fitting Room</span>
               <Maximize2 size={14} />
             </Link>
           </div>
         </div>
 
-        {/* Embedded Interactive Virtual Try-On */}
-        <div style={{ maxWidth: '1440px', margin: '0 auto', boxShadow: '0 12px 40px rgba(0,0,0,0.06)', borderRadius: '20px', overflow: 'hidden' }}>
-          <MaisonEdit />
+        {/* Embedded Fitting Room */}
+        <div
+          style={{
+            maxWidth: '1440px',
+            margin: '0 auto',
+            boxShadow: 'var(--shadow-lg)',
+            borderRadius: 'var(--radius-lg)',
+            border: '1px solid var(--border-subtle)',
+            overflow: 'hidden',
+          }}
+        >
+          <FittingRoom />
         </div>
       </section>
 

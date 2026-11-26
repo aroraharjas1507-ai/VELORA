@@ -19,6 +19,7 @@ import {
   Info
 } from 'lucide-react';
 import ProductCard from '../components/ProductCard';
+import ProductMedia from '../components/ProductMedia';
 import { products } from '../data/products';
 import { useCartStore } from '../store/cartStore';
 import { useWishlistStore } from '../store/wishlistStore';
@@ -209,14 +210,11 @@ export default function ProductDetails() {
                 marginBottom: '1rem'
               }}
             >
-              <img
-                src={galleryImages[selectedImageIndex]}
+              <ProductMedia
+                product={product}
+                imageIndex={selectedImageIndex}
                 alt={product.name}
-                style={{
-                  width: '100%',
-                  height: '100%',
-                  objectFit: 'cover'
-                }}
+                style={{ width: '100%', height: '100%', objectFit: 'cover' }}
               />
 
               {/* Badges on Gallery */}
@@ -564,11 +562,41 @@ export default function ProductDetails() {
                 width: '100%',
                 padding: '0.95rem 1.5rem',
                 fontSize: '0.95rem',
-                marginBottom: '2rem'
+                marginBottom: product.collection ? '0.85rem' : '2rem'
               }}
             >
               Buy Now with 1-Click Checkout →
             </button>
+
+            {product.collection === 'offcut' && (
+              <Link
+                to={`/atelier?item=${product.offcutIndex ?? 0}`}
+                className="btn btn-terracotta"
+                style={{
+                  width: '100%',
+                  marginBottom: '2rem',
+                }}
+              >
+                See it on the Atelier Rail →
+              </Link>
+            )}
+
+            {product.collection === 'maison' && (
+              <Link
+                to={`/fitting-room?wear=${product.maisonKey ?? ''}`}
+                className="btn btn-secondary"
+                style={{
+                  width: '100%',
+                  backgroundColor: 'var(--color-soft-sage-light)',
+                  borderColor: 'var(--color-sage-dark)',
+                  color: 'var(--color-charcoal)',
+                  marginBottom: '2rem',
+                }}
+              >
+                <Sparkles size={16} />
+                Try This Piece in the Fitting Room →
+              </Link>
+            )}
 
             {/* PIN Code Delivery Checker Box */}
             <div

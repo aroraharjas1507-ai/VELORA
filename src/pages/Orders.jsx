@@ -13,14 +13,16 @@ import { useAuthStore } from '../store/authStore';
 import { useCartStore } from '../store/cartStore';
 import { toast } from '../store/toastStore';
 import { formatPrice } from '../utils/formatPrice';
+import { products } from '../data/products';
+import ProductMedia from '../components/ProductMedia';
 
 export default function Orders() {
   const { orders } = useAuthStore();
   const addToCart = useCartStore((state) => state.addToCart);
 
   const handleReorder = (item) => {
-    // Reconstruct minimal product object
-    const p = {
+    const matched = products.find((prod) => prod.id === item.id);
+    const p = matched || {
       id: item.id,
       name: item.name,
       price: item.price,
@@ -174,17 +176,27 @@ export default function Orders() {
                           }}
                         >
                           <div style={{ display: 'flex', alignItems: 'center', gap: '14px' }}>
-                            <img
-                              src={item.image}
-                              alt={item.name}
+                            <div
                               style={{
                                 width: '56px',
                                 height: '68px',
                                 borderRadius: '8px',
-                                objectFit: 'cover',
-                                backgroundColor: '#F3EFE7'
+                                overflow: 'hidden',
+                                backgroundColor: '#F3EFE7',
+                                flexShrink: 0
                               }}
-                            />
+                            >
+                              <ProductMedia
+                                product={
+                                  products.find((prod) => prod.id === item.id) || {
+                                    id: item.id,
+                                    name: item.name,
+                                    image: item.image
+                                  }
+                                }
+                                alt={item.name}
+                              />
+                            </div>
                             <div>
                               <h4 style={{ fontSize: '0.94rem', fontWeight: 600, marginBottom: '2px' }}>
                                 {item.name}

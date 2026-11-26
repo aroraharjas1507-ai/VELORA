@@ -4,6 +4,7 @@ import { motion, AnimatePresence } from 'framer-motion';
 import { Search, X, ArrowRight, Sparkles } from 'lucide-react';
 import { products } from '../data/products';
 import { formatPrice } from '../utils/formatPrice';
+import ProductMedia from './ProductMedia';
 
 export default function SearchBar({ isOpen, onClose }) {
   const [searchTerm, setSearchTerm] = useState('');
@@ -258,18 +259,18 @@ export default function SearchBar({ isOpen, onClose }) {
                           e.currentTarget.style.borderColor = 'transparent';
                         }}
                       >
-                        <img
-                          src={product.images[0]}
-                          alt={product.name}
+                        <div
                           style={{
                             width: '48px',
                             height: '56px',
-                            objectFit: 'cover',
                             borderRadius: '6px',
                             backgroundColor: '#EAE6DF',
+                            overflow: 'hidden',
                             flexShrink: 0
                           }}
-                        />
+                        >
+                          <ProductMedia product={product} alt={product.name} />
+                        </div>
                         <div style={{ flex: 1, minWidth: 0 }}>
                           <span
                             style={{

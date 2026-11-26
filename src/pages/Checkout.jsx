@@ -15,6 +15,7 @@ import { useCartStore } from '../store/cartStore';
 import { useAuthStore } from '../store/authStore';
 import { toast } from '../store/toastStore';
 import { formatPrice } from '../utils/formatPrice';
+import ProductMedia from '../components/ProductMedia';
 
 export default function Checkout() {
   const navigate = useNavigate();
@@ -745,17 +746,18 @@ export default function Checkout() {
                         borderBottom: '1px solid var(--border-subtle)'
                       }}
                     >
-                      <img
-                        src={item.product.images?.[0] || item.product.image}
-                        alt={item.product.name}
+                      <div
                         style={{
                           width: '46px',
                           height: '56px',
                           borderRadius: '6px',
-                          objectFit: 'cover',
-                          backgroundColor: '#F3EFE7'
+                          overflow: 'hidden',
+                          backgroundColor: '#F3EFE7',
+                          flexShrink: 0
                         }}
-                      />
+                      >
+                        <ProductMedia product={item.product} alt={item.product.name} />
+                      </div>
                       <div style={{ flex: 1, minWidth: 0 }}>
                         <h4
                           style={{

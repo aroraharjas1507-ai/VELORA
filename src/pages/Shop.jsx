@@ -27,7 +27,7 @@ export default function Shop() {
   const [selectedCategory, setSelectedCategory] = useState(initialCategory);
   const [selectedSubcategory, setSelectedSubcategory] = useState('all');
   const [searchQuery, setSearchQuery] = useState(initialSearch);
-  const [priceRange, setPriceRange] = useState([0, 16000]);
+  const [priceRange, setPriceRange] = useState([0, 45000]);
   const [minRating, setMinRating] = useState(0);
   const [inStockOnly, setInStockOnly] = useState(false);
   const [onSaleOnly, setOnSaleOnly] = useState(initialFilter === 'sale');
@@ -74,7 +74,7 @@ export default function Shop() {
     setSelectedCategory('all');
     setSelectedSubcategory('all');
     setSearchQuery('');
-    setPriceRange([0, 16000]);
+    setPriceRange([0, 45000]);
     setMinRating(0);
     setInStockOnly(false);
     setOnSaleOnly(false);
@@ -88,7 +88,7 @@ export default function Shop() {
     if (selectedCategory !== 'all') count++;
     if (selectedSubcategory !== 'all') count++;
     if (searchQuery.trim()) count++;
-    if (priceRange[0] > 0 || priceRange[1] < 16000) count++;
+    if (priceRange[0] > 0 || priceRange[1] < 45000) count++;
     if (minRating > 0) count++;
     if (inStockOnly) count++;
     if (onSaleOnly) count++;
@@ -527,7 +527,7 @@ export default function Shop() {
               <input
                 type="range"
                 min="500"
-                max="16000"
+                max="45000"
                 step="500"
                 value={priceRange[1]}
                 onChange={(e) => setPriceRange([priceRange[0], Number(e.target.value)])}
@@ -547,7 +547,7 @@ export default function Shop() {
                 }}
               >
                 <span>₹500</span>
-                <span>₹16,000</span>
+                <span>₹45,000</span>
               </div>
             </div>
 
@@ -565,10 +565,10 @@ export default function Shop() {
               </span>
               <div style={{ display: 'flex', flexDirection: 'column', gap: '6px' }}>
                 {[
-                  { label: 'Under ₹1,000', range: [0, 1000] },
-                  { label: '₹1,000 – ₹3,000', range: [1000, 3000] },
-                  { label: '₹3,000 – ₹6,000', range: [3000, 6000] },
-                  { label: 'Above ₹6,000', range: [6000, 16000] }
+                  { label: 'Under ₹1,500', range: [0, 1500] },
+                  { label: '₹1,500 – ₹4,000', range: [1500, 4000] },
+                  { label: '₹4,000 – ₹10,000', range: [4000, 10000] },
+                  { label: 'Above ₹10,000', range: [10000, 45000] }
                 ].map((preset) => {
                   const isActive =
                     priceRange[0] === preset.range[0] && priceRange[1] === preset.range[1];
@@ -799,7 +799,7 @@ export default function Shop() {
                 <input
                   type="range"
                   min="500"
-                  max="16000"
+                  max="45000"
                   step="500"
                   value={priceRange[1]}
                   onChange={(e) => setPriceRange([priceRange[0], Number(e.target.value)])}

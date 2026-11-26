@@ -16,6 +16,7 @@ import {
 import { useCartStore } from '../store/cartStore';
 import { toast } from '../store/toastStore';
 import { formatPrice } from '../utils/formatPrice';
+import ProductMedia from '../components/ProductMedia';
 
 export default function Cart() {
   const navigate = useNavigate();
@@ -306,11 +307,7 @@ export default function Cart() {
                           display: 'block'
                         }}
                       >
-                        <img
-                          src={img}
-                          alt={p.name}
-                          style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-                        />
+                        <ProductMedia product={p} alt={p.name} />
                       </Link>
 
                       {/* Product Info */}

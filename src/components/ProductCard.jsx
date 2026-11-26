@@ -7,11 +7,11 @@ import { useWishlistStore } from '../store/wishlistStore';
 import { toast } from '../store/toastStore';
 import { formatPrice } from '../utils/formatPrice';
 import { calculateDiscount } from '../utils/calculateDiscount';
+import ProductMedia from './ProductMedia';
 
 export default function ProductCard({ product, showQuickAdd = true }) {
   const [isHovered, setIsHovered] = useState(false);
   const [isAdding, setIsAdding] = useState(false);
-  const [imageError, setImageError] = useState(false);
 
   const navigate = useNavigate();
   const addToCart = useCartStore((state) => state.addToCart);
@@ -19,8 +19,6 @@ export default function ProductCard({ product, showQuickAdd = true }) {
   const isWishlisted = useWishlistStore((state) => state.isWishlisted(product.id));
 
   const discountPercent = calculateDiscount(product.price, product.originalPrice);
-  const primaryImage = product.images?.[0] || product.image;
-  const secondaryImage = product.images?.[1] || primaryImage;
 
   const handleWishlistClick = (e) => {
     e.preventDefault();
@@ -85,21 +83,9 @@ export default function ProductCard({ product, showQuickAdd = true }) {
           overflow: 'hidden'
         }}
       >
-        <img
-          src={imageError ? fallbackPlaceholder : isHovered ? secondaryImage : primaryImage}
-          alt={product.name}
-          onError={() => setImageError(true)}
-          style={{
-            position: 'absolute',
-            inset: 0,
-            width: '100%',
-            height: '100%',
-            objectFit: 'cover',
-            transition: 'transform 0.6s cubic-bezier(0.16, 1, 0.3, 1)',
-            transform: isHovered ? 'scale(1.06)' : 'scale(1)'
-          }}
-          loading="lazy"
-        />
+        <div style={{ position: 'absolute', inset: 0 }}>
+          <ProductMedia product={product} alt={product.name} hovered={isHovered} />
+        </div>
 
         {/* Badges Overlay (Top-Left) */}
         <div
@@ -113,6 +99,30 @@ export default function ProductCard({ product, showQuickAdd = true }) {
             zIndex: 2
           }}
         >
+          {product.collection === 'offcut' && (
+            <span
+              className="badge"
+              style={{
+                backgroundColor: 'var(--color-terracotta)',
+                color: 'var(--color-white)',
+                fontSize: '0.64rem',
+              }}
+            >
+              Atelier Drop
+            </span>
+          )}
+          {product.collection === 'maison' && (
+            <span
+              className="badge"
+              style={{
+                backgroundColor: 'var(--color-charcoal)',
+                color: 'var(--color-cream)',
+                fontSize: '0.64rem',
+              }}
+            >
+              Fitting Room
+            </span>
+          )}
           {product.bestseller && (
             <span
               style={{

@@ -73,1786 +73,1038 @@ export const products = [
       "Origin": "Ethically spun in Coimbatore"
     },
     "tags": [
-      "Tee",
-      "Minimal",
-      "Essentials",
-      "Bestseller"
+      "Cotton",
+      "Basics",
+      "Heavyweight",
+      "Everyday"
     ]
   },
   {
     "id": "fsh-03",
-    "name": "Double-Breasted Italian Cotton Trench Coat",
-    "slug": "double-breasted-italian-cotton-trench-coat",
+    "name": "Tiered Linen Midi Wrap Dress",
+    "slug": "tiered-linen-midi-wrap-dress",
     "category": "fashion",
     "categoryName": "Fashion",
-    "subcategory": "Jackets",
-    "description": "A contemporary reimagining of the heritage trench coat. Tailored in water-repellent dense Italian cotton gabardine, featuring a fluid storm flap, horn buttons, and an oversized self-tie belt.",
+    "subcategory": "Dresses",
+    "description": "Effortless femininity meets organic texture. This tiered midi dress features an adjustable inner wrap tie, flattering V-neckline, gentle gathered tiers, and functional hidden inseam pockets.",
     "details": [
-      "Water-repellent 100% Italian cotton gabardine (380 GSM)",
-      "Classic storm flap with raglan sleeves",
-      "Detachable waist belt with brass hardware",
-      "Deep welt pockets and interior ticket pocket"
+      "100% pure organic yarn-dyed linen",
+      "Deep functional side-seam pockets",
+      "Adjustable internal waist ties for customized fit",
+      "French seamed throughout for longevity"
     ],
-    "price": 8499,
-    "originalPrice": 10999,
-    "rating": 4.9,
-    "reviewCount": 68,
+    "price": 3899,
+    "originalPrice": 5299,
+    "rating": 4.7,
+    "reviewCount": 88,
     "images": [
-      "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 8,
-    "featured": true,
+    "featured": false,
     "bestseller": false,
     "isNew": true,
     "specifications": {
-      "Material": "100% Italian Cotton Gabardine",
-      "Lining": "Cupro / Viscose Blend",
-      "Closure": "Double-breasted buffalo horn buttons",
-      "Length": "Calf Length (118 cm)"
+      "Material": "100% Linen",
+      "Length": "Midi (46 inches from shoulder)",
+      "Sleeves": "Elbow-length puff with elastic cuff",
+      "Lining": "Unlined, opaque weave"
     },
     "tags": [
-      "Trench",
-      "Outerwear",
-      "Tailored",
-      "Luxury"
+      "Linen",
+      "Dresses",
+      "Summer",
+      "New"
     ]
   },
   {
     "id": "fsh-04",
-    "name": "Pleated Straight-Leg Wool Trousers",
-    "slug": "pleated-straight-leg-wool-trousers",
+    "name": "Japanese Selvedge Denim Straight Jeans",
+    "slug": "japanese-selvedge-denim-straight-jeans",
     "category": "fashion",
     "categoryName": "Fashion",
-    "subcategory": "Jeans",
-    "description": "Tailored with subtle double forward pleats and a relaxed straight leg. Spun from lightweight high-twist tropical wool that drapes fluidly while resisting creases through all-day wear.",
+    "subcategory": "Jeans & Trousers",
+    "description": "Woven on vintage shuttle looms using 13.5 oz ring-spun cotton. Cut in a classic straight leg with a mid-rise, red selvedge ID at the outseam, and custom antiqued copper shanks.",
     "details": [
-      "100% Super 110s tropical wool",
-      "Curved waistband with internal curtain and belt loops",
-      "Slanted side pockets and button-through back pockets",
-      "Unfinished hems ready for custom tailoring"
+      "13.5 oz Kurabo Japanese raw-rinse selvedge denim",
+      "Classic red ticker selvedge line",
+      "Button fly with solid brass shanks",
+      "Vegetable-tanned natural leather back patch"
     ],
-    "price": 4299,
-    "originalPrice": 5499,
-    "rating": 4.7,
-    "reviewCount": 89,
+    "price": 4499,
+    "originalPrice": 5999,
+    "rating": 4.8,
+    "reviewCount": 76,
     "images": [
-      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1517445312882-bc9910d016b7?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 15,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Material": "100% Tropical Virgin Wool",
-      "Rise": "Mid-to-High Rise",
-      "Fit": "Relaxed Straight Leg",
-      "Care": "Dry clean only"
-    },
-    "tags": [
-      "Trousers",
-      "Tailored",
-      "Wool",
-      "Formal"
-    ]
-  },
-  {
-    "id": "fsh-05",
-    "name": "Cashmere-Blend Ribbed Mock-Neck Sweater",
-    "slug": "cashmere-blend-ribbed-mock-neck-sweater",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Knitwear",
-    "description": "A featherlight yet deeply warm knit combining Grade-A Mongolian cashmere with extrafine Australian merino wool. Knit in an all-over micro fisherman rib with raglan shoulders.",
-    "details": [
-      "70% Extrafine Merino Wool, 30% Grade-A Mongolian Cashmere",
-      "Seamless 3D knit technology for zero interior chafing",
-      "Soft mock-neck collar that never constricts",
-      "Naturally temperature-regulating and pill-resistant"
-    ],
-    "price": 4999,
-    "originalPrice": 6499,
-    "rating": 4.9,
-    "reviewCount": 114,
-    "images": [
-      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1608256246200-53e635b5b65f?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1542272604-780c96856592?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 12,
-    "featured": true,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Composition": "70% Merino, 30% Cashmere",
-      "Gauge": "7-Gauge Medium Knit",
-      "Fit": "Regular Relaxed",
-      "Care": "Hand wash cold or dry clean"
-    },
-    "tags": [
-      "Cashmere",
-      "Knitwear",
-      "Winter",
-      "Luxury"
-    ]
-  },
-  {
-    "id": "fsh-06",
-    "name": "Selvedge Denim Trucker Jacket",
-    "slug": "selvedge-denim-trucker-jacket",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Jackets",
-    "description": "Cut from 13.5 oz Japanese Kurabo shuttle-loom selvedge denim in an authentic one-wash dark indigo finish. Built with copper donut buttons, knife pleats, and custom shank details.",
-    "details": [
-      "13.5 oz Kurabo Mills Japanese selvedge denim",
-      "Classic Type II workwear detailing with double chest flap pockets",
-      "Solid antique copper hardware",
-      "Red selvedge ticker visible on interior placket"
-    ],
-    "price": 5299,
-    "originalPrice": 6999,
-    "rating": 4.8,
-    "reviewCount": 95,
-    "images": [
-      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 9,
     "featured": false,
     "bestseller": true,
     "isNew": false,
     "specifications": {
-      "Denim Weight": "13.5 oz Raw/One-Wash",
-      "Loom": "Vintage Shuttle Loom",
-      "Hardware": "Custom Copper Shanks",
-      "Origin": "Milled in Okayama, Japan"
+      "Denim Weight": "13.5 oz",
+      "Rise": "Mid Rise (11.25\")",
+      "Leg Opening": "16.5\" Straight",
+      "Hardware": "Antique brass rivets"
     },
     "tags": [
       "Denim",
       "Selvedge",
-      "Jacket",
-      "Heritage"
+      "Jeans"
+    ]
+  },
+  {
+    "id": "fsh-05",
+    "name": "Brushed Wool Chore Overshirt Jacket",
+    "slug": "brushed-wool-chore-overshirt-jacket",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Jackets & Knitwear",
+    "description": "An heirloom outerwear layer made from recycled wool blend with a soft brushed texture. Features three utility patch pockets, interior chest pocket, and horn-effect buttons.",
+    "details": [
+      "65% Recycled Wool, 30% Polyamide, 5% Cashmere",
+      "Dense 380 GSM thermal warmth",
+      "Three exterior utilitarian patch pockets",
+      "Lined sleeves for smooth layering"
+    ],
+    "price": 5299,
+    "originalPrice": 6999,
+    "rating": 4.9,
+    "reviewCount": 94,
+    "images": [
+      "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 6,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Material": "Brushed Wool Blend",
+      "Fit": "Oversized Boxy Chore",
+      "Pockets": "4 Pockets total",
+      "Care": "Dry clean only"
+    },
+    "tags": [
+      "Wool",
+      "Outerwear",
+      "Layering",
+      "Warm"
+    ]
+  },
+  {
+    "id": "fsh-06",
+    "name": "Minimalist Low-Top Suede Leather Sneakers",
+    "slug": "minimalist-low-top-suede-leather-sneakers",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Footwear",
+    "description": "Clean-lined sneakers handcrafted from Italian calf suede and smooth nappa leather. Built with a stitched Margom rubber cupsole and cushioned memory foam insole for cloud-like comfort.",
+    "details": [
+      "Full grain Italian suede upper",
+      "Calfskin leather lining for breathability",
+      "Natural vulcanized rubber sole, stitched 360 degrees",
+      "Includes waxed cotton tonal laces"
+    ],
+    "price": 4999,
+    "originalPrice": 6499,
+    "rating": 4.8,
+    "reviewCount": 168,
+    "images": [
+      "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 10,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Upper": "Italian Calf Suede",
+      "Sole": "Margom Rubber Cupsole",
+      "Insole": "Removable leather-lined OrthoLite",
+      "Handmade": "Handcrafted in Portugal"
+    },
+    "tags": [
+      "Footwear",
+      "Sneakers",
+      "Leather",
+      "Minimal"
     ]
   },
   {
     "id": "fsh-07",
-    "name": "Tiered Linen-Silk Halter Midi Dress",
-    "slug": "tiered-linen-silk-halter-midi-dress",
+    "name": "Organic Cotton Oxford Cloth Button-Down",
+    "slug": "organic-cotton-oxford-cloth-button-down",
     "category": "fashion",
     "categoryName": "Fashion",
-    "subcategory": "Dresses",
-    "description": "An ethereal summer silhouette spun from a whisper-light blend of organic linen and mulberry silk. Featuring delicate neckline ruching, a soft self-tie halter back, and gentle tiered flare.",
+    "subcategory": "Shirts",
+    "description": "The quintessential OCBD shirt woven from 100% GOTS-certified organic cotton. Cut with an unlined button-down collar with a generous roll and a classic box pleat for mobility.",
     "details": [
-      "65% Organic Linen, 35% Mulberry Silk",
-      "Fully lined in breathable organic cotton voile",
-      "Deep side pockets seamlessly integrated into side seams",
-      "Graceful midi length falling just below the knee"
+      "Heavyweight 200 GSM organic Oxford weave",
+      "Soft 3-inch collar points with natural s-curve roll",
+      "Single rounded chest pocket",
+      "Single needle tailored construction"
     ],
-    "price": 5899,
-    "originalPrice": 7499,
-    "rating": 4.9,
-    "reviewCount": 76,
+    "price": 2499,
+    "originalPrice": 3299,
+    "rating": 4.6,
+    "reviewCount": 65,
     "images": [
-      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1496747611176-843222e1e57c?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 18,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Material": "100% Organic Cotton",
+      "Weave": "Traditional Royal Oxford",
+      "Fit": "Tailored Regular",
+      "Collar": "3\" Button Down Roll"
+    },
+    "tags": [
+      "Oxford",
+      "Workwear",
+      "Organic",
+      "Basics"
+    ]
+  },
+  {
+    "id": "bty-01",
+    "name": "Botanical Barrier Restoration Facial Oil",
+    "slug": "botanical-barrier-restoration-facial-oil",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Skincare",
+    "description": "A lipid-replenishing elixir blending cold-pressed prickly pear seed, squalane, and blue tansy. Calms redness, strengthens delicate moisture barriers, and leaves a velvet luminous glow without stickiness.",
+    "details": [
+      "Pure cold-pressed squalane & Moroccan prickly pear seed",
+      "Soothing blue tansy & chamomile essential oil",
+      "100% plant-derived, non-comedogenic formula",
+      "Housed in UV-protective frosted amber glass"
+    ],
+    "price": 1899,
+    "originalPrice": 2499,
+    "rating": 4.9,
+    "reviewCount": 220,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597359-58d042655074?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 22,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Volume": "30ml / 1.0 fl oz",
+      "Skin Type": "Dry, Sensitive, Compromised",
+      "Aroma": "Subtle herbaceous chamomile & wild honey",
+      "Formulation": "100% Waterless Cold-Pressed Oil"
+    },
+    "tags": [
+      "Skincare",
+      "Clean Beauty",
+      "Glow",
+      "Bestseller"
+    ]
+  },
+  {
+    "id": "bty-02",
+    "name": "Santal & Hinoki Artisanal Eau de Parfum",
+    "slug": "santal-hinoki-artisanal-eau-de-parfum",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Perfumes",
+    "description": "An evocative olfactory portrait of mist-shrouded temple groves. Opening with cardamon and crisp cedar needles, melting into smoky Japanese hinoki wood, creamy Mysore sandalwood, and warm amber resin.",
+    "details": [
+      "22% fragrance concentration (Eau de Parfum)",
+      "Natural sandalwood, cardamon, and cypress oils",
+      "Unisex, meditative woodsy profile",
+      "Custom heavy glass bottle with magnetic zamak cap"
+    ],
+    "price": 3499,
+    "originalPrice": 4499,
+    "rating": 4.8,
+    "reviewCount": 145,
+    "images": [
+      "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1523293182086-7651a899d37f?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 11,
     "featured": true,
     "bestseller": false,
     "isNew": true,
     "specifications": {
-      "Material": "65% Linen, 35% Mulberry Silk",
-      "Lining": "100% Cotton Voile",
-      "Closure": "Hidden back zip with hook-and-eye",
-      "Silhouette": "Tiered A-Line Midi"
+      "Size": "50ml / 1.7 fl oz",
+      "Concentration": "Eau de Parfum (22%)",
+      "Top Notes": "Green Cardamom, Bergamot Peel",
+      "Heart Notes": "Hinoki Cypress, Papyrus",
+      "Base Notes": "Mysore Sandalwood, Cashmere Wood, Golden Amber"
     },
     "tags": [
-      "Dress",
-      "Silk",
-      "Linen",
-      "Summer",
-      "Party"
-    ]
-  },
-  {
-    "id": "fsh-08",
-    "name": "Unstructured Wool Flannel Blazer",
-    "slug": "unstructured-wool-flannel-blazer",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Jackets",
-    "description": "A relaxed modern blazer tailored with natural soft shoulders and a half-canvas construction. Spun from soft Italian wool flannel that balances tailored elegance with effortless ease.",
-    "details": [
-      "100% Italian Wool Flannel",
-      "Soft unstructured shoulder padding",
-      "Patch pockets and notched lapel",
-      "Real horn buttons with working cuff buttons"
-    ],
-    "price": 7499,
-    "originalPrice": 9499,
-    "rating": 4.8,
-    "reviewCount": 54,
-    "images": [
-      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 7,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Material": "100% Italian Wool",
-      "Fit": "Tailored Relaxed",
-      "Lining": "Partial Bemberg Cupro",
-      "Care": "Dry clean only"
-    },
-    "tags": [
-      "Blazer",
-      "Tailoring",
-      "Wool",
-      "Smart Casual"
-    ]
-  },
-  {
-    "id": "fsh-09",
-    "name": "Vintage Distressed Leather Biker Jacket",
-    "slug": "vintage-distressed-leather-biker-jacket",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Jackets",
-    "description": "Supple full-grain lambskin leather hand-rubbed for a lived-in patina. Features asymmetrical zip closure, heavy antique silver hardware, and quilted satin lining.",
-    "details": [
-      "100% Full-grain Lambskin Leather",
-      "Heavyweight YKK antique silver zippers",
-      "Snap-down lapels and zippered gussets",
-      "Interior chest pocket"
-    ],
-    "price": 12499,
-    "originalPrice": 15999,
-    "rating": 4.9,
-    "reviewCount": 42,
-    "images": [
-      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 5,
-    "featured": true,
-    "bestseller": false,
-    "isNew": false,
-    "specifications": {
-      "Leather": "100% Full-Grain Lambskin",
-      "Hardware": "Antique Nickel Finished Brass",
-      "Lining": "Quilted Cupro",
-      "Care": "Specialist leather clean"
-    },
-    "tags": [
-      "Leather",
-      "Jacket",
-      "Biker",
-      "Luxury"
-    ]
-  },
-  {
-    "id": "fsh-10",
-    "name": "Chunky Knit Merino Cardigan",
-    "slug": "chunky-knit-merino-cardigan",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Knitwear",
-    "description": "An oversized statement cardigan hand-knitted from thick 5-ply Peruvian merino wool. Fastened with genuine tortoiseshell effect buttons and styled with deep patch pockets.",
-    "details": [
-      "100% Extra-soft Peruvian Merino Wool",
-      "5-ply heavy gauge fisherman rib",
-      "Dropped shoulders with cozy rib cuffs",
-      "Two generous front patch pockets"
-    ],
-    "price": 4499,
-    "originalPrice": 5999,
-    "rating": 4.7,
-    "reviewCount": 88,
-    "images": [
-      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1584273143981-41c073dfe8f8?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 14,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Composition": "100% Merino Wool",
-      "Knit": "Heavy Gauge 5-Ply",
-      "Fit": "Oversized",
-      "Care": "Hand wash cold flat dry"
-    },
-    "tags": [
-      "Cardigan",
-      "Knitwear",
-      "Merino",
-      "Cozy"
-    ]
-  },
-  {
-    "id": "fsh-11",
-    "name": "Pleated A-Line Satin Skirt",
-    "slug": "pleated-a-line-satin-skirt",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Dresses",
-    "description": "Sunburst accordion pleats catch the light on this fluid heavy-crepe satin skirt. Designed with an elasticated interior waist for comfort and effortless movement.",
-    "details": [
-      "Heavy silk-touch satin crepe",
-      "Permanent sunburst heat-set pleats",
-      "Clean concealed side zipper",
-      "Mid-calf midi length with fluid drape"
-    ],
-    "price": 3299,
-    "originalPrice": 4299,
-    "rating": 4.8,
-    "reviewCount": 63,
-    "images": [
-      "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 16,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Material": "100% Heavy Satin Crepe",
-      "Length": "82 cm Midi",
-      "Care": "Dry clean or cold hand wash"
-    },
-    "tags": [
-      "Skirt",
-      "Satin",
-      "Pleats",
-      "Elegant"
-    ]
-  },
-  {
-    "id": "fsh-12",
-    "name": "Crisp Poplin Oversized Studio Shirt",
-    "slug": "crisp-poplin-oversized-studio-shirt",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Shirts",
-    "description": "Woven from compact 80s two-ply organic cotton poplin for a sharp architectural silhouette. Features an exaggerated pointed collar, elongated cuffs, and curved hem.",
-    "details": [
-      "100% Organic Two-Ply Cotton Poplin",
-      "Clean french seams throughout",
-      "Mother of pearl buttons",
-      "Back inverted box pleat for generous drape"
-    ],
-    "price": 2499,
-    "originalPrice": 3299,
-    "rating": 4.8,
-    "reviewCount": 175,
-    "images": [
-      "https://images.unsplash.com/photo-1603252109303-a151d84b7012?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 22,
-    "featured": true,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Material": "80s 2-Ply Organic Cotton",
-      "Fit": "Oversized Boyfriend Fit",
-      "Care": "Machine wash 40°C warm iron"
-    },
-    "tags": [
-      "Poplin",
-      "Shirt",
-      "Studio",
-      "Minimal"
-    ]
-  },
-  {
-    "id": "fsh-13",
-    "name": "Wide-Leg Selvedge Indigo Denim Jeans",
-    "slug": "wide-leg-selvedge-indigo-denim-jeans",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Jeans",
-    "description": "High-waisted wide-leg jeans cut from 12.5 oz non-stretch organic cotton denim. Features subtle whiskering, copper rivets, and a clean wide hem that stacks cleanly over sneakers or boots.",
-    "details": [
-      "100% Organic Rigid Cotton Denim (12.5 oz)",
-      "High-rise silhouette with straight wide leg",
-      "Button fly with branded brass hardware",
-      "Reinforced bartack pocket stitching"
-    ],
-    "price": 3899,
-    "originalPrice": 4999,
-    "rating": 4.7,
-    "reviewCount": 94,
-    "images": [
-      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 18,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Fabric": "100% Organic Cotton",
-      "Rise": "11.5\" High Rise",
-      "Inseam": "32\"",
-      "Wash": "Vintage Deep Indigo Rinse"
-    },
-    "tags": [
-      "Denim",
-      "Jeans",
-      "Wide Leg",
-      "Organic"
-    ]
-  },
-  {
-    "id": "fsh-14",
-    "name": "Relaxed Heavyweight Loopback Hoodie",
-    "slug": "relaxed-heavyweight-loopback-hoodie",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "T-Shirts",
-    "description": "Crafted from dense 450 GSM French loopback terry cotton. Features double-layered hood without drawstrings for clean aesthetics, ribbed side gussets, and kangaroo pocket.",
-    "details": [
-      "450 GSM Heavy French Terry Cotton",
-      "Garment dyed with low-impact pigment",
-      "Ribbed side panels for unrestricted ease",
-      "Preshrunk fabric to hold dimensions"
-    ],
-    "price": 2999,
-    "originalPrice": 3999,
-    "rating": 4.9,
-    "reviewCount": 210,
-    "images": [
-      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 25,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Fabric": "100% Combed Cotton 450 GSM",
-      "Fit": "Relaxed Boxy Drop Shoulder",
-      "Care": "Machine wash cold inside out"
-    },
-    "tags": [
-      "Hoodie",
-      "Streetwear",
-      "Heavyweight",
-      "Fleece"
-    ]
-  },
-  {
-    "id": "fsh-15",
-    "name": "Belted Linen Utility Shorts",
-    "slug": "belted-linen-utility-shorts",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Jeans",
-    "description": "A warm-weather essential cut from breathable medium-weight linen twill. Designed with deep front fatigue pockets, an integrated webbing belt, and a relaxed 7-inch inseam.",
-    "details": [
-      "100% Pure Flax Linen Twill",
-      "Integrated quick-release clip belt",
-      "Large front utility patch pockets",
-      "Elasticated rear waistband for dynamic comfort"
-    ],
-    "price": 2199,
-    "originalPrice": 2899,
-    "rating": 4.6,
-    "reviewCount": 71,
-    "images": [
-      "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1562157873-818bc0726f68?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 20,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Material": "100% Linen (210 GSM)",
-      "Inseam": "7 inches",
-      "Care": "Machine wash cold tumble dry low"
-    },
-    "tags": [
-      "Shorts",
-      "Linen",
-      "Utility",
-      "Summer"
-    ]
-  },
-  {
-    "id": "fsh-16",
-    "name": "Silk Bias-Cut Slip Evening Dress",
-    "slug": "silk-bias-cut-slip-evening-dress",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Dresses",
-    "description": "Cut on the true bias from 22-momme heavy silk charmeuse that skims the curves before falling into a subtle pool hem. Features adjustable delicate rouleau straps.",
-    "details": [
-      "100% Grade 6A Mulberry Silk (22 Momme)",
-      "True bias cut for natural stretch and drape",
-      "Adjustable spaghetti shoulder straps",
-      "Subtle cowl neckline"
-    ],
-    "price": 6999,
-    "originalPrice": 8999,
-    "rating": 4.9,
-    "reviewCount": 52,
-    "images": [
-      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 8,
-    "featured": true,
-    "bestseller": false,
-    "isNew": false,
-    "specifications": {
-      "Material": "100% Mulberry Silk",
-      "Weave": "22 Momme Charmeuse",
-      "Length": "Maxi (135 cm)",
-      "Care": "Hand wash cold with silk detergent"
-    },
-    "tags": [
-      "Silk",
-      "Dress",
-      "Slip",
-      "Evening",
-      "Luxury"
-    ]
-  },
-  {
-    "id": "fsh-17",
-    "name": "Handwoven Cashmere Wrap Scarf",
-    "slug": "handwoven-cashmere-wrap-scarf",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Knitwear",
-    "description": "Artisanal oversized scarf hand-spun on traditional wooden looms in Ladakh from pure Himalayan cashmere. Cloud-soft, lightweight, and finished with delicate eyelash fringes.",
-    "details": [
-      "100% Pure Himalayan Cashmere",
-      "Hand-loomed by generational master weavers",
-      "Generous 200cm x 75cm oversized dimensions",
-      "Natural untreated heather grey fibers"
-    ],
-    "price": 4999,
-    "originalPrice": 6599,
-    "rating": 4.9,
-    "reviewCount": 83,
-    "images": [
-      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 12,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Origin": "Ladakh, Himalayas",
-      "Dimensions": "200 x 75 cm",
-      "Weight": "180g Ultra-fine",
-      "Care": "Dry clean only"
-    },
-    "tags": [
-      "Cashmere",
-      "Scarf",
-      "Handmade",
-      "Winter"
-    ]
-  },
-  {
-    "id": "fsh-18",
-    "name": "Minimalist Chunky Leather Loafers",
-    "slug": "minimalist-chunky-leather-loafers",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "Handcrafted in Portugal from smooth box calf leather, set on a lightweight EVA lug sole. Features clean penny keeper strap, leather welt, and cushioned arch support.",
-    "details": [
-      "100% Smooth Box Calf Leather upper",
-      "Ultralight blown EVA lug outsole",
-      "Calfskin lining and cushioned leather footbed",
-      "Goodyear welted construction"
-    ],
-    "price": 6499,
-    "originalPrice": 8499,
-    "rating": 4.8,
-    "reviewCount": 97,
-    "images": [
-      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 10,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Upper": "Calf Leather",
-      "Sole": "Lightweight Lug EVA",
-      "Heel Height": "35 mm",
-      "Origin": "Handcrafted in Porto"
-    },
-    "tags": [
-      "Footwear",
-      "Loafers",
-      "Leather",
-      "Minimal"
-    ]
-  },
-  {
-    "id": "bty-01",
-    "name": "Phyto-Retinol Bakuchiol Youth Elixir",
-    "slug": "phyto-retinol-bakuchiol-youth-elixir",
-    "category": "beauty",
-    "categoryName": "Beauty",
-    "subcategory": "Skincare",
-    "description": "A biomimetic facial oil formulated with 2% pure Ayurvedic bakuchiol, cold-pressed rosehip seed oil, and squalane. Delivers all the cellular renewal and collagen synthesis of retinol without irritation.",
-    "details": [
-      "2% Pure clinical-grade Bakuchiol extract",
-      "Cold-pressed organic Chilean rosehip seed oil rich in pro-vitamin A",
-      "Sugarcane-derived Squalane for rapid barrier absorption",
-      "100% Vegan, non-comedogenic, and fragrance-free"
-    ],
-    "price": 2199,
-    "originalPrice": 2899,
-    "rating": 4.9,
-    "reviewCount": 218,
-    "images": [
-      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1608248597359-57754eb27a76?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 22,
-    "featured": true,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Size": "30 ml / 1.0 fl. oz",
-      "Skin Type": "All skin types, including sensitive",
-      "Key Actives": "Bakuchiol 2%, Rosehip, Squalane",
-      "Packaging": "UV-protective violet glass bottle with dropper"
-    },
-    "tags": [
-      "Bakuchiol",
-      "Anti-Aging",
-      "Serum",
-      "Clean Beauty",
-      "Bestseller"
-    ]
-  },
-  {
-    "id": "bty-02",
-    "name": "Ceramide Moisture Barrier Restoring Cream",
-    "slug": "ceramide-moisture-barrier-restoring-cream",
-    "category": "beauty",
-    "categoryName": "Beauty",
-    "subcategory": "Skincare",
-    "description": "A comforting velvet moisturizer packed with 5 essential skin-identical ceramides, colloidal oat extract, and madecassoside to repair compromised skin barriers and lock in hydration for 48 hours.",
-    "details": [
-      "5 Biomimetic Ceramides (EOP, NP, AP, AS, NS) in optimal 3:1:1 lipid ratio",
-      "Centella Asiatica (Madecassoside) to soothe redness",
-      "Deeply hydrating micro-hyaluronic acid molecules",
-      "Cruelty-free, paraben-free, dermatologist tested"
-    ],
-    "price": 1899,
-    "originalPrice": 2499,
-    "rating": 4.8,
-    "reviewCount": 176,
-    "images": [
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1567928805192-7ff4c281c70e?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 31,
-    "featured": true,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Size": "50 ml / 1.7 oz",
-      "Texture": "Rich Whipped Cream",
-      "Key Actives": "5 Ceramides, Colloidal Oat, Centella",
-      "Finish": "Velvet matte non-greasy finish"
-    },
-    "tags": [
-      "Ceramides",
-      "Moisturizer",
-      "Barrier Repair",
-      "Sensitive Skin"
-    ]
-  },
-  {
-    "id": "bty-03",
-    "name": "Santal & Cardamom Botanical Eau de Parfum",
-    "slug": "santal-cardamom-botanical-eau-de-parfum",
-    "category": "beauty",
-    "categoryName": "Beauty",
-    "subcategory": "Perfumes",
-    "description": "An evocative olfactory narrative blending creamy Mysore sandalwood, freshly crushed green cardamom, and warm atlas cedarwood. Formulated in organic sugarcane alcohol without synthetic phthalates.",
-    "details": [
-      "Top: Green Cardamom, Bergamot, Pink Peppercorn",
-      "Heart: Orris Butter, White Amber, Papyrus",
-      "Base: Sustainably sourced Mysore Sandalwood, Cedarwood, Vetiver",
-      "20% Eau de Parfum concentration with 10+ hour sillage"
-    ],
-    "price": 3899,
-    "originalPrice": 4899,
-    "rating": 4.9,
-    "reviewCount": 94,
-    "images": [
-      "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1615397349754-cfa2066a298e?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 16,
-    "featured": true,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Volume": "50 ml / 1.7 fl. oz",
-      "Type": "Eau de Parfum (20% essential oil)",
-      "Nose": "Artisanal Grasse blend",
-      "Bottle": "Heavy Italian fluted glass with magnetic wooden cap"
-    },
-    "tags": [
-      "Perfume",
-      "Sandalwood",
       "Fragrance",
+      "Sandalwood",
       "Artisanal",
       "Luxury"
     ]
   },
   {
-    "id": "bty-04",
-    "name": "French Kaolin Clay & Rose Detoxifying Mask",
-    "slug": "french-kaolin-clay-rose-detoxifying-mask",
+    "id": "bty-03",
+    "name": "Silk Peptide Overnight Moisture Mask",
+    "slug": "silk-peptide-overnight-moisture-mask",
     "category": "beauty",
     "categoryName": "Beauty",
     "subcategory": "Skincare",
-    "description": "A gentle non-stripping purifying clay mask that draws impurities from congested pores while infusing trace minerals and damask rose petal water for calm, glowing skin.",
+    "description": "A deeply quenching gel-cream mask infused with bio-fermented silk peptides, triple molecular hyaluronic acid, and niacinamide. Awaken with plump, rested, and deeply hydrated skin.",
     "details": [
-      "Pink French Kaolin Clay",
-      "Damask Rose Flower Hydrosol",
-      "Niacinamide (Vitamin B3) 3% for visible pore refinement",
-      "Never dries to a crackling stiffness"
+      "Triple molecular weight hyaluronic acid",
+      "Bio-identical hydrolyzed silk peptides",
+      "Formulated without synthetic silicones or parabens",
+      "Dermatologically tested for hyper-sensitive skin"
     ],
-    "price": 1499,
-    "originalPrice": 1999,
+    "price": 1599,
+    "originalPrice": 2199,
     "rating": 4.7,
-    "reviewCount": 128,
+    "reviewCount": 98,
     "images": [
-      "https://images.unsplash.com/photo-1567928805192-7ff4c281c70e?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 24,
-    "featured": false,
-    "bestseller": false,
-    "isNew": false,
-    "specifications": {
-      "Size": "100g / 3.5 oz",
-      "Form": "Cream Clay",
-      "Application": "Leave on 10-12 mins, rinse with warm water"
-    },
-    "tags": [
-      "Clay Mask",
-      "Detox",
-      "Pores",
-      "Clean Beauty"
-    ]
-  },
-  {
-    "id": "bty-05",
-    "name": "Cold-Pressed Golden Jojoba & Marula Facial Oil",
-    "slug": "cold-pressed-golden-jojoba-marula-facial-oil",
-    "category": "beauty",
-    "categoryName": "Beauty",
-    "subcategory": "Skincare",
-    "description": "Unrefined virgin golden jojoba seed oil blended with wild-harvested Namibian marula oil. Rich in essential omega 6 & 9 fatty acids and natural antioxidants that seal in deep moisture.",
-    "details": [
-      "100% First cold-pressed unrefined oils",
-      "Non-comedogenic with human sebum compatibility",
-      "Infused with antioxidant vitamin E tocopherols",
-      "Quickly absorbed with zero greasy film"
-    ],
-    "price": 1799,
-    "originalPrice": 2299,
-    "rating": 4.8,
-    "reviewCount": 164,
-    "images": [
-      "https://images.unsplash.com/photo-1608248597359-57754eb27a76?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 19,
     "featured": false,
     "bestseller": true,
     "isNew": false,
     "specifications": {
-      "Size": "50 ml / 1.7 fl. oz",
-      "Ingredients": "Simmondsia Chinensis Oil, Sclerocarya Birrea Oil",
-      "Origin": "Sustainably farmed"
+      "Volume": "75ml / 2.5 fl oz",
+      "Texture": "Cushiony sleeping gel",
+      "Hero Actives": "5% Niacinamide + 2% Peptides",
+      "Packaging": "Recyclable aluminum tube"
     },
     "tags": [
-      "Facial Oil",
-      "Jojoba",
-      "Marula",
+      "Moisturizer",
+      "Peptides",
       "Hydration"
     ]
   },
   {
-    "id": "bty-06",
-    "name": "Gentle pH-Balanced Rice Milk Cleanser",
-    "slug": "gentle-ph-balanced-rice-milk-cleanser",
-    "category": "beauty",
-    "categoryName": "Beauty",
-    "subcategory": "Skincare",
-    "description": "A comforting milky jelly cleanser formulated at skin’s natural pH 5.5. Blended with fermented rice bran water, oat amino acids, and soothing green tea extract to lift dirt without barrier damage.",
-    "details": [
-      "Fermented Organic Rice Water & Oat Milk",
-      "Gentle coconut-derived surfactant blend",
-      "Sulfate-free, soap-free, non-stripping",
-      "Removes light makeup and sunscreen completely"
-    ],
-    "price": 1299,
-    "originalPrice": 1699,
-    "rating": 4.9,
-    "reviewCount": 205,
-    "images": [
-      "https://images.unsplash.com/photo-1556228722-d0b5de73171c?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1556227702-d1e4e7b5c232?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 35,
-    "featured": true,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Volume": "150 ml / 5.1 fl. oz",
-      "pH Level": "5.2 - 5.6",
-      "Skin Feel": "Soft, supple, zero tightness"
-    },
-    "tags": [
-      "Cleanser",
-      "Rice Water",
-      "Gentle",
-      "Sensitive"
-    ]
-  },
-  {
-    "id": "bty-07",
-    "name": "15% Vitamin C + Ferulic Acid Radiance Drops",
-    "slug": "15-percent-vitamin-c-ferulic-acid-radiance-drops",
-    "category": "beauty",
-    "categoryName": "Beauty",
-    "subcategory": "Skincare",
-    "description": "A stabilized, potent daytime antioxidant serum combining 15% pure L-Ascorbic Acid with 1% Ferulic Acid and Vitamin E. Fades dark spots, evens hyperpigmentation, and shields skin from environmental stressors.",
-    "details": [
-      "15% Pharmaceutical L-Ascorbic Acid",
-      "1% Plant Ferulic Acid stabilizer",
-      "Clinically proven brightening within 4 weeks",
-      "Amber bottle with nitrogen-flushed seal for freshness"
-    ],
-    "price": 2699,
-    "originalPrice": 3499,
-    "rating": 4.8,
-    "reviewCount": 147,
-    "images": [
-      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 18,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Volume": "30 ml",
-      "Potency": "15% Vitamin C",
-      "Usage": "Apply 4-5 drops every morning before moisturizer"
-    },
-    "tags": [
-      "Vitamin C",
-      "Brightening",
-      "Serum",
-      "Glow"
-    ]
-  },
-  {
-    "id": "bty-08",
-    "name": "Handcrafted Wooden Boar Bristle Hair Brush",
-    "slug": "handcrafted-wooden-boar-bristle-hair-brush",
+    "id": "bty-04",
+    "name": "Rose Quartz Sculpting Gua Sha & Roller Set",
+    "slug": "rose-quartz-sculpting-gua-sha-roller-set",
     "category": "beauty",
     "categoryName": "Beauty",
     "subcategory": "Beauty Tools",
-    "description": "Carved from sustainable beechwood with premium natural boar bristles and rounded nylon quill tips. Gently distributes scalp oils from root to tip for high-shine, frizz-free locks.",
+    "description": "Hand-carved from grade-A natural Madagascar rose quartz stone. Designed according to traditional lymphatic drainage principles to depuff the eye contour, release jaw tension, and enhance facial radiance.",
     "details": [
-      "Solid oiled European beechwood handle",
-      "Dual-bristle system for gentle detangling and shine polishing",
-      "Pneumatic natural rubber cushion for scalp comfort",
-      "Ergonomic handle designed for lasting grip"
+      "100% Authentic solid rose quartz gemstone",
+      "Reinforced zinc alloy frame with squeak-free bearings",
+      "Includes ergonomic scalloped gua sha stone",
+      "Comes with vegan suede protective pouch"
     ],
-    "price": 1699,
-    "originalPrice": 2299,
-    "rating": 4.7,
-    "reviewCount": 92,
+    "price": 1299,
+    "originalPrice": 1899,
+    "rating": 4.8,
+    "reviewCount": 187,
     "images": [
-      "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1590159763121-7c9ff3121efd?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 22,
+    "stock": 35,
     "featured": false,
     "bestseller": false,
     "isNew": false,
     "specifications": {
-      "Wood": "European FSC Beechwood",
-      "Bristles": "Natural Boar + Ball-tip Nylon",
-      "Dimensions": "22 cm length"
+      "Stone": "Natural Madagascar Rose Quartz",
+      "Includes": "Dual-ended Roller + Comb-edge Gua Sha",
+      "Packaging": "Keepsake embossed linen box",
+      "Maintenance": "Rinse with mild soap & cool water"
     },
     "tags": [
-      "Haircare",
-      "Brush",
-      "Natural",
-      "Boar Bristle"
+      "Gua Sha",
+      "Self-Care",
+      "Tools"
     ]
   },
   {
-    "id": "bty-09",
-    "name": "Overnight Peptide Lip Butter & Sleeping Balm",
-    "slug": "overnight-peptide-lip-butter-sleeping-balm",
+    "id": "bty-05",
+    "name": "Amla & Rosemary Scalp Revitalizing Oil",
+    "slug": "amla-rosemary-scalp-revitalizing-oil",
     "category": "beauty",
     "categoryName": "Beauty",
-    "subcategory": "Skincare",
-    "description": "An intensive leave-on lip treatment infused with tri-peptides, murumuru butter, and sea buckthorn berry oil. Plumps, softens dry flakes, and replenishes moisture overnight.",
+    "subcategory": "Haircare",
+    "description": "A nutrient-dense Ayurvedic hair therapy powered by cold-pressed amla fruit extract, wild rosemary leaf oil, and golden bhringraj. Stimulates hair follicles and leaves locks lustrous and nourished.",
     "details": [
-      "Maxi-Lip Tri-peptide complex for visible volume",
-      "Amazonian Murumuru & Shea butter blend",
-      "Delicate natural Madagascar vanilla bean scent",
-      "Includes silicone applicator wand"
+      "Traditional Ayurvedic slow herb-infusion method",
+      "Wild rosemary essential oil for follicular micro-circulation",
+      "Lightweight sesame and jojoba carrier oil base",
+      "Precision dropper cap for easy scalp application"
     ],
     "price": 999,
     "originalPrice": 1399,
     "rating": 4.9,
-    "reviewCount": 284,
+    "reviewCount": 260,
     "images": [
-      "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1631729371254-42c2892f0167?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1608248597359-58d042655074?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1535585209827-a15fcdbc4c2d?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 40,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Volume": "100ml / 3.4 fl oz",
+      "Key Herbs": "Amla, Rosemary, Bhringraj, Brahmi",
+      "Suitability": "All hair textures & colored hair",
+      "Free from": "Mineral oil, silicones, synthetic fragrance"
+    },
+    "tags": [
+      "Hair Oil",
+      "Ayurveda",
+      "Natural",
+      "Under 999"
+    ]
+  },
+  {
+    "id": "bty-06",
+    "name": "Mineral Tinted Daily Serum SPF 50",
+    "slug": "mineral-tinted-daily-serum-spf-50",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Makeup",
+    "description": "A revolutionary featherlight sunscreen serum combining 12% non-nano zinc oxide with sheer adaptive mineral pigment. Shields against UVA/UVB, blue light, and environmental oxidants.",
+    "details": [
+      "Broad spectrum SPF 50 PA++++ protection",
+      "100% Non-nano zinc oxide mineral shield",
+      "Infused with antioxidant green tea and ectoin",
+      "Dewy velvet finish with zero white cast"
+    ],
+    "price": 1499,
+    "originalPrice": 1999,
+    "rating": 4.6,
+    "reviewCount": 110,
+    "images": [
+      "https://images.unsplash.com/photo-1556228722-d0b71f98bc9c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 16,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Volume": "40ml / 1.35 fl oz",
+      "SPF Rating": "SPF 50 PA++++",
+      "Finish": "Hydrating velvet dewy",
+      "Reef Safe": "Yes, 100% reef-friendly"
+    },
+    "tags": [
+      "Sunscreen",
+      "Makeup",
+      "SPF 50"
+    ]
+  },
+  {
+    "id": "bty-07",
+    "name": "Handcrafted Sandalwood Wide-Tooth Detangler Comb",
+    "slug": "handcrafted-sandalwood-wide-tooth-detangler-comb",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Beauty Tools",
+    "description": "Carved from fragrant green sandalwood heartwood. Hand-polished seamless teeth glide effortlessly through wet or dry hair without snagging, static, or damaging delicate cuticles.",
+    "details": [
+      "Single-piece solid natural green sandalwood",
+      "Naturally scented with relaxing sandalwood essential oils",
+      "Anti-static and gentler on wet strands than plastic",
+      "Develops a deep emerald patina over time"
+    ],
+    "price": 599,
+    "originalPrice": 899,
+    "rating": 4.9,
+    "reviewCount": 78,
+    "images": [
+      "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 25,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Material": "100% Green Sandalwood",
+      "Dimensions": "18cm x 5.2cm x 1cm",
+      "Tooth Spacing": "5mm Wide Detangling Gap",
+      "Included": "Organic linen pouch"
+    },
+    "tags": [
+      "Haircare",
+      "Comb",
+      "Eco-friendly",
+      "Under 999"
+    ]
+  },
+  {
+    "id": "elec-01",
+    "name": "Studio Master Wireless ANC Headphones",
+    "slug": "studio-master-wireless-anc-headphones",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Headphones",
+    "description": "Engineered for discerning listeners who value acoustic fidelity and serene design. Featuring custom 40mm bio-cellulose dynamic drivers, hybrid active noise cancellation, and supple lambskin memory foam ear cushions.",
+    "details": [
+      "Custom 40mm tuned bio-cellulose diaphragms",
+      "Hybrid active noise cancellation with transparency mode",
+      "Up to 45 hours playtime on single charge (USB-C quick charge)",
+      "Constructed with anodized brushed aluminum and memory foam"
+    ],
+    "price": 11999,
+    "originalPrice": 15999,
+    "rating": 4.9,
+    "reviewCount": 310,
+    "images": [
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1546435770-a3e426bf472b?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1484704849700-f032a568e944?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 9,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Bluetooth": "5.3 with LDAC, AAC, aptX HD",
+      "Battery Life": "45h (ANC on) / 60h (ANC off)",
+      "Weight": "265g",
+      "Warranty": "2 Years Replacement Guarantee"
+    },
+    "tags": [
+      "Audio",
+      "Headphones",
+      "ANC",
+      "Bestseller"
+    ]
+  },
+  {
+    "id": "elec-02",
+    "name": "Walnut & Linen Acoustic Bluetooth Speaker",
+    "slug": "walnut-linen-acoustic-bluetooth-speaker",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Speakers",
+    "description": "A bespoke home speaker combining mid-century warmth with room-filling spatial acoustic engineering. Enclosed in real American walnut veneer with an acoustic wool-blend grill cloth.",
+    "details": [
+      "Dual 2.5-inch neodymium drivers + passive downward bass radiator",
+      "Solid CNC-machined brass rotary volume dial with analog feel",
+      "Bluetooth 5.2 + 3.5mm auxiliary & optical input",
+      "Built-in 20-hour rechargeable lithium-ion battery"
+    ],
+    "price": 6499,
+    "originalPrice": 8499,
+    "rating": 4.8,
+    "reviewCount": 122,
+    "images": [
+      "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 15,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Output Power": "35W RMS Peak 50W",
+      "Frequency Response": "45 Hz – 20,000 Hz",
+      "Dimensions": "22 x 13 x 9 cm",
+      "Cabinet": "Acoustic-grade MDF with Walnut veneer"
+    },
+    "tags": [
+      "Speaker",
+      "Wood",
+      "Home Audio",
+      "New"
+    ]
+  },
+  {
+    "id": "elec-03",
+    "name": "Horizon Minimal Amoled Smart Watch",
+    "slug": "horizon-minimal-amoled-smart-watch",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Smart Watches",
+    "description": "Designed for people who want wellness tracking without the distraction of a smartphone on the wrist. Ultra-slim 8.9mm stainless steel case, vibrant 1.4\" AMOLED always-on display, and 10-day battery life.",
+    "details": [
+      "Curved 1.4\" sapphire crystal AMOLED display (450 PPI)",
+      "Continuous heart rate, SpO2, sleep stages & stress monitoring",
+      "5 ATM water resistance (safe for open swimming)",
+      "Includes interchangeable Italian leather and Milanese mesh straps"
+    ],
+    "price": 8999,
+    "originalPrice": 12499,
+    "rating": 4.7,
+    "reviewCount": 194,
+    "images": [
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1508685096489-7aacd43bd3b1?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 7,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Case Material": "316L Surgical Stainless Steel",
+      "Display": "1.43\" AMOLED (466x466 px)",
+      "Battery Life": "10-12 Days Normal Usage",
+      "Compatibility": "iOS & Android companion app"
+    },
+    "tags": [
+      "Smartwatch",
+      "Fitness",
+      "Minimal",
+      "Wearable"
+    ]
+  },
+  {
+    "id": "elec-04",
+    "name": "Sandstone MagSafe 3-in-1 Fast Wireless Stand",
+    "slug": "sandstone-magsafe-3-in-1-fast-wireless-stand",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Accessories",
+    "description": "A sculptural bedside charging sculpture coated in tactile stone-composite resin. Fast-charges your iPhone (15W MagSafe), Apple Watch, and AirPods simultaneously with a single braided cable.",
+    "details": [
+      "Official 15W MagSafe magnetic alignment for iPhones",
+      "Dedicated Apple Watch fast charging puck",
+      "Weighted 420g anti-slip base with hidden cable channel",
+      "Includes 30W GaN wall adapter and braided 1.5m cable"
+    ],
+    "price": 3499,
+    "originalPrice": 4999,
+    "rating": 4.8,
+    "reviewCount": 88,
+    "images": [
+      "https://images.unsplash.com/photo-1622445262464-84b1456045b6?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1586105251261-72a756497a11?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 20,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Output": "15W Phone + 5W Watch + 5W Earbuds",
+      "Finish": "Textured Mineral Sandstone",
+      "Input": "USB-C Power Delivery 3.0",
+      "Safety": "FOD (Foreign Object Detection) & Temp control"
+    },
+    "tags": [
+      "Wireless Charger",
+      "MagSafe",
+      "Desk"
+    ]
+  },
+  {
+    "id": "elec-05",
+    "name": "Minimal Mechanical Numpad & Volume Knob",
+    "slug": "minimal-mechanical-numpad-volume-knob",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Desk Tech",
+    "description": "Hot-swappable tactile numpad crafted with a solid CNC anodized aluminum block, lubed linear switches, PBT dye-sub keycaps, and a programmable rotary encoder for media or brush size.",
+    "details": [
+      "Gasket mounted construction with PORON dampening foam",
+      "Factory-lubed Gateron Pro Yellow smooth linear switches",
+      "Customizable aluminum rotary knob with tactile detents",
+      "Tri-mode connectivity: Bluetooth 5.0, 2.4Ghz dongle, and USB-C"
+    ],
+    "price": 2999,
+    "originalPrice": 3999,
+    "rating": 4.9,
+    "reviewCount": 72,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 14,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Switches": "Gateron Pro Yellow (Hot-swappable 5-pin)",
+      "Connectivity": "Bluetooth / 2.4GHz / Wired",
+      "Chassis": "CNC 6063 Aluminum",
+      "Battery": "2000 mAh rechargeable"
+    },
+    "tags": [
+      "Keyboard",
+      "Tech",
+      "Desk Setup"
+    ]
+  },
+  {
+    "id": "elec-06",
+    "name": "Acoustic Wool Cable Management Pouch",
+    "slug": "acoustic-wool-cable-management-pouch",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Accessories",
+    "description": "An origami-style tech organizer made from water-repellent felted merino wool and recycled ripstop nylon. Keeps chargers, adapters, SD cards, and pens tangle-free on the go.",
+    "details": [
+      "100% Biodegradable German merino wool felt",
+      "Weatherproof YKK AquaGuard zipper with paracord pull",
+      "Accordion expansion folds with 8 elastic organizer loops",
+      "Self-standing desk organizer design when unzipped"
+    ],
+    "price": 1299,
+    "originalPrice": 1799,
+    "rating": 4.7,
+    "reviewCount": 104,
+    "images": [
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1622445262464-84b1456045b6?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 26,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Dimensions": "21 x 12 x 6 cm",
+      "Exterior": "Merino Wool Felt + Recycled Cordura",
+      "Capacity": "1.8 Liters",
+      "Pockets": "6 Stretch Mesh + 2 Zip Pockets"
+    },
+    "tags": [
+      "Organizer",
+      "Accessories",
+      "Travel"
+    ]
+  },
+  {
+    "id": "elec-07",
+    "name": "True Wireless Noise-Cancelling Earbuds",
+    "slug": "true-wireless-noise-cancelling-earbuds",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Headphones",
+    "description": "Featherlight in-ear buds with custom balanced armature drivers for crystal high-frequency clarity and deep musical sub-bass. Features IPX5 sweat resistance and an organic pebble case.",
+    "details": [
+      "Dual hybrid driver architecture (dynamic + balanced armature)",
+      "Active Noise Cancellation up to 38dB depth",
+      "6 built-in beamforming microphones with wind suppression",
+      "Total 32 hours battery with USB-C and wireless charging"
+    ],
+    "price": 5499,
+    "originalPrice": 7999,
+    "rating": 4.8,
+    "reviewCount": 245,
+    "images": [
+      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 18,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Waterproof": "IPX5 Sweat & Rain resistant",
+      "Battery": "8h buds + 24h case",
+      "Latency": "Ultra-low 50ms gaming mode",
+      "Weight": "4.2g per earbud"
+    },
+    "tags": [
+      "Earbuds",
+      "TWS",
+      "ANC",
+      "Bestseller"
+    ]
+  },
+  {
+    "id": "hom-01",
+    "name": "Wabi-Sabi Hand-Thrown Ceramic Table Lamp",
+    "slug": "wabi-sabi-hand-thrown-ceramic-table-lamp",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Lighting",
+    "description": "A sculptural table luminaire thrown on the potter’s wheel from coarse volcanic stoneware and left unglazed to reveal the raw tactile clay. Paired with a tailored oatmeal linen drum shade.",
+    "details": [
+      "Wheel-thrown volcanic terracotta clay body",
+      "100% Belgian natural flax linen shade",
+      "Solid brushed brass hardware with dimmer switch",
+      "Warm 2700K vintage LED bulb included"
+    ],
+    "price": 3699,
+    "originalPrice": 4899,
+    "rating": 4.9,
+    "reviewCount": 82,
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1540932239986-30128078f3c5?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 8,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Dimensions": "Height 42cm x Diameter 28cm",
+      "Base Material": "Raw Textured Terracotta Clay",
+      "Socket": "Standard E27 with inline turn switch",
+      "Cord": "2m Woven houndstooth textile cord"
+    },
+    "tags": [
+      "Lighting",
+      "Ceramics",
+      "Handmade",
+      "Warm Living"
+    ]
+  },
+  {
+    "id": "hom-02",
+    "name": "Wild Amber & Cedarwood Botanical Soy Candle",
+    "slug": "wild-amber-cedarwood-botanical-soy-candle",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Candles",
+    "description": "Hand-poured in small batches using 100% natural Midwestern soy wax and an untreated crackling FSC-certified wood wick. Features rich top notes of golden amber, smoked cedarwood, and dried sage.",
+    "details": [
+      "100% Natural soy wax free from paraffin and phthalates",
+      "FSC-certified crackling hardwood wick",
+      "Approximate 65-hour clean soot-free burn time",
+      "Reusable matte terracotta ceramic vessel"
+    ],
+    "price": 899,
+    "originalPrice": 1299,
+    "rating": 4.8,
+    "reviewCount": 280,
+    "images": [
+      "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1572726729207-a78d6feb18d7?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 45,
     "featured": true,
     "bestseller": true,
     "isNew": false,
     "specifications": {
-      "Weight": "15g / 0.5 oz",
-      "Form": "Melt-in balm",
-      "Fragrance": "Natural Bourbon Vanilla"
+      "Net Weight": "280g / 9.8 oz",
+      "Burn Time": "65+ Hours",
+      "Vessel": "Matte Clay Tumbler (Dishwasher safe post-use)",
+      "Fragrance Notes": "Amber, Cedarwood, Vetiver, Smoked Fig"
     },
     "tags": [
-      "Lip Balm",
-      "Peptides",
-      "Overnight",
-      "Bestseller"
+      "Candle",
+      "Soy Wax",
+      "Home Decor",
+      "Under 999"
     ]
   },
   {
-    "id": "bty-10",
-    "name": "Real Xiuyan Jade Facial Roller & Gua Sha Set",
-    "slug": "real-xiuyan-jade-facial-roller-gua-sha-set",
-    "category": "beauty",
-    "categoryName": "Beauty",
-    "subcategory": "Beauty Tools",
-    "description": "Handcrafted from 100% natural genuine Xiuyan jade stone. Designed to promote lymphatic drainage, ease facial tension, and sculpt jawline contours when used with facial oils.",
+    "id": "hom-03",
+    "name": "Stonewashed Waffle Linen Throw Blanket",
+    "slug": "stonewashed-waffle-linen-throw-blanket",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Cushions & Bedding",
+    "description": "An exceptionally soft honeycombed waffle weave crafted from 100% pre-washed French flax. Breathable in the summer and cozy in winter, adding deep tactile texture across your sofa or bed.",
     "details": [
-      "100% Authentic certified Xiuyan Jade stone",
-      "Noise-free silicone insert wheels for smooth rolling",
-      "Thick sculpted heart-shaped Gua Sha tool included",
-      "Comes in protective linen storage pouch"
+      "100% Pure certified linen in dimensional waffle weave",
+      "Stonewashed for lived-in comfort and velvety drape",
+      "OEKO-TEX Standard 100 certified non-toxic dyes",
+      "Generous 150cm x 200cm coverage"
+    ],
+    "price": 3299,
+    "originalPrice": 4499,
+    "rating": 4.9,
+    "reviewCount": 114,
+    "images": [
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 16,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Size": "150 x 200 cm (59\" x 79\")",
+      "Weight": "320 GSM Heavy Waffle",
+      "Care": "Machine wash cold gentle, tumble dry low",
+      "Color": "Oatmeal Natural Flax"
+    },
+    "tags": [
+      "Blanket",
+      "Linen",
+      "Living Room",
+      "Cozy"
+    ]
+  },
+  {
+    "id": "hom-04",
+    "name": "Fluted Ceramic Pour-Over Coffee Dripper Set",
+    "slug": "fluted-ceramic-pour-over-coffee-dripper-set",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Kitchen Accessories",
+    "description": "For deliberate morning brewing rituals. This matching set includes a 60-degree spiral fluted ceramic dripper cone and a heat-resistant borosilicate glass carafe with olive wood lid collar.",
+    "details": [
+      "High-fired dense stoneware dripper with heat retention",
+      "Interior spiral ribs for optimal water flow rate",
+      "600ml hand-blown borosilicate glass serving jug",
+      "Includes pack of 40 unbleached cone filters"
     ],
     "price": 1899,
-    "originalPrice": 2499,
+    "originalPrice": 2699,
     "rating": 4.8,
-    "reviewCount": 139,
+    "reviewCount": 95,
     "images": [
-      "https://images.unsplash.com/photo-1512290903422-792844e931e8?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 20,
+    "stock": 22,
     "featured": false,
-    "bestseller": true,
+    "bestseller": false,
     "isNew": false,
     "specifications": {
-      "Material": "100% Natural Xiuyan Jade",
-      "Set Includes": "Dual-headed roller & sculpted Gua Sha",
-      "Hardware": "Rose Gold Welded Zinc Alloy"
+      "Capacity": "600ml / 2-4 Cups",
+      "Material": "High-fired stoneware + Borosilicate glass",
+      "Filter Compatibility": "V60 02 Standard Cone Filters",
+      "Dishwasher Safe": "Yes (except wooden collar)"
     },
     "tags": [
-      "Gua Sha",
-      "Jade Roller",
-      "Facial Tools",
-      "Wellness"
+      "Coffee",
+      "Kitchen",
+      "Ceramics"
     ]
   },
   {
-    "id": "bty-11",
-    "name": "Himalayan Pink Salt & Coffee Body Scrub",
-    "slug": "himalayan-pink-salt-coffee-body-scrub",
-    "category": "beauty",
-    "categoryName": "Beauty",
-    "subcategory": "Bath & Body",
-    "description": "A decadent skin-polishing body scrub blending coarse Himalayan pink rock salt with freshly ground organic Arabica coffee beans and sweet almond oil for silky-smooth skin.",
+    "id": "hom-05",
+    "name": "Embroidered Linen Cushion Cover Set of 2",
+    "slug": "embroidered-linen-cushion-cover-set-of-2",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Cushions & Bedding",
+    "description": "Elevate your reading nook with these textural pure linen pillow covers. Feature tonal geometric chain-stitch embroidery on raw oatmeal slub cloth and concealed YKK zipper closure.",
     "details": [
-      "Ground Arabica coffee beans and pink rock crystals",
-      "Cold-pressed sweet almond and coconut oils",
-      "Stimulates micro-circulation to minimize appearance of cellulite",
-      "Warm roasted mocha and vanilla aroma"
+      "Set of 2 covers (45cm x 45cm each)",
+      "100% heavyweight slubbed European linen",
+      "Hand-guided tonal wool yarn embroidery",
+      "Concealed zipper closure with reinforced corners"
     ],
-    "price": 1199,
-    "originalPrice": 1599,
-    "rating": 4.8,
-    "reviewCount": 153,
+    "price": 1499,
+    "originalPrice": 2199,
+    "rating": 4.7,
+    "reviewCount": 84,
     "images": [
-      "https://images.unsplash.com/photo-1556228724-4da03f4439c4?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 18,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Dimensions": "45 x 45 cm (18\" x 18\")",
+      "Quantity": "Pair of 2 Covers (Inserts sold separately)",
+      "Closure": "Invisible bottom zipper",
+      "Material": "100% Slub Linen"
+    },
+    "tags": [
+      "Cushions",
+      "Home Decor",
+      "Linen"
+    ]
+  },
+  {
+    "id": "hom-06",
+    "name": "Minimal Brass Incense Burner & Sandalwood Cones",
+    "slug": "minimal-brass-incense-burner-sandalwood-cones",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Candles",
+    "description": "A weighty circular disc lathed from solid unlacquered brass. Accommodates both Japanese coreless incense sticks and cone incense, catching ash cleanly on its brushed perimeter.",
+    "details": [
+      "Turned from 100% solid unlacquered architectural brass",
+      "Includes box of 30 hand-rolled sandalwood cones",
+      "Subtle brass patina deepens beautifully with usage",
+      "Felt-lined base to protect delicate tabletops"
+    ],
+    "price": 799,
+    "originalPrice": 1199,
+    "rating": 4.9,
+    "reviewCount": 167,
+    "images": [
+      "https://images.unsplash.com/photo-1602928321679-560bb453f190?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 30,
     "featured": false,
     "bestseller": true,
     "isNew": false,
     "specifications": {
-      "Weight": "250g / 8.8 oz",
-      "Ingredients": "Pink salt, Coffea Arabica, Prunus Amygdalus Dulcis Oil",
-      "Jar": "Recycled amber PET tub"
+      "Weight": "340g solid brass",
+      "Diameter": "10 cm x 1.5 cm thick",
+      "Incense Included": "30 Natural Sandalwood Cones",
+      "Care": "Polish with brass cleaner or let age naturally"
     },
     "tags": [
-      "Body Scrub",
-      "Coffee",
-      "Exfoliating",
-      "Bath"
-    ]
-  },
-  {
-    "id": "bty-12",
-    "name": "Cedarwood & Bergamot Scalp Reviving Tonic",
-    "slug": "cedarwood-bergamot-scalp-reviving-tonic",
-    "category": "beauty",
-    "categoryName": "Beauty",
-    "subcategory": "Haircare",
-    "description": "A leave-in scalp treatment powered by Rosemary leaf extract, caffeine, and red clover peptides to fortify hair follicles, soothe dryness, and stimulate thicker hair growth.",
-    "details": [
-      "Concentrated Rosemary & Peppermint essential oils",
-      "Encapsulated Caffeine & Biotin complex",
-      "Water-weight leave-in formula that never leaves hair greasy",
-      "Targeted precision applicator nozzle"
-    ],
-    "price": 1999,
-    "originalPrice": 2599,
-    "rating": 4.7,
-    "reviewCount": 84,
-    "images": [
-      "https://images.unsplash.com/photo-1608248597359-57754eb27a76?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 16,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Size": "100 ml / 3.4 fl. oz",
-      "Application": "Apply directly to scalp daily, massage 2 minutes",
-      "Finish": "Weightless"
-    },
-    "tags": [
-      "Hair Growth",
-      "Scalp Care",
-      "Rosemary",
-      "Serum"
-    ]
-  },
-  {
-    "id": "elc-01",
-    "name": "Acoustic Walnut Wireless Over-Ear Headphones",
-    "slug": "acoustic-walnut-wireless-over-ear-headphones",
-    "category": "electronics",
-    "categoryName": "Electronics",
-    "subcategory": "Headphones",
-    "description": "Precision-tuned audiophile headphones encased in real sustainable American walnut timber cups. Featuring 40mm bio-cellulose drivers, hybrid ANC, and 45 hours of high-resolution playback.",
-    "details": [
-      "Custom 40mm biocellulose acoustic drivers with neodymium magnets",
-      "Solid American walnut earcups for warm, natural acoustic resonance",
-      "Hybrid Active Noise Cancellation with transparency ambient mode",
-      "45-hour battery life with USB-C quick charge (15 mins = 6 hours)",
-      "Plush memory foam lambskin earpads for fatigue-free listening"
-    ],
-    "price": 18499,
-    "originalPrice": 22999,
-    "rating": 4.9,
-    "reviewCount": 236,
-    "images": [
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 11,
-    "featured": true,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Frequency Response": "10 Hz - 40,000 Hz (Hi-Res Certified)",
-      "Bluetooth": "v5.3 with LDAC, AAC, aptX Adaptive",
-      "Weight": "275 grams",
-      "Warranty": "2 Year Comprehensive Replacement"
-    },
-    "tags": [
-      "Headphones",
-      "Audiophile",
-      "Walnut",
-      "ANC",
-      "Bestseller"
-    ]
-  },
-  {
-    "id": "elc-02",
-    "name": "Machined Aluminum Tactile Mechanical Keyboard",
-    "slug": "machined-aluminum-tactile-mechanical-keyboard",
-    "category": "electronics",
-    "categoryName": "Electronics",
-    "subcategory": "Desk Tech",
-    "description": "A 75% compact keyboard CNC-machined from a solid block of anodized 6063 aluminum. Equipped with lubricated Gateron Oil King tactile switches, sound-dampening brass plate, and wireless tri-mode.",
-    "details": [
-      "CNC anodized 6063 aerospace aluminum case (1.8 kg weight)",
-      "Gasket mounted with Poron acoustic dampening foam layers",
-      "Factory-lubed tactile mechanical switches with hot-swap PCB",
-      "Tri-mode connectivity: Bluetooth 5.1, 2.4GHz dongle, and USB-C",
-      "PBT double-shot keycaps that resist finger shine"
-    ],
-    "price": 12999,
-    "originalPrice": 16499,
-    "rating": 4.9,
-    "reviewCount": 182,
-    "images": [
-      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 7,
-    "featured": true,
-    "bestseller": true,
-    "isNew": true,
-    "specifications": {
-      "Layout": "75% Layout (84 Keys)",
-      "Battery": "4,000 mAh Rechargeable (up to 200 hours)",
-      "Backlight": "Per-key south-facing RGB",
-      "Compatibility": "macOS / Windows / iOS / Android"
-    },
-    "tags": [
-      "Keyboard",
-      "Mechanical",
-      "Aluminum",
-      "Workspace",
-      "Desk"
-    ]
-  },
-  {
-    "id": "elc-03",
-    "name": "Brushed Brass & Wool Portable Bluetooth Speaker",
-    "slug": "brushed-brass-wool-portable-bluetooth-speaker",
-    "category": "electronics",
-    "categoryName": "Electronics",
-    "subcategory": "Speakers",
-    "description": "An acoustic powerhouse wrapped in tactile Kvadrat wool fabric and topped with knurled brass control dials. Delivers room-filling 360-degree sound with deep passive subwoofers.",
-    "details": [
-      "Dual 2.5-inch full-range neodymium drivers + dual passive radiators",
-      "Machined solid brass analog volume and tone dials",
-      "Kvadrat acoustic fabric grille with IPX4 splash resistance",
-      "24 hours continuous playtime on a single charge",
-      "Multi-room stereo pairing with a second unit"
-    ],
-    "price": 9499,
-    "originalPrice": 12499,
-    "rating": 4.8,
-    "reviewCount": 145,
-    "images": [
-      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 14,
-    "featured": true,
-    "bestseller": false,
-    "isNew": false,
-    "specifications": {
-      "Audio Output": "40W Peak Stereo Power",
-      "Battery": "6,400 mAh Li-ion (24 hrs playback)",
-      "Range": "15 meters / 50 feet",
-      "Dimensions": "18cm x 8cm x 7cm"
-    },
-    "tags": [
-      "Speaker",
-      "Bluetooth",
+      "Incense",
       "Brass",
-      "Audio",
-      "Design"
-    ]
-  },
-  {
-    "id": "elc-04",
-    "name": "Ceramic & Sapphire Ambient Smartwatch",
-    "slug": "ceramic-sapphire-ambient-smartwatch",
-    "category": "electronics",
-    "categoryName": "Electronics",
-    "subcategory": "Smart Watches",
-    "description": "A minimalist timepiece blending Swiss watchmaking heritage with contemporary health sensors. Features a micro-curved sapphire crystal lens, ceramic bezel, and always-on E-paper screen.",
-    "details": [
-      "Scratch-resistant synthetic sapphire crystal lens",
-      "Medical-grade PPG heart rate, SpO2, and sleep tracking sensors",
-      "Monochrome sunlight-readable E-paper display with 14-day battery",
-      "50m Water Resistance (5 ATM rated for swimming)",
-      "Italian vegetable-tanned leather strap with quick-release spring bars"
-    ],
-    "price": 15999,
-    "originalPrice": 19999,
-    "rating": 4.7,
-    "reviewCount": 98,
-    "images": [
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1508685096489-7aac296839e6?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 9,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Case Material": "Zirconia Ceramic & 316L Stainless Steel",
-      "Display": "1.3\" Transflective Memory-in-Pixel",
-      "Battery Life": "14 days typical usage",
-      "Connectivity": "BLE 5.2 / iOS & Android App"
-    },
-    "tags": [
-      "Smartwatch",
-      "Sapphire",
-      "Ceramic",
-      "Fitness",
-      "Minimal"
-    ]
-  },
-  {
-    "id": "elc-05",
-    "name": "Solid Aluminum Magnetic Wireless MagSafe Stand",
-    "slug": "solid-aluminum-magnetic-wireless-magsafe-stand",
-    "category": "electronics",
-    "categoryName": "Electronics",
-    "subcategory": "Accessories",
-    "description": "A weighted 3-in-1 desktop charging station precision CNC-machined from a single ingot of aircraft aluminum. Fast-charges iPhone, Apple Watch, and AirPods simultaneously with one cable.",
-    "details": [
-      "15W MagSafe certified fast wireless charging for iPhone",
-      "Apple Watch fast charge puck integrated",
-      "Weighted non-slip base that stays put when removing phone",
-      "Braided 1.5m USB-C cable and 35W GaN brick included"
-    ],
-    "price": 4999,
-    "originalPrice": 6499,
-    "rating": 4.9,
-    "reviewCount": 168,
-    "images": [
-      "https://images.unsplash.com/photo-1622445268048-2616f731885b?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 25,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Material": "CNC 6063 Aluminum",
-      "Total Output": "25W Fast Wireless",
-      "Weight": "420g Heavy Base",
-      "Finish": "Space Grey Bead-blasted Anodization"
-    },
-    "tags": [
-      "Charger",
-      "MagSafe",
-      "Aluminum",
-      "Desk Tech"
-    ]
-  },
-  {
-    "id": "elc-06",
-    "name": "True Wireless Noise-Cancelling Earbuds with Ceramic Case",
-    "slug": "true-wireless-noise-cancelling-earbuds-ceramic-case",
-    "category": "electronics",
-    "categoryName": "Electronics",
-    "subcategory": "Headphones",
-    "description": "Featherlight earbuds with 11mm graphene composite drivers and adaptive noise suppression. Encased in a pebble-shaped polished ceramic charging case.",
-    "details": [
-      "11mm Custom Graphene composite drivers",
-      "Up to 42dB Adaptive Active Noise Cancellation",
-      "32 Hours total battery life with wireless charging case",
-      "IPX5 water and sweat resistance"
-    ],
-    "price": 7999,
-    "originalPrice": 10499,
-    "rating": 4.8,
-    "reviewCount": 215,
-    "images": [
-      "https://images.unsplash.com/photo-1590658268037-6bf12165a8df?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 18,
-    "featured": true,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Drivers": "11mm Graphene",
-      "Bluetooth": "5.3 Multipoint",
-      "Battery": "8h Earbuds + 24h Case",
-      "Codecs": "LDAC, AAC, SBC"
-    },
-    "tags": [
-      "Earbuds",
-      "TWS",
-      "ANC",
-      "Wireless"
-    ]
-  },
-  {
-    "id": "elc-07",
-    "name": "Ergonomic Vertical Wireless Mouse in Matte Slate",
-    "slug": "ergonomic-vertical-wireless-mouse-matte-slate",
-    "category": "electronics",
-    "categoryName": "Electronics",
-    "subcategory": "Desk Tech",
-    "description": "Engineered at a 57-degree natural handshake angle to eliminate forearm strain and carpal tunnel tension. Features silent mechanical switches and precision optical tracking.",
-    "details": [
-      "57-degree anatomical handshake tilt angle",
-      "Whisper-quiet switches rated for 10 million clicks",
-      "Dual-mode Bluetooth & 2.4GHz with instant 3-device switching",
-      "USB-C quick charge provides 4 months of battery"
-    ],
-    "price": 3499,
-    "originalPrice": 4499,
-    "rating": 4.8,
-    "reviewCount": 110,
-    "images": [
-      "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 22,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "DPI": "800 / 1200 / 1600 / 2400 / 4000",
-      "Sensor": "PixArt Optical High-Precision",
-      "Weight": "115g"
-    },
-    "tags": [
-      "Mouse",
-      "Ergonomic",
-      "Workspace",
-      "Desk"
-    ]
-  },
-  {
-    "id": "elc-08",
-    "name": "ScreenBar Pro Asymmetric Monitor Light Bar",
-    "slug": "screenbar-pro-asymmetric-monitor-light-bar",
-    "category": "electronics",
-    "categoryName": "Electronics",
-    "subcategory": "Desk Tech",
-    "description": "Clamps securely atop your computer screen to illuminate your entire desk with zero screen glare. Features auto-dimming ambient light sensor and adjustable color temperatures.",
-    "details": [
-      "Precision asymmetric optical light path with zero glare",
-      "Built-in ambient light sensor for automatic brightness adjustment",
-      "Color temperature ranges from 2700K warm amber to 6500K daylight",
-      "Touch capacitive glass dials for manual adjustment"
-    ],
-    "price": 4999,
-    "originalPrice": 6299,
-    "rating": 4.9,
-    "reviewCount": 142,
-    "images": [
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 15,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "CRI": "> 95 High Color Rendering",
-      "Power": "USB-C 5V/2A",
-      "Length": "45 cm",
-      "Weight": "530g"
-    },
-    "tags": [
-      "Lighting",
-      "Monitor Light",
-      "Desk Tech",
-      "Productivity"
-    ]
-  },
-  {
-    "id": "hom-01",
-    "name": "Fluted Ceramic Pour-Over & Stoneware Carafe",
-    "slug": "fluted-ceramic-pour-over-stoneware-carafe",
-    "category": "home-living",
-    "categoryName": "Home & Living",
-    "subcategory": "Kitchen",
-    "description": "Individually wheel-thrown in Pondicherry from local red clay and finished in a speckled oatmeal matte glaze. Engineered with 60-degree internal ribs for optimal coffee extraction rate.",
-    "details": [
-      "Hand-thrown by master potters using indigenous high-fire stoneware",
-      "Precise 60-degree conic interior ribs prevent paper filter suction",
-      "Heat-retaining 600ml carafe with drip-free pouring spout",
-      "Microwave and dishwasher safe, lead-free food-safe glaze"
-    ],
-    "price": 2499,
-    "originalPrice": 3299,
-    "rating": 4.9,
-    "reviewCount": 184,
-    "images": [
-      "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 16,
-    "featured": true,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Capacity": "600 ml / 20 fl. oz (2-4 cups)",
-      "Material": "High-Fire Stoneware (1280°C)",
-      "Compatibility": "Takes standard V60 #02 filters",
-      "Origin": "Auroville / Pondicherry"
-    },
-    "tags": [
-      "Ceramics",
-      "Coffee",
-      "Handmade",
-      "Kitchen",
-      "Bestseller"
-    ]
-  },
-  {
-    "id": "hom-02",
-    "name": "Wild Fig & Smoked Vetiver Hand-Poured Soy Candle",
-    "slug": "wild-fig-smoked-vetiver-hand-poured-soy-candle",
-    "category": "home-living",
-    "categoryName": "Home & Living",
-    "subcategory": "Candles",
-    "description": "Poured in small batches into a reusable amber glass vessel. Crafted from 100% renewable domestic soy wax and therapeutic essential oils of sun-ripened green fig and earthy vetiver.",
-    "details": [
-      "100% GMO-free natural golden soy wax",
-      "Dual lead-free unbleached braided cotton wicks",
-      "65+ hours of clean, soot-free burn time",
-      "Top: Green Fig Leaf, Clementine; Heart: Cedar, Coconut; Base: Smoked Vetiver, Amber"
-    ],
-    "price": 1599,
-    "originalPrice": 2099,
-    "rating": 4.8,
-    "reviewCount": 240,
-    "images": [
-      "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 28,
-    "featured": true,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Weight": "290g / 10.2 oz",
-      "Burn Time": "65+ Hours",
-      "Vessel": "Heavyweight Amber Apothecary Glass with brass lid",
-      "Wax": "100% Pure Soy Wax"
-    },
-    "tags": [
-      "Candle",
-      "Soy Wax",
-      "Home Fragrance",
-      "Relaxation",
-      "Bestseller"
-    ]
-  },
-  {
-    "id": "hom-03",
-    "name": "Sculptural Mushroom Matte Opal Table Lamp",
-    "slug": "sculptural-mushroom-matte-opal-table-lamp",
-    "category": "home-living",
-    "categoryName": "Home & Living",
-    "subcategory": "Lighting",
-    "description": "A 1970s modernist icon reimagined for modern sanctuaries. Hand-blown matte opal glass dome rests atop a spun solid brass base, casting an ethereal ambient 2700K warm glow.",
-    "details": [
-      "Hand-blown double-cased frosted opal glass shade",
-      "Solid spun brass pedestal base with brushed protective lacquer",
-      "Stepless rotary brass dimmer knob integrated on the base",
-      "Includes replaceable warm LED filament bulb (2700K)"
-    ],
-    "price": 6899,
-    "originalPrice": 8999,
-    "rating": 4.9,
-    "reviewCount": 88,
-    "images": [
-      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 9,
-    "featured": true,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Dimensions": "32 cm height x 24 cm shade diameter",
-      "Bulb Base": "Standard E27 (Warm LED included)",
-      "Cord": "2-meter twisted braided cotton cord",
-      "Switch": "Solid brass rotary dimmer"
-    },
-    "tags": [
-      "Lighting",
-      "Lamp",
-      "Modernist",
-      "Brass",
-      "Ambient"
-    ]
-  },
-  {
-    "id": "hom-04",
-    "name": "Waffle-Weave French Flax Linen Bedspread",
-    "slug": "waffle-weave-french-flax-linen-bedspread",
-    "category": "home-living",
-    "categoryName": "Home & Living",
-    "subcategory": "Bedding",
-    "description": "Woven with a generous 3D honey-waffle structure using 100% pure Normandy flax yarn. Pre-washed for a cloud-like tactile texture that traps air for year-round breathability.",
-    "details": [
-      "100% European Flax certified French linen (380 GSM)",
-      "Plump thermal waffle knit provides insulating warmth without weight",
-      "Garment stonewashed for lived-in relaxed drape",
-      "Generous King/Queen sizing with self-bound edges"
-    ],
-    "price": 7499,
-    "originalPrice": 9999,
-    "rating": 4.9,
-    "reviewCount": 112,
-    "images": [
-      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 12,
-    "featured": true,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Dimensions": "240 cm x 260 cm (Fits Queen & King)",
-      "Fabric": "100% French Flax Linen (380 GSM)",
-      "Care": "Machine wash 40°C, tumble dry low for puckered texture",
-      "Origin": "Woven in Portugal"
-    },
-    "tags": [
-      "Bedding",
-      "Linen",
-      "Waffle",
-      "Luxury Home"
-    ]
-  },
-  {
-    "id": "hom-05",
-    "name": "Fluted Sandstone Architectural Flower Vase",
-    "slug": "fluted-sandstone-architectural-flower-vase",
-    "category": "home-living",
-    "categoryName": "Home & Living",
-    "subcategory": "Ceramics",
-    "description": "Carved with rhythmic vertical fluting from dense reconstituted sandstone and unglazed to celebrate the mineral texture. Striking with sculptural branches or left bare as art.",
-    "details": [
-      "Dense reconstituted sandstone ceramic composite",
-      "Water-sealed interior suitable for fresh bouquets or dried foliage",
-      "Textured raw mineral exterior with soft sand finish",
-      "Protective felt feet protect delicate tabletop surfaces"
-    ],
-    "price": 3199,
-    "originalPrice": 4199,
-    "rating": 4.8,
-    "reviewCount": 96,
-    "images": [
-      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 15,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Height": "28 cm",
-      "Diameter": "14 cm",
-      "Weight": "2.2 kg Solid weight"
-    },
-    "tags": [
-      "Vase",
-      "Sculptural",
-      "Decor",
-      "Sandstone"
-    ]
-  },
-  {
-    "id": "hom-06",
-    "name": "Pure Organic Merino Wool Throw Blanket",
-    "slug": "pure-organic-merino-wool-throw-blanket",
-    "category": "home-living",
-    "categoryName": "Home & Living",
-    "subcategory": "Rugs & Throws",
-    "description": "Woven from 100% certified organic un-dyed merino wool in a broken twill weave. Remarkably soft to the touch, finished with traditional rolled fringes.",
-    "details": [
-      "100% Pure Extra-fine Merino Wool (350 GSM)",
-      "Naturally undyed oatmeal and ecru yarn",
-      "Temperature regulating for cool evenings and air-conditioned rooms",
-      "Dimensions: 140cm x 190cm"
-    ],
-    "price": 4599,
-    "originalPrice": 5999,
-    "rating": 4.9,
-    "reviewCount": 134,
-    "images": [
-      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 18,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Material": "100% Merino Wool",
-      "Size": "140 x 190 cm",
-      "Weight": "920g"
-    },
-    "tags": [
-      "Blanket",
-      "Wool",
-      "Merino",
-      "Living Room"
+      "Home Decor",
+      "Under 999"
     ]
   },
   {
     "id": "hom-07",
-    "name": "Hand-Carved End-Grain Acacia Wood Cutting Board",
-    "slug": "hand-carved-end-grain-acacia-wood-cutting-board",
+    "name": "Cast Iron Dutch Oven with Brass Knob",
+    "slug": "cast-iron-dutch-oven-with-brass-knob",
     "category": "home-living",
     "categoryName": "Home & Living",
-    "subcategory": "Kitchen",
-    "description": "Handcrafted from sustainably forested acacia wood in a self-healing end-grain brick pattern. Gentle on chef knife edges, finished with food-grade beeswax.",
+    "subcategory": "Kitchen Accessories",
+    "description": "Enameled heavy cast iron cocotte in satin sage green. Engineered with self-basting spikes on the lid interior to continuously shower braises and sourdough boules with moisture.",
     "details": [
-      "End-grain block pattern keeps knives sharp for longer",
-      "Deep juice groove on one side, smooth charcuterie board on reverse",
-      "Carved recessed side handles for easy lifting",
-      "Seasoned with organic beeswax and mineral oil"
+      "Heavy cast iron for uniform heat retention and distribution",
+      "Smooth non-reactive cream porcelain enamel interior",
+      "Solid heat-safe brass lid handle (oven safe to 260°C)",
+      "Compatible with induction, gas, and electric cooktops"
     ],
-    "price": 2899,
-    "originalPrice": 3899,
-    "rating": 4.8,
-    "reviewCount": 105,
+    "price": 4999,
+    "originalPrice": 6999,
+    "rating": 4.9,
+    "reviewCount": 92,
     "images": [
-      "https://images.unsplash.com/photo-1590736969955-71cc94801759?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1546554137-f86b9593a222?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1584990347449-399a9a3f2a87?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1544967082-d9d25d867d66?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 17,
-    "featured": false,
+    "stock": 5,
+    "featured": true,
     "bestseller": false,
     "isNew": true,
     "specifications": {
-      "Dimensions": "45cm x 30cm x 3.8cm (Heavy Duty)",
-      "Material": "Acacia End-Grain",
-      "Weight": "3.4 kg"
+      "Capacity": "4.5 Liters / 4.75 Quarts",
+      "Weight": "4.8 kg",
+      "Max Temp": "260°C / 500°F",
+      "Finish": "Satin Sage Green vitreous enamel"
     },
     "tags": [
       "Kitchen",
-      "Wood",
-      "Charcuterie",
-      "Handmade"
-    ]
-  },
-  {
-    "id": "hom-08",
-    "name": "Aromatherapy Ultrasonic Stone Essential Oil Diffuser",
-    "slug": "aromatherapy-ultrasonic-stone-essential-oil-diffuser",
-    "category": "home-living",
-    "categoryName": "Home & Living",
-    "subcategory": "Candles",
-    "description": "A discreet ceramic diffuser crafted with an artisanal bisque stoneware cover. Disperses a fine cool ultrasonic mist that gently scents spaces up to 500 sq ft.",
-    "details": [
-      "Matte bisque porcelain ceramic cover",
-      "Ultrasonic vibration technology with zero heat",
-      "Automatic shut-off when reservoir empties",
-      "Optional soft warm-white ambient base glow"
-    ],
-    "price": 3699,
-    "originalPrice": 4799,
-    "rating": 4.8,
-    "reviewCount": 151,
-    "images": [
-      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 14,
-    "featured": false,
-    "bestseller": true,
-    "isNew": false,
-    "specifications": {
-      "Water Tank": "180 ml (Up to 8 hours runtime)",
-      "Coverage": "Up to 500 sq ft",
-      "Power": "Universal adapter included"
-    },
-    "tags": [
-      "Diffuser",
-      "Aromatherapy",
-      "Wellness",
-      "Stoneware"
+      "Cookware",
+      "Cast Iron"
     ]
   },
   {
     "id": "acc-01",
-    "name": "Vegetable-Tanned Italian Leather Day Tote",
-    "slug": "vegetable-tanned-italian-leather-day-tote",
+    "name": "Heritage Full-Grain Leather Weekend Tote",
+    "slug": "heritage-full-grain-leather-weekend-tote",
     "category": "accessories",
     "categoryName": "Accessories",
     "subcategory": "Bags",
-    "description": "Cut from full-grain Tuscan vachetta leather that develops an extraordinary golden-honey patina with every journey. Features saddle-stitched rolled handles and solid brass hardware.",
+    "description": "An unstructured everyday carry crafted from vegetable-tanned Italian pull-up leather. Features sturdy double-layer handles with copper saddler rivets and a padded 15-inch laptop pocket.",
     "details": [
-      "100% Certified Italian vegetable-tanned full-grain leather",
-      "Solid antique-finish sand-cast brass hardware",
-      "Reinforced rolled leather handles with comfortable 26cm shoulder drop",
-      "Padded laptop compartment fits up to 16-inch MacBook Pro",
-      "Interior zippered safety pocket and brass key tether lanyard"
+      "Full-grain vegetable tanned leather that burnishes with wear",
+      "Solid copper saddler rivets at all stress points",
+      "Heavyweight 12 oz organic cotton duck lining",
+      "Internal zippered security pocket + key lanyard"
     ],
-    "price": 9999,
-    "originalPrice": 13499,
+    "price": 6899,
+    "originalPrice": 8999,
     "rating": 4.9,
     "reviewCount": 156,
     "images": [
@@ -1860,407 +1112,467 @@ export const products = [
       "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 8,
+    "stock": 9,
     "featured": true,
     "bestseller": true,
     "isNew": false,
     "specifications": {
-      "Dimensions": "40cm wide x 33cm high x 14cm deep",
-      "Leather": "2.2mm Tuscan Vachetta Cowhide",
-      "Weight": "980 grams",
-      "Closure": "Concealed magnetic snap clasp"
+      "Dimensions": "40cm W x 34cm H x 14cm D",
+      "Handle Drop": "25cm (comfortable over coat)",
+      "Capacity": "20 Liters",
+      "Fits": "Up to 15-inch MacBook Pro"
     },
     "tags": [
+      "Bag",
       "Leather",
-      "Tote",
-      "Italian",
-      "Work Bag",
+      "Travel",
       "Bestseller"
     ]
   },
   {
     "id": "acc-02",
-    "name": "Bauhaus Minimalist Automatic Watch (38mm)",
-    "slug": "bauhaus-minimalist-automatic-watch-38mm",
+    "name": "Solid Brass Minimalist Field Watch",
+    "slug": "solid-brass-minimalist-field-watch",
     "category": "accessories",
     "categoryName": "Accessories",
     "subcategory": "Watches",
-    "description": "A homage to Dessau functionalism. Features an uncluttered white enamel dial, blued steel hands, and a Japanese Miyota 9015 high-beat automatic movement visible through an exhibition caseback.",
+    "description": "A timeless 38mm field timepiece with a matte warm bronze case, high-contrast cream dial, Japanese Miyota quartz movement, and an interchangeable Horween Chromexcel leather strap.",
     "details": [
-      "Miyota 9015 Japanese 28,800 BPH automatic movement (42-hour reserve)",
-      "Double-domed anti-reflective sapphire crystal lens",
-      "316L Surgical stainless steel case with brushed satin sides",
-      "Horween Chromexcel leather strap with quick-release spring bars"
+      "38mm brushed brass-finished stainless steel case",
+      "Scratch-resistant domed sapphire crystal with anti-reflective coat",
+      "Precision Japanese Miyota 2035 quartz movement",
+      "50m / 5 ATM water resistance"
     ],
-    "price": 16499,
-    "originalPrice": 20999,
-    "rating": 4.9,
-    "reviewCount": 84,
+    "price": 4599,
+    "originalPrice": 6299,
+    "rating": 4.8,
+    "reviewCount": 118,
     "images": [
-      "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 6,
+    "stock": 14,
     "featured": true,
     "bestseller": false,
-    "isNew": true,
+    "isNew": false,
     "specifications": {
-      "Case Diameter": "38 mm (9.8 mm slim profile)",
-      "Water Resistance": "50 meters / 5 ATM",
-      "Lug Width": "20 mm standard",
-      "Glass": "Sapphire with internal AR coating"
+      "Case Diameter": "38mm (Unisex size)",
+      "Case Thickness": "8.5mm Ultra-slim",
+      "Strap Width": "20mm Quick-release Horween leather",
+      "Movement": "Japanese Miyota Quartz (3-year battery)"
     },
     "tags": [
       "Watch",
-      "Automatic",
-      "Bauhaus",
-      "Minimalist",
-      "Luxury"
+      "Accessories",
+      "Minimalist"
     ]
   },
   {
     "id": "acc-03",
-    "name": "18K Gold Vermeil Flat Snake Chain Necklace",
-    "slug": "18k-gold-vermeil-flat-snake-chain-necklace",
+    "name": "Hand-Hammered 18K Gold Vermeil Cuff",
+    "slug": "hand-hammered-18k-gold-vermeil-cuff",
     "category": "accessories",
     "categoryName": "Accessories",
     "subcategory": "Jewelry",
-    "description": "An elegant liquid gold herringbone chain that lies flat against the collarbone with fluid movement. Dipped in thick 3-micron 18K gold over certified recycled sterling silver.",
+    "description": "Sculpted by master silversmiths with delicate light-catching hammered facets. Plated with a thick 2.5-micron layer of 18-karat yellow gold over solid 925 sterling silver.",
     "details": [
-      "3-micron 18K Yellow Gold over 925 Recycled Sterling Silver (Gold Vermeil)",
-      "Smooth 3.5mm width catches light from every angle",
-      "Custom teardrop lobster clasp with VELORA hallmark stamp",
-      "Hypoallergenic, nickel-free, and sweat-tarnish resistant"
+      "Solid 925 Sterling Silver core",
+      "Heavy 2.5 micron 18K Gold Vermeil plating",
+      "Hand-hammered ripple surface reflects candlelight",
+      "Gently malleable to comfortably adjust to any wrist"
     ],
-    "price": 3899,
-    "originalPrice": 4999,
-    "rating": 4.8,
-    "reviewCount": 192,
+    "price": 2699,
+    "originalPrice": 3599,
+    "rating": 4.9,
+    "reviewCount": 89,
     "images": [
-      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1611591475878-838634a539eb?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 19,
-    "featured": true,
+    "stock": 12,
+    "featured": false,
     "bestseller": true,
-    "isNew": false,
+    "isNew": true,
     "specifications": {
-      "Length": "45 cm + 5 cm adjustable extension",
-      "Width": "3.5 mm Flat Snake",
-      "Base Metal": "925 Sterling Silver",
-      "Plating": "3.0 Micron 18K Real Gold"
+      "Width": "6mm Sculptural Cuff",
+      "Size": "Adjustable open cuff (fits 6\" to 7.5\" wrists)",
+      "Hallmark": "925 stamped",
+      "Packaging": "Velvet jewelry box with anti-tarnish pouch"
     },
     "tags": [
       "Jewelry",
-      "Gold",
-      "Necklace",
-      "Vermeil",
-      "Bestseller"
+      "Gold Vermeil",
+      "Gift"
     ]
   },
   {
     "id": "acc-04",
-    "name": "Japanese Titanium Round Polarized Sunglasses",
-    "slug": "japanese-titanium-round-polarized-sunglasses",
+    "name": "Handcrafted Acetate Polarized Sunglasses",
+    "slug": "handcrafted-acetate-polarized-sunglasses",
     "category": "accessories",
     "categoryName": "Accessories",
     "subcategory": "Sunglasses",
-    "description": "Ultralight featherweight sunglasses precision-crafted in Sabae, Japan from beta-titanium. Fitted with scratch-proof mineral glass polarized green lenses that block 100% of UVA/UVB rays.",
+    "description": "Curated from custom Italian bio-cellulose acetate with wire-core temple arms. Outfitted with Category 3 polarized lenses providing 100% UVA/UVB protection and crisp color contrast.",
     "details": [
-      "100% Pure Japanese Beta-Titanium frame weighing just 18 grams",
-      "Scratch-resistant polarized mineral glass optics",
-      "Custom engraved filigree detailing on bridge and temple arms",
-      "Includes hard leather case and microfiber cleaning cloth"
+      "Mazzucchelli Italian bio-acetate frame",
+      "5-barrel riveted stainless steel hinges",
+      "Polarized amber green lenses with anti-reflective back-coating",
+      "Includes recycled leather protective case & microfiber cloth"
     ],
-    "price": 6499,
-    "originalPrice": 8499,
-    "rating": 4.8,
-    "reviewCount": 78,
+    "price": 3299,
+    "originalPrice": 4499,
+    "rating": 4.7,
+    "reviewCount": 96,
     "images": [
       "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1574258495973-f010dfbb5371?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 11,
+    "stock": 17,
     "featured": false,
     "bestseller": false,
-    "isNew": true,
+    "isNew": false,
     "specifications": {
-      "Frame Material": "Beta-Titanium",
-      "Lens": "Category 3 Polarized Mineral Glass",
-      "Origin": "Handcrafted in Sabae, Japan"
+      "Frame Width": "142mm",
+      "Bridge": "21mm Keyhole bridge",
+      "Lens": "Category 3 Polarized UV400",
+      "Colorway": "Warm Tortoiseshell & Olive"
     },
     "tags": [
+      "Eyewear",
       "Sunglasses",
-      "Titanium",
-      "Polarized",
-      "Japan"
+      "Polarized"
     ]
   },
   {
     "id": "acc-05",
-    "name": "Hand-Stitched Bifold Cardholder in English Bridle Leather",
-    "slug": "hand-stitched-bifold-cardholder-english-bridle-leather",
+    "name": "Slim Vegetable-Tanned Bifold Card Wallet",
+    "slug": "slim-vegetable-tanned-bifold-card-wallet",
     "category": "accessories",
     "categoryName": "Accessories",
-    "subcategory": "Leather Goods",
-    "description": "Saddle-stitched by hand using durable waxed linen thread. Holds up to 10 cards and folded notes in an ultra-slim silhouette that fits unnoticed in front pockets.",
+    "subcategory": "Wallets",
+    "description": "Precision laser-cut and saddle-stitched by hand with waxed thread. Holds 8 cards and folded banknotes while remaining a razor-thin 7mm profile in your front pocket.",
     "details": [
-      "Sedgwick English Bridle Leather with burnished edges",
-      "Hand saddle-stitched for lifelong durability",
-      "4 dedicated card slots plus 2 hidden receipt pockets",
-      "Ages to a deep glossy mirror shine"
+      "Pueblo vegetable-tanned cowhide leather from Badalassi Carlo",
+      "Hand-burnished beeswax edges",
+      "RFID blocking internal shield in center compartment",
+      "Quick-access exterior thumb-slide card slot"
     ],
-    "price": 2299,
-    "originalPrice": 2999,
-    "rating": 4.9,
-    "reviewCount": 167,
+    "price": 1399,
+    "originalPrice": 1999,
+    "rating": 4.8,
+    "reviewCount": 172,
     "images": [
       "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 24,
     "featured": false,
     "bestseller": true,
     "isNew": false,
     "specifications": {
-      "Dimensions": "10.5 cm x 7.5 cm (Closed)",
-      "Capacity": "8-10 Cards + Cash",
-      "Leather": "English Bridle Cowhide"
+      "Capacity": "6-10 Cards + Folded cash",
+      "Dimensions": "10.2cm x 7.4cm x 0.7cm",
+      "Leather": "Pueblo Badalassi Carlo (Italy)",
+      "Security": "Built-in RFID blocker"
     },
     "tags": [
       "Wallet",
-      "Cardholder",
       "Leather",
-      "Handmade"
+      "EDC",
+      "Accessories"
     ]
   },
   {
     "id": "acc-06",
-    "name": "Waterproof Waxed Canvas & Leather Duffle Bag",
-    "slug": "waterproof-waxed-canvas-leather-duffle-bag",
+    "name": "Cashmere-Modal Oversized Lightweight Scarf",
+    "slug": "cashmere-modal-oversized-lightweight-scarf",
     "category": "accessories",
     "categoryName": "Accessories",
-    "subcategory": "Bags",
-    "description": "A rugged 40L weekend bag constructed from 18 oz heavy waxed cotton canvas and bridle leather trim. Weatherproof, dependable, and sized perfectly for airplane overhead bins.",
+    "subcategory": "Scarves & Footwear",
+    "description": "An airy gauze weave blending 30% Mongolian cashmere with 70% breathable Lenzing Modal. Finished with delicate hand-frayed eyelash fringes in a versatile stone heather shade.",
     "details": [
-      "18 oz Martexin heavy waxed filter canvas",
-      "Full-grain oiled leather handles and detachable shoulder strap",
-      "Heavy-gauge solid brass YKK two-way zipper",
-      "Internal zippered organizer and storm flap"
+      "30% Grade-A Mongolian Cashmere, 70% Lenzing Modal",
+      "Cloud-soft weightless warmth for travel and transitioning seasons",
+      "Hand-frayed eyelash fringe borders",
+      "Generous 200cm x 90cm wrap size"
     ],
-    "price": 7899,
-    "originalPrice": 10499,
-    "rating": 4.9,
-    "reviewCount": 118,
-    "images": [
-      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1581605405669-fcdf81165afa?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 10,
-    "featured": true,
-    "bestseller": false,
-    "isNew": false,
-    "specifications": {
-      "Capacity": "40 Liters (Carry-On Approved)",
-      "Dimensions": "52cm x 30cm x 26cm",
-      "Hardware": "Solid Cast Brass"
-    },
-    "tags": [
-      "Duffle",
-      "Travel",
-      "Waxed Canvas",
-      "Luggage"
-    ]
-  },
-  {
-    "id": "acc-07",
-    "name": "Baroque Freshwater Pearl Drop Earrings",
-    "slug": "baroque-freshwater-pearl-drop-earrings",
-    "category": "accessories",
-    "categoryName": "Accessories",
-    "subcategory": "Jewelry",
-    "description": "Each organic baroque pearl is entirely unique, suspended from a sculpted 18k gold vermeil pebble huggie hoop. Lightweight with high natural luster.",
-    "details": [
-      "100% Cultured Organic Freshwater Baroque Pearls",
-      "18K Gold Vermeil on recycled 925 sterling silver",
-      "Secure click-latch hoop closure",
-      "Hypoallergenic and nickel-free"
-    ],
-    "price": 2999,
-    "originalPrice": 3899,
+    "price": 2199,
+    "originalPrice": 2999,
     "rating": 4.8,
-    "reviewCount": 89,
+    "reviewCount": 64,
     "images": [
-      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1520903920243-00d872a2d1c9?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 15,
     "featured": false,
     "bestseller": false,
     "isNew": true,
     "specifications": {
-      "Pearl Size": "Approx 12-14 mm unique drop",
-      "Metal": "18k Gold over 925 Silver",
-      "Weight": "3.2g per earring"
+      "Dimensions": "200 x 90 cm",
+      "Material": "30% Cashmere, 70% Modal",
+      "Weight": "110g gossamer light",
+      "Care": "Gentle hand wash cold or dry clean"
+    },
+    "tags": [
+      "Scarf",
+      "Cashmere",
+      "Warmth"
+    ]
+  },
+  {
+    "id": "acc-07",
+    "name": "Minimal Solid Silver Chain Necklace",
+    "slug": "minimal-solid-silver-chain-necklace",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Jewelry",
+    "description": "A discreet 1.8mm curb link chain diamond-cut in Arezzo, Italy from recycled 925 sterling silver with a lobster clasp closure. Subtle and timeless when worn solo or layered.",
+    "details": [
+      "100% Recycled 925 Sterling Silver",
+      "Rhodium plated for tarnish resistance and bright white luster",
+      "Custom low-profile engraved lobster clasp",
+      "Hypoallergenic and nickel-safe"
+    ],
+    "price": 1899,
+    "originalPrice": 2499,
+    "rating": 4.9,
+    "reviewCount": 103,
+    "images": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 20,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Chain Width": "1.8mm Diamond Cut Curb",
+      "Chain Length": "50cm (20 inches) with 5cm extender",
+      "Metal": "Solid 925 Sterling Silver",
+      "Origin": "Arezzo, Italy"
     },
     "tags": [
       "Jewelry",
-      "Earrings",
-      "Pearls",
-      "Vermeil"
+      "Silver",
+      "Minimal"
     ]
   },
   {
     "id": "stn-01",
-    "name": "Hardbound Natural Linen Dot-Grid Journal",
-    "slug": "hardbound-natural-linen-dot-grid-journal",
+    "name": "Heirloom Linen Hardcover Daily Planner",
+    "slug": "heirloom-linen-hardcover-daily-planner",
     "category": "stationery",
     "categoryName": "Stationery",
-    "subcategory": "Notebooks",
-    "description": "Wrapped in tactile Belgian raw linen with a debossed blind logo. Filled with 224 numbered pages of fountain-pen friendly 120 GSM acid-free Munken cream paper that never bleeds.",
+    "subcategory": "Planners",
+    "description": "An undated intentional planner bound in Japanese book cloth linen with gold foil typography. Features lay-flat smyth-sewn binding and 120 GSM fountain pen-friendly bamboo paper.",
     "details": [
-      "Covered in 100% natural archival Belgian bookcloth linen",
-      "224 Numbered pages of 120 GSM Munken Print Cream paper",
-      "5mm subtle grey dot grid suited for bullet journaling and sketching",
-      "Lays completely 180° flat with Smyth-sewn binding",
-      "Dual woven grosgrain bookmark ribbons and expandable back gusset pocket"
+      "Japanese natural book-cloth linen hard cover with ribbon marker",
+      "120 GSM unbleached bamboo wood-free paper (zero bleed)",
+      "Undated format: 52 weekly spreads + 12 monthly overviews",
+      "Includes expandable back pocket and elastic closure band"
     ],
-    "price": 1399,
-    "originalPrice": 1799,
+    "price": 1499,
+    "originalPrice": 1999,
     "rating": 4.9,
-    "reviewCount": 310,
+    "reviewCount": 215,
     "images": [
+      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 42,
+    "stock": 22,
     "featured": true,
     "bestseller": true,
     "isNew": false,
     "specifications": {
-      "Dimensions": "A5 Size (148 x 210 mm)",
-      "Paper Weight": "120 GSM FSC-Certified Acid-Free",
-      "Page Count": "224 Numbered Pages",
-      "Grid": "5 mm Dot Grid"
+      "Size": "A5 (148 x 210 mm)",
+      "Pages": "224 Smyth-sewn lay-flat pages",
+      "Paper": "120 GSM Acid-Free Bamboo Paper",
+      "Cover": "Natural Japanese Linen Cloth"
     },
     "tags": [
+      "Planner",
+      "Stationery",
       "Journal",
-      "Notebook",
-      "Linen",
-      "Fountain Pen",
       "Bestseller"
     ]
   },
   {
     "id": "stn-02",
-    "name": "Solid Machined Brass Rollerball Pen",
-    "slug": "solid-machined-brass-rollerball-pen",
+    "name": "Solid Brass Hexagonal Rollerball Pen",
+    "slug": "solid-brass-hexagonal-rollerball-pen",
     "category": "stationery",
     "categoryName": "Stationery",
-    "subcategory": "Writing Instruments",
-    "description": "Turned from a solid bar of untreated architectural brass that gradually oxidizes into an antique bronze tone. Perfectly weighted with zero rattling, accepts universal Schmidt rollerball refills.",
+    "subcategory": "Pens",
+    "description": "Machined from a single hex bar of raw unlacquered brass. Perfectly weighted in the hand with a satisfying screw cap, accepting universal Schmidt ceramic rollerball refills.",
     "details": [
-      "CNC-machined from solid C3604 architectural brass",
-      "Raw untreated metal develops an individual golden patina over time",
-      "Fitted with German Schmidt 888 ceramic rollerball 0.6mm black refill",
-      "Screw-on postable cap with air-tight inner seal prevents drying out"
+      "100% Solid machined unlacquered brass",
+      "Hexagonal anti-roll barrel design",
+      "Includes pre-installed German Schmidt 0.6mm black refill",
+      "Develops an exquisite organic patina unique to your touch"
     ],
     "price": 1899,
     "originalPrice": 2499,
     "rating": 4.8,
-    "reviewCount": 165,
+    "reviewCount": 140,
     "images": [
       "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1585336261026-77cc7c3583a8?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1585336261026-7f5dd1c8a167?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 19,
+    "stock": 16,
     "featured": true,
-    "bestseller": true,
-    "isNew": false,
+    "bestseller": false,
+    "isNew": true,
     "specifications": {
-      "Length": "138 mm capped / 146 mm posted",
-      "Diameter": "9.8 mm at grip section",
-      "Weight": "48 grams (Substantial balanced heft)",
-      "Refill": "Schmidt 888 / Standard Euro G2"
+      "Weight": "48g Balanced weight",
+      "Refill": "Standard Schmidt Safety Ceramic 888 Rollerball",
+      "Dimensions": "138mm length x 10mm hex diameter",
+      "Packaging": "Recycled Kraft gift cylinder"
     },
     "tags": [
       "Pen",
       "Brass",
-      "Machined",
-      "Writing",
-      "Desk",
-      "Bestseller"
+      "Stationery",
+      "Gift"
     ]
   },
   {
     "id": "stn-03",
-    "name": "Undated Daily Focus & Project Planner",
-    "slug": "undated-daily-focus-project-planner",
+    "name": "Layflat Dot Grid Notebook Set of 3",
+    "slug": "layflat-dot-grid-notebook-set-of-3",
     "category": "stationery",
     "categoryName": "Stationery",
-    "subcategory": "Planners",
-    "description": "An undated cognitive productivity planner based on time-blocking and deliberate priority setting. Start any month or week without wasted pre-printed calendar pages.",
+    "subcategory": "Notebooks",
+    "description": "A companion trio of softcover notebooks bound with visible copper thread saddle stitching. Ideal for sketches, notes, wireframes, and bullet journaling.",
     "details": [
-      "180 Undated daily planning spreads with hourly schedule blocks",
-      "Weekly review and milestone tracking pages",
-      "Heavyweight 100 GSM FSC-certified smooth paper",
-      "Sturdy bookcloth spine with durable flexi-cover"
+      "Pack of 3 notebooks in Warm Cream, Sage, and Terracotta",
+      "100 GSM Swedish Munken cream paper with 5mm subtle dot grid",
+      "FSC certified paper stock resistant to ink feathering",
+      "64 pages per notebook"
     ],
-    "price": 1699,
-    "originalPrice": 2199,
-    "rating": 4.8,
-    "reviewCount": 142,
+    "price": 799,
+    "originalPrice": 1099,
+    "rating": 4.7,
+    "reviewCount": 189,
     "images": [
-      "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1000&q=80",
       "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 26,
+    "stock": 35,
     "featured": false,
     "bestseller": true,
-    "isNew": true,
+    "isNew": false,
     "specifications": {
-      "Dimensions": "B5 Size (176 x 250 mm)",
-      "Duration": "6 Months of intensive daily planning",
-      "Binding": "Lay-flat Swiss binding"
+      "Size": "B6 Slim (12.5 x 18 cm)",
+      "Page Count": "64 pages each (192 pages total)",
+      "Grid": "Subtle 5mm warm gray dots",
+      "Binding": "Copper thread stitch"
     },
     "tags": [
-      "Planner",
-      "Productivity",
-      "Undated",
-      "Focus"
+      "Notebook",
+      "Dot Grid",
+      "Under 999",
+      "Bestseller"
     ]
   },
   {
     "id": "stn-04",
-    "name": "Heavyweight Solid Brass Desktop Ruler (15cm)",
-    "slug": "heavyweight-solid-brass-desktop-ruler-15cm",
+    "name": "Cast Aluminum Desk Organizer Catchall",
+    "slug": "cast-aluminum-desk-organizer-catchall",
     "category": "stationery",
     "categoryName": "Stationery",
-    "subcategory": "Desk Organizers",
-    "description": "Cut from a 3.5mm thick slab of solid brass with laser-etched metric and imperial increments. Features a beveled edge that lifts effortlessly from desks.",
+    "subcategory": "Desk Accessories",
+    "description": "An architectural desk sculpture sand-cast from recycled aluminum with a sandblasted matte bead finish. Features divided channels for pens, paperclips, earphones, and keys.",
     "details": [
-      "3.5mm Heavy gauge solid architectural brass",
-      "Deep laser-engraved permanent metric millimeter markings",
-      "Beveled bottom edge for effortless lifting with one finger",
-      "Substantial 165g weight doubles as paperweight"
+      "Sand-cast recycled solid aluminum with tactile pebbled grain",
+      "4 carved geometric wells for desk essentials",
+      "Cork-padded bottom to protect wooden desktop finishes",
+      "Substantial 460g anchor weight"
     ],
-    "price": 899,
-    "originalPrice": 1199,
-    "rating": 4.7,
-    "reviewCount": 92,
+    "price": 1699,
+    "originalPrice": 2299,
+    "rating": 4.8,
+    "reviewCount": 56,
     "images": [
       "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 11,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Dimensions": "24cm L x 10cm W x 2.2cm H",
+      "Material": "100% Sand-Cast Recycled Aluminum",
+      "Finish": "Matte Bead-blasted natural silver",
+      "Weight": "460g"
+    },
+    "tags": [
+      "Desk",
+      "Organizer",
+      "Minimalist"
+    ]
+  },
+  {
+    "id": "stn-05",
+    "name": "Artisan Artist Watercolor Palette & Brush Set",
+    "slug": "artisan-artist-watercolor-palette-brush-set",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Art Supplies",
+    "description": "A curated 18-pan watercolor tin featuring rich honey-bound pigments ground from natural earth minerals, alongside two Kolinsky-grade synthetic round travel brushes.",
+    "details": [
+      "18 Hand-poured half pans made with gum arabic & wildflower honey",
+      "Exceptional lightfastness and radiant transparency",
+      "Compact enamel tin with integrated fold-out mixing wells",
+      "Includes Size 4 and Size 8 travel pocket round brushes"
+    ],
+    "price": 2499,
+    "originalPrice": 3499,
+    "rating": 4.9,
+    "reviewCount": 74,
+    "images": [
+      "https://images.unsplash.com/photo-1513364776144-60967b0f800f?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1579783900882-c0d3dad7b119?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 8,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Colors": "18 Mineral Earth & Botanical Pigments",
+      "Binder": "Natural Kordofan Gum Arabic + Raw Honey",
+      "Tin Size": "22 x 7 x 2 cm",
+      "Brushes": "2 Precision travel synthetic rounds"
+    },
+    "tags": [
+      "Art",
+      "Watercolor",
+      "Craft"
+    ]
+  },
+  {
+    "id": "stn-06",
+    "name": "Machined Brass Ruler & Paperweight",
+    "slug": "machined-brass-ruler-paperweight",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Desk Accessories",
+    "description": "A substantial 15cm drafting ruler milled from solid brass with laser-etched metric and imperial increments. Chamfered along both edges for ink-free ruling.",
+    "details": [
+      "Milled from 3.5mm thick solid brass bar stock",
+      "Laser-engraved high-precision metric and imperial markings",
+      "Chamfered pen edge prevents ink bleeding onto paper",
+      "Doubles as an elegant heavy paperweight"
+    ],
+    "price": 699,
+    "originalPrice": 999,
+    "rating": 4.8,
+    "reviewCount": 92,
+    "images": [
       "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1585336261026-77cc7c3583a8?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 28,
     "featured": false,
@@ -2280,12 +1592,12 @@ export const products = [
     ]
   },
   {
-    "id": "stn-05",
+    "id": "stn-07",
     "name": "Woven Cotton Desk Mat & Mouse Pad (XL)",
     "slug": "woven-cotton-desk-mat-mouse-pad-xl",
     "category": "stationery",
     "categoryName": "Stationery",
-    "subcategory": "Desk Organizers",
+    "subcategory": "Desk Accessories",
     "description": "An oversized desk pad woven with organic cotton canvas top and bonded to a textured natural tree rubber base. Softens keyboard acoustics and cushions wrists through long work sessions.",
     "details": [
       "High-density water-resistant organic cotton twill surface",
@@ -2299,8 +1611,7 @@ export const products = [
     "reviewCount": 130,
     "images": [
       "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 20,
     "featured": false,
@@ -2319,57 +1630,3011 @@ export const products = [
     ]
   },
   {
-    "id": "stn-06",
-    "name": "Solid Black Walnut Wood Desk Organizer & Tray",
-    "slug": "solid-black-walnut-wood-desk-organizer-tray",
-    "category": "stationery",
-    "categoryName": "Stationery",
-    "subcategory": "Desk Organizers",
-    "description": "Milled from a single piece of kiln-dried American black walnut with smooth scooped compartments for pens, paper clips, and phone stand.",
+    "id": "fsh-08",
+    "name": "Double-Breasted Italian Cotton Trench Coat",
+    "slug": "double-breasted-italian-cotton-trench-coat",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Jackets & Knitwear",
+    "description": "Tailored in water-repellent dense Italian cotton gabardine with fluid storm flap, buffalo horn buttons, and an oversized self-tie waist belt.",
     "details": [
-      "100% Solid American Black Walnut with satin oil finish",
-      "Curved scooped bays for easy pen and clip retrieval",
-      "Dedicated viewing slot holds iPhone or iPad upright",
-      "Cork padded base prevents desk scratches"
+      "Water-repellent 100% Italian cotton gabardine (380 GSM)",
+      "Classic storm flap with raglan sleeves",
+      "Detachable waist belt with solid brass buckle"
     ],
-    "price": 2499,
-    "originalPrice": 3299,
+    "price": 8499,
+    "originalPrice": 10999,
     "rating": 4.9,
-    "reviewCount": 88,
+    "reviewCount": 74,
     "images": [
-      "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1539571696357-5a69c17a67c6?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 9,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Material": "100% Italian Cotton Gabardine",
+      "Length": "Calf Length (118 cm)"
+    },
+    "tags": [
+      "Trench",
+      "Outerwear",
+      "Tailored",
+      "Luxury"
+    ]
+  },
+  {
+    "id": "fsh-09",
+    "name": "Mongolian Cashmere Ribbed Mock-Neck Sweater",
+    "slug": "mongolian-cashmere-ribbed-mock-neck-sweater",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Jackets & Knitwear",
+    "description": "Combine Grade-A Mongolian cashmere with extrafine merino wool in an all-over micro fisherman rib with raglan shoulders.",
+    "details": [
+      "70% Extrafine Merino Wool, 30% Grade-A Cashmere",
+      "3D seamless whole-garment knit",
+      "Soft structured mock-neck"
+    ],
+    "price": 4999,
+    "originalPrice": 6499,
+    "rating": 4.9,
+    "reviewCount": 118,
+    "images": [
+      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 14,
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Composition": "70% Merino, 30% Cashmere",
+      "Fit": "Regular Relaxed"
+    },
+    "tags": [
+      "Cashmere",
+      "Knitwear",
+      "Winter",
+      "Luxury"
+    ]
+  },
+  {
+    "id": "fsh-10",
+    "name": "Pleated Straight-Leg Tropical Wool Trousers",
+    "slug": "pleated-straight-leg-tropical-wool-trousers",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Jeans & Trousers",
+    "description": "Double forward pleats and a relaxed straight leg spun from breathable high-twist Super 110s tropical wool that resists creasing all day.",
+    "details": [
+      "100% Super 110s tropical virgin wool",
+      "Curved French waistband with button tab",
+      "Relaxed straight-leg drape"
+    ],
+    "price": 4299,
+    "originalPrice": 5499,
+    "rating": 4.8,
+    "reviewCount": 92,
+    "images": [
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 16,
     "featured": false,
     "bestseller": true,
     "isNew": false,
     "specifications": {
-      "Dimensions": "30cm x 12cm x 2.5cm",
-      "Wood": "Kiln-dried American Walnut",
-      "Weight": "540g"
+      "Material": "100% Virgin Wool",
+      "Rise": "Mid-to-High Rise"
     },
     "tags": [
-      "Wood",
-      "Organizer",
-      "Desk",
-      "Walnut"
+      "Trousers",
+      "Tailored",
+      "Wool",
+      "Formal"
     ]
   },
   {
-    "id": "stn-07",
-    "name": "Archival Pigment Fineliner Technical Pen Set (6 Pens)",
-    "slug": "archival-pigment-fineliner-technical-pen-set",
+    "id": "fsh-11",
+    "name": "Selvedge Japanese Denim Trucker Jacket",
+    "slug": "selvedge-japanese-denim-trucker-jacket",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Jackets & Knitwear",
+    "description": "13.5 oz Kurabo shuttle-loom selvedge denim in a rich one-wash dark indigo finish with antique copper donut buttons and pleated front.",
+    "details": [
+      "13.5 oz Okayama Japanese selvedge denim",
+      "Classic Type II workwear silhouette",
+      "Red selvedge ID interior placket"
+    ],
+    "price": 5299,
+    "originalPrice": 6999,
+    "rating": 4.8,
+    "reviewCount": 96,
+    "images": [
+      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1551537482-f2075a1d41f2?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 11,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Denim Weight": "13.5 oz One-Wash",
+      "Origin": "Milled in Okayama"
+    },
+    "tags": [
+      "Denim",
+      "Selvedge",
+      "Jacket",
+      "Heritage"
+    ]
+  },
+  {
+    "id": "fsh-12",
+    "name": "Silk Bias-Cut Slip Evening Dress",
+    "slug": "silk-bias-cut-slip-evening-dress",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Dresses",
+    "description": "Cut on the true 45-degree bias from 22-momme Grade 6A mulberry silk charmeuse that skims cleanly with a fluid drape.",
+    "details": [
+      "100% Grade 6A Mulberry Silk (22 Momme)",
+      "True bias cut for natural movement",
+      "Adjustable delicate rouleau straps"
+    ],
+    "price": 6999,
+    "originalPrice": 8999,
+    "rating": 4.9,
+    "reviewCount": 64,
+    "images": [
+      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 8,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Material": "100% Mulberry Silk",
+      "Length": "Midi/Maxi"
+    },
+    "tags": [
+      "Silk",
+      "Dress",
+      "Evening",
+      "Luxury"
+    ]
+  },
+  {
+    "id": "fsh-13",
+    "name": "Crisp Poplin Oversized Studio Shirt",
+    "slug": "crisp-poplin-oversized-studio-shirt",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Shirts",
+    "description": "Architectural boxy shirt woven from compact 80s 2-ply organic cotton poplin with elongated cuffs and French seams.",
+    "details": [
+      "80s 2-Ply Organic Cotton Poplin",
+      "French seams inside and out",
+      "Genuine mother-of-pearl buttons"
+    ],
+    "price": 2499,
+    "originalPrice": 3299,
+    "rating": 4.8,
+    "reviewCount": 158,
+    "images": [
+      "https://images.unsplash.com/photo-1603252109303-a151d84b7012?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1621072156002-e2fccdc0b176?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 22,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Material": "100% Organic Cotton Poplin",
+      "Fit": "Oversized"
+    },
+    "tags": [
+      "Poplin",
+      "Shirt",
+      "Minimal",
+      "Studio"
+    ]
+  },
+  {
+    "id": "fsh-14",
+    "name": "Vintage Distressed Lambskin Biker Jacket",
+    "slug": "vintage-distressed-lambskin-biker-jacket",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Jackets & Knitwear",
+    "description": "Supple full-grain lambskin leather hand-rubbed for patina with asymmetrical antique nickel hardware and quilted cupro lining.",
+    "details": [
+      "100% Full-Grain Lambskin Leather",
+      "Heavyweight antique silver zippers",
+      "Quilted breathable cupro lining"
+    ],
+    "price": 12499,
+    "originalPrice": 15999,
+    "rating": 4.9,
+    "reviewCount": 44,
+    "images": [
+      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1520975916090-3105956dac38?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 5,
+    "featured": true,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Leather": "Full-Grain Lambskin",
+      "Hardware": "Antique Nickel Brass"
+    },
+    "tags": [
+      "Leather",
+      "Jacket",
+      "Biker",
+      "Luxury"
+    ]
+  },
+  {
+    "id": "fsh-15",
+    "name": "Minimalist Chunky Box-Calf Loafers",
+    "slug": "minimalist-chunky-box-calf-loafers",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Footwear",
+    "description": "Handcrafted in Porto from smooth box calfskin on an ultralight blown EVA lug sole with Goodyear welted construction.",
+    "details": [
+      "100% Smooth Box Calfskin",
+      "Lightweight lug sole",
+      "Cushioned calfskin insole"
+    ],
+    "price": 6499,
+    "originalPrice": 8499,
+    "rating": 4.8,
+    "reviewCount": 97,
+    "images": [
+      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 10,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Upper": "Calf Leather",
+      "Origin": "Handcrafted in Porto"
+    },
+    "tags": [
+      "Footwear",
+      "Loafers",
+      "Leather"
+    ]
+  },
+  {
+    "id": "fsh-16",
+    "name": "Organic Cotton Slub Henley Longsleeve",
+    "slug": "organic-cotton-slub-henley-longsleeve",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "T-Shirts",
+    "description": "Textured 260 GSM slub-yarn organic cotton henley with corozo nut buttons and pre-shrunk relaxed fit.",
+    "details": [
+      "100% GOTS Organic Slub Cotton",
+      "Natural corozo nut 3-button placket",
+      "Reinforced rib cuffs"
+    ],
+    "price": 1799,
+    "originalPrice": 2399,
+    "rating": 4.7,
+    "reviewCount": 112,
+    "images": [
+      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 30,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Material": "260 GSM Slub Cotton",
+      "Neck": "Henley 3-Button"
+    },
+    "tags": [
+      "T-Shirt",
+      "Henley",
+      "Organic",
+      "Everyday"
+    ]
+  },
+  {
+    "id": "fsh-17",
+    "name": "Drop-Shoulder Boxy Heavy Jersey Tee (3-Pack)",
+    "slug": "drop-shoulder-boxy-heavy-jersey-tee-pack",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "T-Shirts",
+    "description": "Essential trio in Bone, Charcoal, and Sage knitted from compact 245 GSM ring-spun cotton.",
+    "details": [
+      "Set of 3: Bone White, Washed Charcoal, Sage Olive",
+      "245 GSM compact combed jersey",
+      "Zero-twist anti-torque side seams"
+    ],
+    "price": 3499,
+    "originalPrice": 4499,
+    "rating": 4.9,
+    "reviewCount": 204,
+    "images": [
+      "https://images.unsplash.com/photo-1583743814966-8936f5b7be1a?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 25,
+    "featured": false,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Pack Size": "3 T-Shirts",
+      "Weight": "245 GSM"
+    },
+    "tags": [
+      "Tee",
+      "Bundle",
+      "Essentials"
+    ]
+  },
+  {
+    "id": "fsh-18",
+    "name": "Wide-Leg Pleated Linen Resort Trousers",
+    "slug": "wide-leg-pleated-linen-resort-trousers",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Jeans & Trousers",
+    "description": "Airy high-waisted trousers in heavyweight 220 GSM Belgian linen with fluid wide leg and concealed drawstring.",
+    "details": [
+      "100% Heavy Belgian Flax Linen (220 GSM)",
+      "High-waisted relaxed cut",
+      "Hidden internal waist tie"
+    ],
+    "price": 3499,
+    "originalPrice": 4499,
+    "rating": 4.8,
+    "reviewCount": 83,
+    "images": [
+      "https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 19,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Material": "100% Linen (220 GSM)",
+      "Fit": "Relaxed Wide Leg"
+    },
+    "tags": [
+      "Linen",
+      "Trousers",
+      "Summer",
+      "Wide Leg"
+    ]
+  },
+  {
+    "id": "offcut-0",
+    "name": "Winged Graphic Heavy Tee",
+    "slug": "offcut-winged-skull-tee",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Streetwear",
+    "collection": "offcut",
+    "offcutIndex": 0,
+    "description": "Heavyweight 280 GSM washed charcoal jersey with archival chest & back botanical wing screenprint. Cut in a relaxed boxy block.",
+    "details": [
+      "Velora Atelier Rail — Small-Batch Release",
+      "Heavyweight Japanese-milled organic cotton jersey",
+      "Custom woven Velora Atelier neck label"
+    ],
+    "price": 3999,
+    "originalPrice": 4999,
+    "rating": 4.9,
+    "reviewCount": 40,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=2048&q=90"
+    ],
+    "spriteCrop": {
+      "index": 0
+    },
+    "stock": 8,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Collection": "Velora Atelier",
+      "Edition": "Small-Batch Craft",
+      "Cut": "Boxy Drop Shoulder",
+      "Fabric": "280 GSM ring-spun organic cotton jersey",
+      "Origin": "Small-batch knitted in Wakayama, Japan",
+      "Care": "Cold gentle wash inside out, line dry in shade"
+    },
+    "tags": [
+      "Atelier",
+      "Streetwear",
+      "Small Batch",
+      "The Atelier Rail"
+    ]
+  },
+  {
+    "id": "offcut-1",
+    "name": "Heavy Blank Tee — Black",
+    "slug": "offcut-heavy-blank-tee-black",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Streetwear",
+    "collection": "offcut",
+    "offcutIndex": 1,
+    "description": "Our foundational Atelier block in 300 GSM pigment-dyed deep charcoal-black cotton with a thick 1.4-inch mock rib collar.",
+    "details": [
+      "Velora Atelier Rail — Small-Batch Release",
+      "Heavyweight Japanese-milled organic cotton jersey",
+      "Custom woven Velora Atelier neck label"
+    ],
+    "price": 3199,
+    "originalPrice": 3999,
+    "rating": 4.9,
+    "reviewCount": 47,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=2048&q=90"
+    ],
+    "spriteCrop": {
+      "index": 1
+    },
+    "stock": 12,
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Collection": "Velora Atelier",
+      "Edition": "Small-Batch Craft",
+      "Cut": "Boxy Drop Shoulder",
+      "Fabric": "300 GSM pigment-dyed combed cotton jersey",
+      "Origin": "Milled and finished in Osaka, Japan",
+      "Care": "Machine wash cold separately, dry flat"
+    },
+    "tags": [
+      "Atelier",
+      "Streetwear",
+      "Small Batch",
+      "The Atelier Rail"
+    ]
+  },
+  {
+    "id": "offcut-2",
+    "name": "Heavy Blank Tee — Chalk White",
+    "slug": "offcut-heavy-blank-tee-white",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Streetwear",
+    "collection": "offcut",
+    "offcutIndex": 2,
+    "description": "Natural chalk white 300 GSM open-end carded organic cotton jersey cut with wide shoulders and clean cropped proportion.",
+    "details": [
+      "Velora Atelier Rail — Small-Batch Release",
+      "Heavyweight Japanese-milled organic cotton jersey",
+      "Custom woven Velora Atelier neck label"
+    ],
+    "price": 3199,
+    "originalPrice": 3999,
+    "rating": 4.9,
+    "reviewCount": 54,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=2048&q=90"
+    ],
+    "spriteCrop": {
+      "index": 2
+    },
+    "stock": 14,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Collection": "Velora Atelier",
+      "Edition": "Small-Batch Craft",
+      "Cut": "Boxy Drop Shoulder",
+      "Fabric": "300 GSM open-end carded organic cotton",
+      "Origin": "Milled in Kojima, Japan",
+      "Care": "Cold wash with mild plant detergent, line dry"
+    },
+    "tags": [
+      "Atelier",
+      "Streetwear",
+      "Small Batch",
+      "The Atelier Rail"
+    ]
+  },
+  {
+    "id": "offcut-3",
+    "name": "Atelier Heavy Longsleeve",
+    "slug": "offcut-offcut-longsleeve",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Streetwear",
+    "collection": "offcut",
+    "offcutIndex": 3,
+    "description": "320 GSM heavyweight longsleeve with archival sleeve typography, ribbed cuffs, and soft enzyme-washed patina.",
+    "details": [
+      "Velora Atelier Rail — Small-Batch Release",
+      "Heavyweight enzyme-washed cotton jersey",
+      "Custom woven Velora Atelier neck label"
+    ],
+    "price": 4599,
+    "originalPrice": 5699,
+    "rating": 4.9,
+    "reviewCount": 61,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=2048&q=90"
+    ],
+    "spriteCrop": {
+      "index": 3
+    },
+    "stock": 7,
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Collection": "Velora Atelier",
+      "Edition": "Small-Batch Craft",
+      "Cut": "Boxy Drop Shoulder",
+      "Fabric": "320 GSM enzyme-washed heavy cotton jersey",
+      "Origin": "Cut and sewn in Porto, Portugal",
+      "Care": "Cold wash inside out, reshape damp, warm iron"
+    },
+    "tags": [
+      "Atelier",
+      "Streetwear",
+      "Small Batch",
+      "The Atelier Rail"
+    ]
+  },
+  {
+    "id": "offcut-4",
+    "name": "Rose & Chain Heavy Tee",
+    "slug": "offcut-rose-chain-tee",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Streetwear",
+    "collection": "offcut",
+    "offcutIndex": 4,
+    "description": "Soft sulfur-washed vintage slate tee featuring monochrome botanical rose & chain water-based print.",
+    "details": [
+      "Velora Atelier Rail — Small-Batch Release",
+      "Heavyweight single-jersey cotton with water-based ink",
+      "Custom woven Velora Atelier neck label"
+    ],
+    "price": 4299,
+    "originalPrice": 5299,
+    "rating": 4.9,
+    "reviewCount": 68,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=2048&q=90"
+    ],
+    "spriteCrop": {
+      "index": 4
+    },
+    "stock": 6,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Collection": "Velora Atelier",
+      "Edition": "Small-Batch Craft",
+      "Cut": "Boxy Drop Shoulder",
+      "Fabric": "270 GSM sulfur-washed single-jersey cotton",
+      "Origin": "Water-based screenprinted in Jaipur, India",
+      "Care": "Hand wash cold or delicate cycle, dry flat"
+    },
+    "tags": [
+      "Atelier",
+      "Streetwear",
+      "Small Batch",
+      "The Atelier Rail"
+    ]
+  },
+  {
+    "id": "offcut-5",
+    "name": "Melton Wool Varsity Jacket",
+    "slug": "offcut-varsity-jacket",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Streetwear",
+    "collection": "offcut",
+    "offcutIndex": 5,
+    "description": "24 oz brushed Melton wool body paired with full-grain sleeves, tonal chenille patch, and quilted satin interior.",
+    "details": [
+      "Velora Atelier Rail — Small-Batch Release",
+      "Heavyweight virgin wool body with supple sleeves",
+      "Custom woven Velora Atelier neck label"
+    ],
+    "price": 19999,
+    "originalPrice": 24999,
+    "rating": 4.9,
+    "reviewCount": 75,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=2048&q=90"
+    ],
+    "spriteCrop": {
+      "index": 5
+    },
+    "stock": 4,
+    "featured": false,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Collection": "Velora Atelier",
+      "Edition": "Small-Batch Craft",
+      "Cut": "Relaxed Varsity Block",
+      "Fabric": "24 oz brushed Melton wool & full-grain trim",
+      "Origin": "Tailored in small runs in Biella, Italy",
+      "Care": "Spot clean sleeves, specialist dry clean only"
+    },
+    "tags": [
+      "Atelier",
+      "Streetwear",
+      "Small Batch",
+      "The Atelier Rail"
+    ]
+  },
+  {
+    "id": "offcut-6",
+    "name": "Archive Edition Longsleeve",
+    "slug": "offcut-no-restocks-longsleeve",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Streetwear",
+    "collection": "offcut",
+    "offcutIndex": 6,
+    "description": "Limited-numbered back print in crackle ink on heavyweight combed jersey. Individually batch-stamped per capsule.",
+    "details": [
+      "Velora Atelier Rail — Small-Batch Release",
+      "Heavyweight Japanese-milled double-combed cotton",
+      "Custom woven Velora Atelier neck label"
+    ],
+    "price": 4899,
+    "originalPrice": 5999,
+    "rating": 4.9,
+    "reviewCount": 82,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=2048&q=90"
+    ],
+    "spriteCrop": {
+      "index": 6
+    },
+    "stock": 5,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Collection": "Velora Atelier",
+      "Edition": "Small-Batch Craft",
+      "Cut": "Boxy Drop Shoulder",
+      "Fabric": "310 GSM double-combed cotton jersey",
+      "Origin": "Printed and numbered in Wakayama, Japan",
+      "Care": "Cold gentle wash, avoid tumble drying"
+    },
+    "tags": [
+      "Atelier",
+      "Streetwear",
+      "Small Batch",
+      "The Atelier Rail"
+    ]
+  },
+  {
+    "id": "offcut-7",
+    "name": "Arch Logo Loopback Hoodie",
+    "slug": "offcut-arch-logo-hoodie",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Streetwear",
+    "collection": "offcut",
+    "offcutIndex": 7,
+    "description": "520 GSM cross-grain loopback French terry hoodie featuring tonal embroidery and structured double-lined hood.",
+    "details": [
+      "Velora Atelier Rail — Small-Batch Release",
+      "Heavyweight circular-knitted loopback French terry",
+      "Custom woven Velora Atelier neck label"
+    ],
+    "price": 7999,
+    "originalPrice": 9999,
+    "rating": 4.9,
+    "reviewCount": 89,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=2048&q=90"
+    ],
+    "spriteCrop": {
+      "index": 7
+    },
+    "stock": 6,
+    "featured": false,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Collection": "Velora Atelier",
+      "Edition": "Small-Batch Craft",
+      "Cut": "Boxy Drop Shoulder",
+      "Fabric": "520 GSM cross-grain loopback French terry",
+      "Origin": "Looped on vintage circular knitters in Wakayama",
+      "Care": "Cold wash inside out, reshape hood, dry flat"
+    },
+    "tags": [
+      "Atelier",
+      "Streetwear",
+      "Small Batch",
+      "The Atelier Rail"
+    ]
+  },
+  {
+    "id": "offcut-8",
+    "name": "Botanical Thorn Heart Tee",
+    "slug": "offcut-barbed-heart-tee",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Streetwear",
+    "collection": "offcut",
+    "offcutIndex": 8,
+    "description": "Washed onyx cotton blank featuring bespoke thorn-heart illustration and raw blind-stitched hem.",
+    "details": [
+      "Velora Atelier Rail — Small-Batch Release",
+      "Pigment-dyed combed organic cotton jersey",
+      "Custom woven Velora Atelier neck label"
+    ],
+    "price": 3999,
+    "originalPrice": 4999,
+    "rating": 4.9,
+    "reviewCount": 96,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=2048&q=90"
+    ],
+    "spriteCrop": {
+      "index": 8
+    },
+    "stock": 9,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Collection": "Velora Atelier",
+      "Edition": "Small-Batch Craft",
+      "Cut": "Boxy Drop Shoulder",
+      "Fabric": "290 GSM washed onyx organic cotton blank",
+      "Origin": "Pigment-finished in Guimarães, Portugal",
+      "Care": "Gentle cold wash, never bleach, hang dry"
+    },
+    "tags": [
+      "Atelier",
+      "Streetwear",
+      "Small Batch",
+      "The Atelier Rail"
+    ]
+  },
+  {
+    "id": "offcut-9",
+    "name": "Sun-Faded Zip Hoodie",
+    "slug": "offcut-black-zip-hoodie",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Streetwear",
+    "collection": "offcut",
+    "offcutIndex": 9,
+    "description": "Full two-way brushed gunmetal zipper hoodie in 500 GSM sun-faded fleece with dropped shoulders.",
+    "details": [
+      "Velora Atelier Rail — Small-Batch Release",
+      "Heavyweight sun-faded loopback fleece",
+      "Custom woven Velora Atelier neck label"
+    ],
+    "price": 8299,
+    "originalPrice": 10299,
+    "rating": 4.9,
+    "reviewCount": 103,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=2048&q=90"
+    ],
+    "spriteCrop": {
+      "index": 9
+    },
+    "stock": 5,
+    "featured": false,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Collection": "Velora Atelier",
+      "Edition": "Small-Batch Craft",
+      "Cut": "Boxy Drop Shoulder",
+      "Fabric": "500 GSM sun-faded cotton loopback fleece",
+      "Origin": "Assembled with brushed hardware in Porto, Portugal",
+      "Care": "Zip closed before cold wash, air dry away from heat"
+    },
+    "tags": [
+      "Atelier",
+      "Streetwear",
+      "Small Batch",
+      "The Atelier Rail"
+    ]
+  },
+  {
+    "id": "maison-t1",
+    "maisonKey": "t1",
+    "maisonStore": "norra",
+    "collection": "maison",
+    "name": "Atelier Sculpted Off-Shoulder Top",
+    "slug": "maison-norra-off-shoulder-top",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Shirts",
+    "description": "Sculpted ivory jersey off-shoulder top with clean folded neckline and second-skin breathable stretch.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Sourced from conscious boutique textile workshops",
+      "Pairs easily across skirts, footwear and leather bags"
+    ],
+    "price": 2499,
+    "originalPrice": 3199,
+    "rating": 4.9,
+    "reviewCount": 45,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 0,
+      "r": 0,
+      "key": "t1"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Velora Atelier",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "minimal",
+      "soft",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-t2",
+    "maisonKey": "t2",
+    "maisonStore": "meridian",
+    "collection": "maison",
+    "name": "Everyday Ribbed Modal Turtleneck",
+    "slug": "maison-meridian-ribbed-turtleneck",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Jackets & Knitwear",
+    "description": "Fine-gauge jet black ribbed modal-wool turtleneck designed for effortless modular layering.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Sourced from conscious boutique textile workshops",
+      "Pairs easily across skirts, footwear and leather bags"
+    ],
+    "price": 2899,
+    "originalPrice": 3599,
+    "rating": 4.9,
+    "reviewCount": 56,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 1,
+      "r": 0,
+      "key": "t2"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Everyday Edit",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "minimal",
+      "sharp",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-t3",
+    "maisonKey": "t3",
+    "maisonStore": "lune",
+    "collection": "maison",
+    "name": "Linen & Light Cropped Knit Cardigan",
+    "slug": "maison-lune-co-cropped-knit-cardigan",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Jackets & Knitwear",
+    "description": "Rich bordeaux cropped cardigan spun from soft brushed alpaca-merino yarn with tonal buttons.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Sourced from conscious boutique textile workshops",
+      "Pairs easily across skirts, footwear and leather bags"
+    ],
+    "price": 3799,
+    "originalPrice": 4699,
+    "rating": 4.9,
+    "reviewCount": 67,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 2,
+      "r": 0,
+      "key": "t3"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Linen & Light",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "romantic",
+      "wine",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-k1",
+    "maisonKey": "k1",
+    "maisonStore": "meridian",
+    "collection": "maison",
+    "name": "Everyday Pleated Wool Mini Skirt",
+    "slug": "maison-meridian-pleated-mini-skirt",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Dresses",
+    "description": "Crisp charcoal wool-blend knife-pleat mini skirt with concealed side closure.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Sourced from conscious boutique textile workshops",
+      "Pairs easily across tops, footwear and leather bags"
+    ],
+    "price": 4199,
+    "originalPrice": 5299,
+    "rating": 4.9,
+    "reviewCount": 50,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 0,
+      "r": 1,
+      "key": "k1"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Everyday Edit",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "minimal",
+      "sharp",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-k2",
+    "maisonKey": "k2",
+    "maisonStore": "norra",
+    "collection": "maison",
+    "name": "Atelier Raw Denim Mini Skirt",
+    "slug": "maison-norra-raw-denim-mini-skirt",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Jeans & Trousers",
+    "description": "Vintage light-wash organic cotton denim skirt with contrast tobacco topstitching.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Sourced from conscious boutique textile workshops",
+      "Pairs easily across tops, footwear and leather bags"
+    ],
+    "price": 3299,
+    "originalPrice": 4199,
+    "rating": 4.9,
+    "reviewCount": 61,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 1,
+      "r": 1,
+      "key": "k2"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Velora Atelier",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "casual",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-k3",
+    "maisonKey": "k3",
+    "maisonStore": "ode",
+    "collection": "maison",
+    "name": "Earth & Loom Bouclé Tweed Skirt",
+    "slug": "maison-ode-studio-boucl-tweed-skirt",
+    "category": "fashion",
+    "categoryName": "Fashion",
+    "subcategory": "Dresses",
+    "description": "Cream French bouclé tweed mini skirt interwoven with subtle textured slub yarns.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Sourced from conscious boutique textile workshops",
+      "Pairs easily across tops, footwear and leather bags"
+    ],
+    "price": 4999,
+    "originalPrice": 6299,
+    "rating": 4.9,
+    "reviewCount": 72,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 2,
+      "r": 1,
+      "key": "k3"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Earth & Loom",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "romantic",
+      "soft",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-s1",
+    "maisonKey": "s1",
+    "maisonStore": "norra",
+    "collection": "maison",
+    "name": "Atelier Calfskin Knee Boots",
+    "slug": "maison-norra-leather-knee-boots",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Scarves & Footwear",
+    "description": "Sleek black calfskin knee-high riding boots with sculpted block heel and architectural square toe.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Sourced from conscious artisanal shoemakers",
+      "Pairs easily across skirts, knitwear and leather bags"
+    ],
+    "price": 10999,
+    "originalPrice": 13499,
+    "rating": 4.9,
+    "reviewCount": 55,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 0,
+      "r": 2,
+      "key": "s1"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Velora Atelier",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "minimal",
+      "sharp",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-s2",
+    "maisonKey": "s2",
+    "maisonStore": "ode",
+    "collection": "maison",
+    "name": "Earth & Loom Leather Court Sneakers",
+    "slug": "maison-ode-studio-leather-sneakers",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Scarves & Footwear",
+    "description": "Minimalist chalk-white full-grain court sneakers paired with ribbed organic cotton crew socks.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Sourced from conscious artisanal shoemakers",
+      "Pairs easily across denim, knits and everyday bags"
+    ],
+    "price": 7499,
+    "originalPrice": 9299,
+    "rating": 4.9,
+    "reviewCount": 66,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 1,
+      "r": 2,
+      "key": "s2"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Earth & Loom",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "casual",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-s3",
+    "maisonKey": "s3",
+    "maisonStore": "lune",
+    "collection": "maison",
+    "name": "Linen & Light Oxblood Knee Boots",
+    "slug": "maison-lune-co-wine-knee-boots",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Scarves & Footwear",
+    "description": "Glazed oxblood burgundy leather heeled knee boots with slender flared shaft.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Sourced from conscious artisanal shoemakers",
+      "Pairs easily across skirts, knits and leather bags"
+    ],
+    "price": 11499,
+    "originalPrice": 14299,
+    "rating": 4.9,
+    "reviewCount": 77,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 2,
+      "r": 2,
+      "key": "s3"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Linen & Light",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "romantic",
+      "wine",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-g1",
+    "maisonKey": "g1",
+    "maisonStore": "ode",
+    "collection": "maison",
+    "name": "Earth & Loom Buckle Shoulder Bag",
+    "slug": "maison-ode-studio-buckle-shoulder-bag",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Bags",
+    "description": "Smooth black box-leather crescent shoulder bag finished with brushed silver buckle hardware.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Crafted in full-grain vegetable-tanned leather",
+      "Pairs effortlessly across curated Fitting Room silhouettes"
+    ],
+    "price": 15499,
+    "originalPrice": 18999,
+    "rating": 4.9,
+    "reviewCount": 60,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 0,
+      "r": 3,
+      "key": "g1"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Earth & Loom",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "minimal",
+      "sharp",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-g2",
+    "maisonKey": "g2",
+    "maisonStore": "lune",
+    "collection": "maison",
+    "name": "Linen & Light Quilted Mini Bag",
+    "slug": "maison-lune-co-quilted-mini-bag",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Bags",
+    "description": "Soft cream diamond-quilted lambskin top-handle pochette with delicate linked strap.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Crafted in supple quilted lambskin",
+      "Pairs effortlessly across curated Fitting Room silhouettes"
+    ],
+    "price": 12999,
+    "originalPrice": 15999,
+    "rating": 4.9,
+    "reviewCount": 71,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 1,
+      "r": 3,
+      "key": "g2"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Linen & Light",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "romantic",
+      "soft",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "maison-g3",
+    "maisonKey": "g3",
+    "maisonStore": "meridian",
+    "collection": "maison",
+    "name": "Everyday Oxblood Top-Handle Bag",
+    "slug": "maison-meridian-wine-top-handle-bag",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Bags",
+    "description": "Architectural trapeze top-handle bag in polished burgundy palmellato leather.",
+    "details": [
+      "Featured in The Velora Fitting Room",
+      "Crafted in textured palmellato leather",
+      "Pairs effortlessly across curated Fitting Room silhouettes"
+    ],
+    "price": 14499,
+    "originalPrice": 17999,
+    "rating": 4.9,
+    "reviewCount": 82,
+    "images": [
+      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261113_132845_faa91ba1-ab25-49d9-8de1-44b84b0d65f7.png&w=1000&q=88"
+    ],
+    "sheetCrop": {
+      "c": 2,
+      "r": 3,
+      "key": "g3"
+    },
+    "stock": 10,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Edit": "Everyday Edit",
+      "Studio": "Velora Fitting Room"
+    },
+    "tags": [
+      "romantic",
+      "wine",
+      "Velora Fitting Room",
+      "Try-On"
+    ]
+  },
+  {
+    "id": "bty-08",
+    "name": "Velvet Cloud Cheek & Lip Botanical Tint",
+    "slug": "velvet-cloud-cheek-lip-botanical-tint",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Makeup",
+    "description": "Whipped pillow-soft mineral pigment infused with hibiscus extract and meadowfoam oil for a seamless cashmere-matte flush on cheeks and lips.",
+    "details": [
+      "100% Iron-oxide clean mineral pigments",
+      "Non-drying squalane and hibiscus butter base",
+      "Buildable sheer-to-editorial payoff"
+    ],
+    "price": 1199,
+    "originalPrice": 1499,
+    "rating": 4.9,
+    "reviewCount": 162,
+    "images": [
+      "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1631729371254-42c2892f0167?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 28,
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Weight": "10 ml",
+      "Shade": "Spiced Fig / Terracotta Rose"
+    },
+    "tags": [
+      "Makeup",
+      "Lip Tint",
+      "Blush",
+      "Clean Beauty"
+    ]
+  },
+  {
+    "id": "bty-09",
+    "name": "Luminous Silk Skin Serum Tint",
+    "slug": "luminous-silk-serum-tint",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Makeup",
+    "description": "Breathable second-skin complexion veil combining light-reflecting minerals with niacinamide and plant squalane for a dewy glass-skin finish.",
+    "details": [
+      "2% Niacinamide + Hyaluronic Acid",
+      "Weightless breathable light coverage",
+      "Fragrance-free and non-comedogenic"
+    ],
+    "price": 1899,
+    "originalPrice": 2399,
+    "rating": 4.8,
+    "reviewCount": 118,
+    "images": [
+      "https://images.unsplash.com/photo-1631729371254-42c2892f0167?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1598440947619-2c35fc9aa908?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 20,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Size": "30 ml Dropper",
+      "Finish": "Natural Dewy"
+    },
+    "tags": [
+      "Makeup",
+      "Skin Tint",
+      "Serum"
+    ]
+  },
+  {
+    "id": "bty-10",
+    "name": "Botanical Length & Lift Tubing Mascara",
+    "slug": "botanical-length-lift-tubing-mascara",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Makeup",
+    "description": "Smudge-proof micro-tubing mascara enriched with cold-pressed castor seed oil and carnauba wax that rinses clean with warm water.",
+    "details": [
+      "Zero raccoon-eye flaking for 16 hours",
+      "Conditions lashes with castor oil & panthenol",
+      "Removes effortlessly with warm water only"
+    ],
+    "price": 999,
+    "originalPrice": 1299,
+    "rating": 4.7,
+    "reviewCount": 194,
+    "images": [
+      "https://images.unsplash.com/photo-1631729371254-42c2892f0167?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1586495777744-4413f21062fa?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 34,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Volume": "8.5 ml",
+      "Shade": "Deep Obsidian Black"
+    },
+    "tags": [
+      "Makeup",
+      "Mascara",
+      "Under 999"
+    ]
+  },
+  {
+    "id": "bty-11",
+    "name": "Ceramide Moisture Barrier Restoring Cream",
+    "slug": "ceramide-moisture-barrier-restoring-cream",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Skincare",
+    "description": "Velvet barrier-repair moisturizer packed with 5 skin-identical ceramides, colloidal oat, and madecassoside for 48-hour soothing hydration.",
+    "details": [
+      "5 Biomimetic Ceramides in 3:1:1 lipid ratio",
+      "Centella Asiatica to calm sensitivity",
+      "Fragrance-free & dermatologist tested"
+    ],
+    "price": 1899,
+    "originalPrice": 2499,
+    "rating": 4.8,
+    "reviewCount": 176,
+    "images": [
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 31,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Size": "50 ml / 1.7 oz",
+      "Texture": "Whipped Cream"
+    },
+    "tags": [
+      "Ceramides",
+      "Moisturizer",
+      "Skincare"
+    ]
+  },
+  {
+    "id": "bty-12",
+    "name": "15% Vitamin C + Ferulic Radiance Drops",
+    "slug": "vitamin-c-ferulic-radiance-drops",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Skincare",
+    "description": "Stabilized daytime antioxidant concentrate combining 15% L-Ascorbic Acid with 1% Ferulic Acid and Vitamin E to fade dark spots.",
+    "details": [
+      "15% Pharmaceutical L-Ascorbic Acid",
+      "1% Plant Ferulic Acid + 1% Tocopherol",
+      "UV-amber nitrogen-flushed bottle"
+    ],
+    "price": 2699,
+    "originalPrice": 3499,
+    "rating": 4.8,
+    "reviewCount": 147,
+    "images": [
+      "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 18,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Volume": "30 ml",
+      "Potency": "15% L-Ascorbic"
+    },
+    "tags": [
+      "Vitamin C",
+      "Serum",
+      "Brightening"
+    ]
+  },
+  {
+    "id": "bty-13",
+    "name": "Gentle pH 5.5 Fermented Rice Milk Cleanser",
+    "slug": "gentle-rice-milk-cleanser",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Skincare",
+    "description": "Soothing milky gel cleanser at skin-identical pH 5.5 formulated with fermented rice water and oat amino acids.",
+    "details": [
+      "Fermented Rice Water & Oat Amino Acids",
+      "Sulfate-free, zero tight after-feel",
+      "Removes daily SPF & impurities"
+    ],
+    "price": 1299,
+    "originalPrice": 1699,
+    "rating": 4.9,
+    "reviewCount": 205,
+    "images": [
+      "https://images.unsplash.com/photo-1556228722-d0b5de73171c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1556227702-d1e4e7b5c232?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 35,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Volume": "150 ml",
+      "pH Level": "5.5"
+    },
+    "tags": [
+      "Cleanser",
+      "Skincare",
+      "Sensitive"
+    ]
+  },
+  {
+    "id": "bty-14",
+    "name": "French Kaolin Clay & Rose Detoxifying Mask",
+    "slug": "french-kaolin-clay-rose-detox-mask",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Skincare",
+    "description": "Non-drying mineral pink clay mask infused with Damask rose hydrosol and 3% niacinamide to draw out congestion gently.",
+    "details": [
+      "Ultra-fine Pink French Kaolin",
+      "Damask Rose Petal Hydrosol",
+      "Wash-off cream texture"
+    ],
+    "price": 1499,
+    "originalPrice": 1999,
+    "rating": 4.7,
+    "reviewCount": 128,
+    "images": [
+      "https://images.unsplash.com/photo-1567928805192-7ff4c281c70e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 24,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Weight": "100 g",
+      "Origin": "Provence Clay"
+    },
+    "tags": [
+      "Clay Mask",
+      "Skincare",
+      "Detox"
+    ]
+  },
+  {
+    "id": "bty-15",
+    "name": "Vetiver Noir & Bergamot Eau de Parfum",
+    "slug": "vetiver-noir-bergamot-eau-de-parfum",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Perfumes",
+    "description": "Earthy Haitian vetiver anchored by cold-pressed Calabrian bergamot, crushed black pepper, and dry labdanum resin.",
+    "details": [
+      "22% Parfum Extract concentration",
+      "Macerated in organic grain alcohol",
+      "Gender-neutral woody citrus composition"
+    ],
+    "price": 3999,
+    "originalPrice": 4999,
+    "rating": 4.9,
+    "reviewCount": 86,
+    "images": [
+      "https://images.unsplash.com/photo-1547887537-6158d64c35b3?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1592945403244-b3fbafd7f539?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 15,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Volume": "50 ml",
+      "Family": "Woody Citrus"
+    },
+    "tags": [
+      "Perfume",
+      "Vetiver",
+      "Unisex"
+    ]
+  },
+  {
+    "id": "bty-16",
+    "name": "Himalayan Salt & Arabica Coffee Body Scrub",
+    "slug": "himalayan-salt-coffee-body-scrub",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Bath & Body",
+    "description": "Resurfacing crystal polish with roasted Coorg Arabica coffee grounds, pink rock salt, and cold-pressed sweet almond oil.",
+    "details": [
+      "Finely ground Coorg Arabica coffee",
+      "Mineral-rich Himalayan pink salt",
+      "Moisturizing sweet almond oil base"
+    ],
+    "price": 1199,
+    "originalPrice": 1599,
+    "rating": 4.8,
+    "reviewCount": 153,
+    "images": [
+      "https://images.unsplash.com/photo-1556228724-4da03f4439c4?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1556228578-0d85b1a4d571?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 30,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Weight": "250 g",
+      "Origin": "Coorg & Himalayas"
+    },
+    "tags": [
+      "Body Scrub",
+      "Bath & Body",
+      "Exfoliate"
+    ]
+  },
+  {
+    "id": "bty-17",
+    "name": "Eucalyptus & Dead Sea Magnesium Bath Soak",
+    "slug": "eucalyptus-dead-sea-magnesium-bath-soak",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Bath & Body",
+    "description": "Therapeutic mineral crystals with steam-distilled Nilgiri eucalyptus oil and chamomile blossoms to ease muscle fatigue.",
+    "details": [
+      "Pure Magnesium Chloride Flakes & Dead Sea Salt",
+      "Organic Nilgiri Eucalyptus essential oil",
+      "Plastic-free glass apothecary jar"
+    ],
+    "price": 1399,
+    "originalPrice": 1799,
+    "rating": 4.9,
+    "reviewCount": 92,
+    "images": [
+      "https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 22,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Weight": "450 g",
+      "Key Mineral": "Magnesium & Potassium"
+    },
+    "tags": [
+      "Bath Salts",
+      "Bath & Body",
+      "Spa"
+    ]
+  },
+  {
+    "id": "bty-18",
+    "name": "Whipped Kokum Butter & Neroli Body Balm",
+    "slug": "whipped-kokum-butter-neroli-body-balm",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Bath & Body",
+    "description": "Unrefined Goan kokum butter whipped into a cloud-light body souvenir scented with wild neroli orange blossoms.",
+    "details": [
+      "Cold-pressed unrefined Goan Kokum Butter",
+      "Organic Shea & Moronga Seed Oils",
+      "Rapid-melting rich moisture"
+    ],
+    "price": 1499,
+    "originalPrice": 1899,
+    "rating": 4.8,
+    "reviewCount": 109,
+    "images": [
+      "https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1571781926291-c477ebfd024b?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 26,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Weight": "200 ml",
+      "Scent": "Neroli Blossom"
+    },
+    "tags": [
+      "Body Butter",
+      "Bath & Body",
+      "Ayurveda"
+    ]
+  },
+  {
+    "id": "bty-19",
+    "name": "Beechwood & Boar Bristle Polishing Brush",
+    "slug": "beechwood-boar-bristle-polishing-brush",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Beauty Tools",
+    "description": "Carved oiled European beechwood paddle brush with tufted bristles that distribute natural scalp oils cleanly.",
+    "details": [
+      "FSC Beechwood ergonomic handle",
+      "Natural bristle tufts + detangling pins",
+      "Includes cotton travel drawstring bag"
+    ],
+    "price": 1699,
+    "originalPrice": 2299,
+    "rating": 4.7,
+    "reviewCount": 84,
+    "images": [
+      "https://images.unsplash.com/photo-1522337360788-8b13dee7a37e?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1590159763121-7c9ff3121efd?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 19,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Wood": "Beechwood",
+      "Length": "22 cm"
+    },
+    "tags": [
+      "Brush",
+      "Beauty Tools",
+      "Haircare"
+    ]
+  },
+  {
+    "id": "bty-20",
+    "name": "Silk Peptide & Moringa Deep Repair Hair Mask",
+    "slug": "silk-peptide-moringa-deep-repair-hair-mask",
+    "category": "beauty",
+    "categoryName": "Beauty",
+    "subcategory": "Haircare",
+    "description": "Bond-building conditioning mask with hydrolyzed silk proteins, cold-pressed moringa oil, and fermented rice water.",
+    "details": [
+      "Hydrolyzed Silk & Wheat Amino Acids",
+      "Silicone-free shine without buildup",
+      "Restores elasticity to heat-treated hair"
+    ],
+    "price": 1599,
+    "originalPrice": 1999,
+    "rating": 4.8,
+    "reviewCount": 112,
+    "images": [
+      "https://images.unsplash.com/photo-1608248597359-57754eb27a76?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1556228720-195a672e8a03?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 21,
+    "featured": false,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Size": "200 ml",
+      "Formula": "Silicone-Free"
+    },
+    "tags": [
+      "Haircare",
+      "Hair Mask",
+      "Moringa"
+    ]
+  },
+  {
+    "id": "elec-08",
+    "name": "CNC 6063 Aluminum 75% Mechanical Keyboard",
+    "slug": "cnc-aluminum-75-mechanical-keyboard",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Desk Tech",
+    "description": "Gasket-mounted 75% wireless keyboard milled from solid aerospace aluminum with factory-lubed tactile switches and Poron acoustic foam.",
+    "details": [
+      "Full CNC 6063 Anodized Aluminum Chassis (1.8 kg)",
+      "Tri-mode Bluetooth 5.1, 2.4GHz, and USB-C",
+      "4,000 mAh Battery & PBT Double-shot Keycaps"
+    ],
+    "price": 12999,
+    "originalPrice": 16499,
+    "rating": 4.9,
+    "reviewCount": 184,
+    "images": [
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1618384887929-16ec33fab9ef?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 9,
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Layout": "75% (84 Keys)",
+      "Switches": "Gateron Oil King Tactile"
+    },
+    "tags": [
+      "Keyboard",
+      "Desk Tech",
+      "Mechanical"
+    ]
+  },
+  {
+    "id": "elec-09",
+    "name": "Asymmetric Anti-Glare Monitor Light Bar Pro",
+    "slug": "asymmetric-monitor-light-bar-pro",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Desk Tech",
+    "description": "Precision weighted bar clamps effortlessly atop monitors, bathing desks in 95+ CRI adjustable light with zero screen reflection.",
+    "details": [
+      "Zero-glare optical asymmetrical lens",
+      "Wireless aluminum rotary puck controller",
+      "Stepless 2700K–6500K dimming"
+    ],
+    "price": 4999,
+    "originalPrice": 6499,
+    "rating": 4.9,
+    "reviewCount": 152,
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 16,
+    "featured": false,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "CRI": "> 95 Ra",
+      "Length": "45 cm"
+    },
+    "tags": [
+      "Monitor Light",
+      "Desk Tech",
+      "Workspace"
+    ]
+  },
+  {
+    "id": "elec-10",
+    "name": "Ergonomic 57° Vertical Wireless Mouse",
+    "slug": "ergonomic-vertical-wireless-mouse",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Desk Tech",
+    "description": "Sculpted handshake grip relieves wrist pronation, paired with silent micro-switches and 4000 DPI PixArt precision tracking.",
+    "details": [
+      "57-degree anatomical ergonomic slant",
+      "Whisper-quiet switches (90% quieter)",
+      "3-device quick Bluetooth switching"
+    ],
+    "price": 3499,
+    "originalPrice": 4499,
+    "rating": 4.8,
+    "reviewCount": 118,
+    "images": [
+      "https://images.unsplash.com/photo-1615663245857-ac93bb7c39e7?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1527864550417-7fd91fc51a46?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 22,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "DPI": "800–4000 Adjustable",
+      "Battery": "4-Month USB-C Recharge"
+    },
+    "tags": [
+      "Mouse",
+      "Ergonomic",
+      "Desk Tech"
+    ]
+  },
+  {
+    "id": "elec-11",
+    "name": "X-Pro Retro Rangefinder Compact Digital Camera",
+    "slug": "x-pro-retro-rangefinder-digital-camera",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Cameras",
+    "description": "Weather-sealed magnesium alloy street camera with 26MP X-Trans sensor, hybrid optical viewfinder, and tactile knurled exposure dials.",
+    "details": [
+      "26.1 MP APS-C BSI CMOS Sensor",
+      "Fixed 23mm f/2 Fujinon Prime Lens",
+      "Classic film simulation color science"
+    ],
+    "price": 42999,
+    "originalPrice": 49999,
+    "rating": 5,
+    "reviewCount": 64,
+    "images": [
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 4,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Sensor": "26.1 MP APS-C",
+      "Lens": "23mm f/2.0 Prime"
+    },
+    "tags": [
+      "Camera",
+      "Photography",
+      "Rangefinder"
+    ]
+  },
+  {
+    "id": "elec-12",
+    "name": "Heritage 35mm Full-Mechanical Analog Camera",
+    "slug": "heritage-35mm-mechanical-analog-camera",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Cameras",
+    "description": "Refurbished brass-chassis 35mm SLR paired with a sharp 50mm f/1.4 manual prime lens for pure tactile film photography.",
+    "details": [
+      "Solid machined brass top plate",
+      "Includes coated 50mm f/1.4 manual prime lens",
+      "Newly replaced light seals and CLA certified"
+    ],
+    "price": 22499,
+    "originalPrice": 27999,
+    "rating": 4.9,
+    "reviewCount": 41,
+    "images": [
+      "https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 3,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Format": "35mm Film",
+      "Mount": "Bayonet Manual"
+    },
+    "tags": [
+      "Camera",
+      "Film",
+      "Analog"
+    ]
+  },
+  {
+    "id": "elec-13",
+    "name": "Open-Back Planar Magnetic Reference Headphones",
+    "slug": "open-back-planar-magnetic-headphones",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Headphones",
+    "description": "Ultra-thin 2-micron planar magnetic diaphragm delivering effortless speed, panoramic soundstage, and zero harmonic distortion.",
+    "details": [
+      "98mm Planar Magnetic Drivers",
+      "Hand-finished zebra wood rings & steel headband",
+      "Detachable 4.4mm balanced OCC copper cable"
+    ],
+    "price": 24999,
+    "originalPrice": 29999,
+    "rating": 5,
+    "reviewCount": 53,
+    "images": [
+      "https://images.unsplash.com/photo-1583394838336-acd977736f90?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 6,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Impedance": "32 Ohms",
+      "Sensitivity": "98 dB/mW"
+    },
+    "tags": [
+      "Headphones",
+      "Planar",
+      "Audiophile"
+    ]
+  },
+  {
+    "id": "elec-14",
+    "name": "Direct-Drive Walnut Plinth Audiophile Turntable",
+    "slug": "direct-drive-walnut-plinth-turntable",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Speakers",
+    "description": "Solid smoked American walnut plinth housing a quartz-locked direct-drive motor, S-shaped tonearm, and Ortofon 2M Red cartridge.",
+    "details": [
+      "Factory fitted Ortofon 2M Red moving magnet cartridge",
+      "Built-in bypassable tube-voiced preamplifier",
+      "Die-cast aluminum platter with rubber mat"
+    ],
+    "price": 26999,
+    "originalPrice": 32999,
+    "rating": 4.9,
+    "reviewCount": 72,
+    "images": [
+      "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1511671782779-c97d3d27a1d4?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 5,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Speeds": "33 1/3 & 45 RPM",
+      "Cartridge": "Ortofon 2M Red"
+    },
+    "tags": [
+      "Turntable",
+      "Vinyl",
+      "Audio"
+    ]
+  },
+  {
+    "id": "elec-15",
+    "name": "Active Bi-Amp Bookshelf Studio Monitors (Pair)",
+    "slug": "active-bi-amp-bookshelf-studio-monitors",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Speakers",
+    "description": "Compact 100W Class-AB bi-amplified bookshelf monitors featuring silk dome tweeters and woven aramid fiber woofers.",
+    "details": [
+      "5.25\" Aramid Fiber LF + 1\" Silk HF Drivers",
+      "Bluetooth aptX HD, Optical, RCA & TRS Inputs",
+      "Acoustically inert MDF cabinets"
+    ],
+    "price": 16999,
+    "originalPrice": 21499,
+    "rating": 4.8,
+    "reviewCount": 89,
+    "images": [
+      "https://images.unsplash.com/photo-1545454675-3531b543be5d?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 8,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Total Power": "100W RMS",
+      "Connectivity": "Bluetooth 5.2 + Wired"
+    },
+    "tags": [
+      "Speakers",
+      "Studio",
+      "Hi-Fi"
+    ]
+  },
+  {
+    "id": "elec-16",
+    "name": "MagSafe 10,000mAh Brushed Titanium Power Bank",
+    "slug": "magsafe-brushed-titanium-power-bank",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Accessories",
+    "description": "Slim pocketable magnetic battery bank wrapped in heat-dissipating titanium alloy with fold-out aluminum kickstand.",
+    "details": [
+      "15W MagSafe Qi2 Certified Fast Wireless Charge",
+      "20W USB-C Bi-directional PD Fast Charge",
+      "LED digital percentage indicator"
+    ],
+    "price": 3899,
+    "originalPrice": 4999,
+    "rating": 4.8,
+    "reviewCount": 134,
+    "images": [
+      "https://images.unsplash.com/photo-1609592424308-410c9c3e2e03?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1622445268048-2616f731885b?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 28,
+    "featured": false,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Capacity": "10,000 mAh",
+      "Thickness": "12.4 mm"
+    },
+    "tags": [
+      "Power Bank",
+      "MagSafe",
+      "Travel"
+    ]
+  },
+  {
+    "id": "elec-17",
+    "name": "Grade 5 Titanium Sapphire Hybrid Smartwatch",
+    "slug": "grade-5-titanium-sapphire-hybrid-smartwatch",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Smart Watches",
+    "description": "Classic analog hands paired with an ultra-crisp hidden OLED health ticker under domed sapphire glass.",
+    "details": [
+      "ECG, HRV & Continuous SpO2 monitoring",
+      "30-Day battery life on single charge",
+      "100m Water Resistance with fluororubber band"
+    ],
+    "price": 19999,
+    "originalPrice": 24999,
+    "rating": 4.9,
+    "reviewCount": 77,
+    "images": [
+      "https://images.unsplash.com/photo-1508685096489-7aac296839e6?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 7,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Case": "40mm Grade-5 Titanium",
+      "Battery": "Up to 30 Days"
+    },
+    "tags": [
+      "Smart Watch",
+      "Titanium",
+      "Health"
+    ]
+  },
+  {
+    "id": "elec-18",
+    "name": "Braided Kevlar 240W USB-C Cable Kit (3 Lengths)",
+    "slug": "braided-kevlar-usb-c-cable-kit",
+    "category": "electronics",
+    "categoryName": "Electronics",
+    "subcategory": "Accessories",
+    "description": "Indestructible Aramid-core double-braided nylon USB-C cables with anodized aluminum connectors and leather ties.",
+    "details": [
+      "Includes 0.5m, 1.5m, and 2.5m cables",
+      "Supports 240W PD 3.1 laptop fast charging",
+      "Vegetable-tanned leather cord wraps"
+    ],
+    "price": 1499,
+    "originalPrice": 1999,
+    "rating": 4.8,
+    "reviewCount": 210,
+    "images": [
+      "https://images.unsplash.com/photo-1583863788434-e58a36330cf0?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1586953208448-b95a79798f07?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 40,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Power Delivery": "240W Max",
+      "Bend Tested": "50,000+ bends"
+    },
+    "tags": [
+      "Cables",
+      "USB-C",
+      "Accessories"
+    ]
+  },
+  {
+    "id": "hom-08",
+    "name": "Fluted Sandstone Architectural Flower Vase",
+    "slug": "fluted-sandstone-architectural-vase",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Home Decor",
+    "description": "Carved vertical fluting in raw mineral sandstone composite with sealed waterproof interior for botanical stems.",
+    "details": [
+      "Heavyweight reconstituted sandstone composite",
+      "Glazed waterproof inner core",
+      "Micro-cork base protects wood surfaces"
+    ],
+    "price": 3199,
+    "originalPrice": 4199,
+    "rating": 4.8,
+    "reviewCount": 96,
+    "images": [
+      "https://images.unsplash.com/photo-1578749556568-bc2c40e68b61?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1612196808214-b8e1d6145a8c?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 15,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Height": "28 cm",
+      "Weight": "2.2 kg"
+    },
+    "tags": [
+      "Vase",
+      "Home Decor",
+      "Sculptural"
+    ]
+  },
+  {
+    "id": "hom-09",
+    "name": "Mid-Century Matte Opal Glass Mushroom Lamp",
+    "slug": "mid-century-opal-mushroom-lamp",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Lighting",
+    "description": "Hand-blown frosted double-cased opal dome perched atop a spun solid brass pedestal with stepless rotary dimmer.",
+    "details": [
+      "Mouth-blown matte opal glass diffuser",
+      "Solid spun brass base & rotary dimmer switch",
+      "2700K Warm filament LED included"
+    ],
+    "price": 6899,
+    "originalPrice": 8999,
+    "rating": 4.9,
+    "reviewCount": 88,
+    "images": [
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 9,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Dimensions": "32 cm H × 24 cm D",
+      "Dimmer": "Stepless Brass Rotary"
+    },
+    "tags": [
+      "Lighting",
+      "Lamp",
+      "Modernist"
+    ]
+  },
+  {
+    "id": "hom-10",
+    "name": "Waffle-Weave French Flax Linen Bedspread",
+    "slug": "waffle-weave-french-flax-bedspread",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Cushions & Bedding",
+    "description": "Generous honeycomb thermal weave spun from 100% certified Normandy flax in stonewashed neutral oat.",
+    "details": [
+      "380 GSM Pure Normandy Flax Linen",
+      "Generous King/Queen 240 × 260 cm coverage",
+      "Breathable year-round loft"
+    ],
+    "price": 7499,
+    "originalPrice": 9999,
+    "rating": 4.9,
+    "reviewCount": 112,
+    "images": [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 12,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Size": "240 × 260 cm",
+      "Weight": "380 GSM"
+    },
+    "tags": [
+      "Bedding",
+      "Linen",
+      "Bedspread"
+    ]
+  },
+  {
+    "id": "hom-11",
+    "name": "Wild Fig & Smoked Vetiver Soy Candle",
+    "slug": "wild-fig-smoked-vetiver-soy-candle",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Candles",
+    "description": "Hand-poured natural golden soy wax blended with green fig leaf, atlas cedar, and Haitian vetiver in amber apothecary glass.",
+    "details": [
+      "100% Pure domestic soy wax",
+      "Dual unbleached cotton wicks",
+      "65+ Hours clean soot-free burn"
+    ],
+    "price": 1599,
+    "originalPrice": 2099,
+    "rating": 4.8,
+    "reviewCount": 240,
+    "images": [
+      "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1602874801007-bd458bb1b8b6?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 32,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Weight": "290 g",
+      "Burn Time": "65+ Hours"
+    },
+    "tags": [
+      "Candle",
+      "Soy Wax",
+      "Home Fragrance"
+    ]
+  },
+  {
+    "id": "hom-12",
+    "name": "Hinoki Wood & White Tea Botanical Diffuser",
+    "slug": "hinoki-wood-white-tea-diffuser",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Candles",
+    "description": "Long-lasting alcohol-free reed diffuser crafted with Japanese Hinoki cypress, white tea leaf, and cardamom in smoked glass.",
+    "details": [
+      "Natural rattan diffuser reeds (8 sticks)",
+      "Zero phthalates, parabens, or VOCs",
+      "4–5 months continuous subtle throw"
+    ],
+    "price": 1899,
+    "originalPrice": 2499,
+    "rating": 4.8,
+    "reviewCount": 104,
+    "images": [
+      "https://images.unsplash.com/photo-1608571423902-eed4a5ad8108?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1603006905003-be475563bc59?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 20,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Volume": "200 ml",
+      "Longevity": "16 Weeks"
+    },
+    "tags": [
+      "Diffuser",
+      "Candles",
+      "Aromatherapy"
+    ]
+  },
+  {
+    "id": "hom-13",
+    "name": "Hand-Tufted Wool & Cotton Berber Area Rug",
+    "slug": "hand-tufted-wool-berber-area-rug",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Rugs & Throws",
+    "description": "Thick plush pile loomed by master weavers in Bhadohi using undyed New Zealand wool in minimalist geometric relief.",
+    "details": [
+      "100% Pure New Zealand wool pile on cotton warp",
+      "GoodWeave child-labor-free certified",
+      "Substantial 18 mm plush underfoot pile"
+    ],
+    "price": 11999,
+    "originalPrice": 15499,
+    "rating": 4.9,
+    "reviewCount": 48,
+    "images": [
+      "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 6,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Dimensions": "150 × 240 cm (5×8 ft)",
+      "Origin": "Bhadohi, India"
+    },
+    "tags": [
+      "Rug",
+      "Rugs & Throws",
+      "Wool"
+    ]
+  },
+  {
+    "id": "hom-14",
+    "name": "Pure Undyed Merino Herringbone Throw",
+    "slug": "pure-undyed-merino-herringbone-throw",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Rugs & Throws",
+    "description": "Broken twill weave throw blanket woven from unbleached superfine merino wool with traditional twisted tassels.",
+    "details": [
+      "100% Certified Extrafine Merino (350 GSM)",
+      "Naturally hypollergenic and temperature balancing",
+      "Zero chemical dyes"
+    ],
+    "price": 4599,
+    "originalPrice": 5999,
+    "rating": 4.9,
+    "reviewCount": 134,
+    "images": [
+      "https://images.unsplash.com/photo-1584100936595-c0654b55a2e2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1600121848594-d8644e57abab?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 18,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Dimensions": "140 × 190 cm",
+      "Weight": "920 g"
+    },
+    "tags": [
+      "Throw",
+      "Blanket",
+      "Merino"
+    ]
+  },
+  {
+    "id": "hom-15",
+    "name": "End-Grain Acacia Wood Butcher & Serving Board",
+    "slug": "end-grain-acacia-butcher-board",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Kitchen Accessories",
+    "description": "Heavy-duty reversible prep and charcuterie board crafted in end-grain checkerboard acacia that preserves knife edges.",
+    "details": [
+      "3.8 cm thick solid end-grain construction",
+      "Seasoned with organic beeswax & oil",
+      "Concealed finger grips underneath"
+    ],
+    "price": 2899,
+    "originalPrice": 3899,
+    "rating": 4.8,
+    "reviewCount": 105,
+    "images": [
+      "https://images.unsplash.com/photo-1590736969955-71cc94801759?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1546554137-f86b9593a222?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 17,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Dimensions": "45 × 30 × 3.8 cm",
+      "Weight": "3.4 kg"
+    },
+    "tags": [
+      "Kitchen",
+      "Wood",
+      "Board"
+    ]
+  },
+  {
+    "id": "hom-16",
+    "name": "Double-Wall Matte Black Cast Iron Teapot",
+    "slug": "double-wall-cast-iron-teapot",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Kitchen Accessories",
+    "description": "Nambu Tekki inspired sand-cast iron kettle with internal enamel glaze and fine stainless-steel infuser basket.",
+    "details": [
+      "Heavy heat-retaining cast iron body",
+      "Enamel-coated interior resists rust",
+      "Fine mesh loose-leaf tea strainer included"
+    ],
+    "price": 3499,
+    "originalPrice": 4499,
+    "rating": 4.9,
+    "reviewCount": 79,
+    "images": [
+      "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1517256064527-09c73fc73e38?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 14,
+    "featured": false,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Capacity": "800 ml",
+      "Material": "Enamel-lined Cast Iron"
+    },
+    "tags": [
+      "Kettle",
+      "Teapot",
+      "Kitchen Accessories"
+    ]
+  },
+  {
+    "id": "hom-17",
+    "name": "Hammered Solid Brass Indoor Planter & Stand",
+    "slug": "hammered-solid-brass-planter-stand",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Home Decor",
+    "description": "Hand-hammered spun brass pot vessel resting atop a detachable powder-coated matte black tripod stand.",
+    "details": [
+      "Hand-beaten solid brass basin by Moradabad artisans",
+      "Clear matte interior waterproof lacquer",
+      "Detachable steel elevation stand"
+    ],
+    "price": 3799,
+    "originalPrice": 4999,
+    "rating": 4.8,
+    "reviewCount": 66,
+    "images": [
+      "https://images.unsplash.com/photo-1485955900006-10f4d324d411?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 11,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Pot Diameter": "22 cm",
+      "Total Height": "42 cm"
+    },
+    "tags": [
+      "Planter",
+      "Brass",
+      "Home Decor"
+    ]
+  },
+  {
+    "id": "hom-18",
+    "name": "Minimalist Linen Floor Standing Reading Lamp",
+    "slug": "minimalist-linen-floor-lamp",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Lighting",
+    "description": "Slender brushed blackened steel column paired with a tapered natural Belgian oatmeal linen drum shade and foot pedal dimmer.",
+    "details": [
+      "Solid steel weighted circular base",
+      "Natural Belgian oat linen drum shade",
+      "Inline brass floor foot switch"
+    ],
+    "price": 8999,
+    "originalPrice": 11499,
+    "rating": 4.9,
+    "reviewCount": 41,
+    "images": [
+      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 7,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Height": "158 cm",
+      "Shade Width": "40 cm"
+    },
+    "tags": [
+      "Lighting",
+      "Floor Lamp",
+      "Living Room"
+    ]
+  },
+  {
+    "id": "hom-19",
+    "name": "Organic Combed Cotton Bath Sheet Set (2-Pack)",
+    "slug": "organic-combed-cotton-bath-sheet-set",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Cushions & Bedding",
+    "description": "Hotel-weight 700 GSM Aegean long-staple cotton bath sheets woven with zero-twist loops for plush absorbency.",
+    "details": [
+      "700 GSM 100% Zero-Twist Organic Cotton",
+      "Oversized 90 × 175 cm coverage",
+      "OEKO-TEX Standard 100 Certified"
+    ],
+    "price": 2799,
+    "originalPrice": 3599,
+    "rating": 4.8,
+    "reviewCount": 165,
+    "images": [
+      "https://images.unsplash.com/photo-1616046229478-9901c5536a45?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 28,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Dimensions": "90 × 175 cm (2 Sheets)",
+      "GSM": "700 GSM"
+    },
+    "tags": [
+      "Towels",
+      "Bath",
+      "Organic"
+    ]
+  },
+  {
+    "id": "hom-20",
+    "name": "Bauhaus Pressed Glass & Solid Oak Dining Tray",
+    "slug": "bauhaus-glass-oak-dining-tray",
+    "category": "home-living",
+    "categoryName": "Home & Living",
+    "subcategory": "Home Decor",
+    "description": "Sculptural vanity or coffee-table serving tray pairing smoked fluted tempered glass with mitered European white oak.",
+    "details": [
+      "Shatter-resistant fluted tempered glass bed",
+      "Finger-jointed European white oak rim",
+      "Non-slip felt bottom"
+    ],
+    "price": 2299,
+    "originalPrice": 2999,
+    "rating": 4.7,
+    "reviewCount": 58,
+    "images": [
+      "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 15,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Dimensions": "40 × 28 × 4 cm",
+      "Wood": "White Oak"
+    },
+    "tags": [
+      "Tray",
+      "Oak",
+      "Home Decor"
+    ]
+  },
+  {
+    "id": "acc-08",
+    "name": "Bauhaus 38mm Japanese Automatic Watch",
+    "slug": "bauhaus-38mm-japanese-automatic-watch",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Watches",
+    "description": "High-beat 28,800 BPH Miyota 9015 automatic movement housed inside a 9.8mm slim 316L stainless steel case with domed sapphire crystal.",
+    "details": [
+      "Miyota 9015 automatic caliber (42h reserve)",
+      "Double-domed sapphire crystal with AR coating",
+      "Horween Chromexcel strap with quick-release pins"
+    ],
+    "price": 16499,
+    "originalPrice": 20999,
+    "rating": 4.9,
+    "reviewCount": 84,
+    "images": [
+      "https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 6,
+    "featured": true,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Case": "38 mm (5 ATM)",
+      "Crystal": "Domed Sapphire"
+    },
+    "tags": [
+      "Watch",
+      "Automatic",
+      "Bauhaus"
+    ]
+  },
+  {
+    "id": "acc-09",
+    "name": "18K Gold Vermeil Flat Snake Chain Necklace",
+    "slug": "gold-vermeil-flat-snake-chain-necklace",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Jewelry",
+    "description": "Liquid gold flat herringbone chain forged in recycled 925 sterling silver and thickly plated with 3 microns of 18K yellow gold.",
+    "details": [
+      "3.0 Micron 18K Gold over 925 Sterling Silver",
+      "Smooth 3.5 mm flat snake profile",
+      "Nickel-free waterproof finish"
+    ],
+    "price": 3899,
+    "originalPrice": 4999,
+    "rating": 4.8,
+    "reviewCount": 192,
+    "images": [
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 19,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Length": "45 cm + 5 cm Extender",
+      "Base": "925 Sterling Silver"
+    },
+    "tags": [
+      "Jewelry",
+      "Necklace",
+      "Gold"
+    ]
+  },
+  {
+    "id": "acc-10",
+    "name": "Japanese Beta-Titanium Polarized Sunglasses",
+    "slug": "japanese-titanium-polarized-sunglasses",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Sunglasses",
+    "description": "Featherlight 18-gram frames forged in Sabae, Japan, fitted with anti-glare CR-39 polarized botanical green lenses.",
+    "details": [
+      "Pure Sabae Japanese Beta-Titanium",
+      "Category 3 Polarized Optics (100% UV400)",
+      "Includes hard calfskin case"
+    ],
+    "price": 6499,
+    "originalPrice": 8499,
+    "rating": 4.8,
+    "reviewCount": 78,
+    "images": [
+      "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 11,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Weight": "18 grams",
+      "Origin": "Sabae, Japan"
+    },
+    "tags": [
+      "Sunglasses",
+      "Titanium",
+      "Polarized"
+    ]
+  },
+  {
+    "id": "acc-11",
+    "name": "18oz Waxed Canvas & Leather Weekend Duffle",
+    "slug": "waxed-canvas-leather-weekend-duffle",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Bags",
+    "description": "Weatherproof 40L cabin duffle combining water-repellent Martexin waxed twill with vegetable-tanned bridle straps and solid brass zips.",
+    "details": [
+      "18 oz Martexin Waxed Filter Canvas",
+      "English Bridle leather carry straps",
+      "Cabin carry-on compliant 40L volume"
+    ],
+    "price": 7899,
+    "originalPrice": 10499,
+    "rating": 4.9,
+    "reviewCount": 118,
+    "images": [
+      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 10,
+    "featured": true,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Volume": "40 Liters",
+      "Dimensions": "52 × 30 × 26 cm"
+    },
+    "tags": [
+      "Duffle",
+      "Bags",
+      "Travel"
+    ]
+  },
+  {
+    "id": "acc-12",
+    "name": "Baroque Freshwater Pearl Huggie Earrings",
+    "slug": "baroque-freshwater-pearl-huggie-earrings",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Jewelry",
+    "description": "One-of-a-kind natural lustrous baroque freshwater pearls suspended from sculpted 18K gold vermeil hoops.",
+    "details": [
+      "AAA Grade Cultured Freshwater Pearls",
+      "Lightweight click-hinge hoops",
+      "Hypoallergenic post"
+    ],
+    "price": 2999,
+    "originalPrice": 3899,
+    "rating": 4.8,
+    "reviewCount": 89,
+    "images": [
+      "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 15,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Pearl Size": "12–14 mm",
+      "Weight": "3.2g each"
+    },
+    "tags": [
+      "Earrings",
+      "Pearls",
+      "Jewelry"
+    ]
+  },
+  {
+    "id": "acc-13",
+    "name": "Full-Grain Saddle Leather Passport Folio",
+    "slug": "full-grain-leather-passport-folio",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Wallets",
+    "description": "Slim hand-burnished travel wallet fitted with a passport sleeve, boarding pass pocket, and 4 quick-access card slots.",
+    "details": [
+      "Tuscan Vachetta Full-Grain Leather",
+      "RFID shielding interlining",
+      "Hand-painted beveled edges"
+    ],
+    "price": 2499,
+    "originalPrice": 3299,
+    "rating": 4.8,
+    "reviewCount": 94,
+    "images": [
+      "https://images.unsplash.com/photo-1544816155-12df9643f363?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 22,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Dimensions": "14.5 × 10.5 cm",
+      "Capacity": "1 Passport + 4 Cards"
+    },
+    "tags": [
+      "Passport",
+      "Wallet",
+      "Travel"
+    ]
+  },
+  {
+    "id": "acc-14",
+    "name": "Handwoven Silk Twill Printed Square Scarf",
+    "slug": "handwoven-silk-twill-square-scarf",
+    "category": "accessories",
+    "categoryName": "Accessories",
+    "subcategory": "Scarves & Footwear",
+    "description": "Heavyweight 16-momme Indian Mulberry silk twill square scarf featuring architectural botanical block-print motifs and hand-rolled hems.",
+    "details": [
+      "100% Pure 16-Momme Silk Twill",
+      "Hand-rolled & hand-stitched hems",
+      "Versatile 70 × 70 cm drape"
+    ],
+    "price": 2799,
+    "originalPrice": 3699,
+    "rating": 4.9,
+    "reviewCount": 72,
+    "images": [
+      "https://images.unsplash.com/photo-1601924994987-69e26d50dc26?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1607522370275-f14206abe5d3?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 16,
+    "featured": false,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Dimensions": "70 × 70 cm",
+      "Material": "100% Mulberry Silk"
+    },
+    "tags": [
+      "Silk Scarf",
+      "Scarves",
+      "Artisanal"
+    ]
+  },
+  {
+    "id": "stn-08",
+    "name": "Hardbound Natural Belgian Linen Journal",
+    "slug": "hardbound-belgian-linen-journal",
     "category": "stationery",
     "categoryName": "Stationery",
-    "subcategory": "Writing Instruments",
-    "description": "Japanese precision technical pens filled with waterproof, lightfast, archival black pigment ink. Includes 0.05mm, 0.1mm, 0.3mm, 0.5mm, 0.8mm, and brush tips.",
+    "subcategory": "Notebooks",
+    "description": "Bound in raw tactile Belgian bookcloth linen with 224 numbered pages of fountain-pen friendly 120 GSM Munken cream paper.",
     "details": [
-      "Waterproof, fade-proof archival black pigment ink",
-      "Metal-clad needle nibs for precision ruler lines",
-      "Zero smudging with watercolors and highlighter pens",
-      "Includes reusable aluminum storage tin"
+      "Smyth-sewn 180° lay-flat binding",
+      "120 GSM Munken acid-free paper",
+      "5mm subtle dot-grid + index pages"
+    ],
+    "price": 1399,
+    "originalPrice": 1799,
+    "rating": 4.9,
+    "reviewCount": 310,
+    "images": [
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 42,
+    "featured": true,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Format": "A5 (148 × 210 mm)",
+      "Pages": "224 Pages"
+    },
+    "tags": [
+      "Journal",
+      "Notebook",
+      "Linen"
+    ]
+  },
+  {
+    "id": "stn-09",
+    "name": "Undated B5 Time-Block Focus Planner",
+    "slug": "undated-b5-time-block-focus-planner",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Planners",
+    "description": "Start any day of the year with structured hourly schedule timelines, deep-work trackers, and reflection spreads.",
+    "details": [
+      "180 Undated daily spreads (6 months)",
+      "100 GSM smooth fountain-pen paper",
+      "Dual satin ribbon bookmarks"
+    ],
+    "price": 1699,
+    "originalPrice": 2199,
+    "rating": 4.8,
+    "reviewCount": 142,
+    "images": [
+      "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 26,
+    "featured": false,
+    "bestseller": true,
+    "isNew": true,
+    "specifications": {
+      "Format": "B5 (176 × 250 mm)",
+      "Binding": "Swiss Lay-Flat"
+    },
+    "tags": [
+      "Planner",
+      "Productivity",
+      "Undated"
+    ]
+  },
+  {
+    "id": "stn-10",
+    "name": "Refillable Piston Fountain Pen in Matte Ebonite",
+    "slug": "refillable-piston-fountain-pen-ebonite",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Pens",
+    "description": "Hand-turned German ebonite body paired with a silky smooth Bock #6 Fine stainless steel nib and internal high-capacity piston filler.",
+    "details": [
+      "Hand-turned Nikko Ebonite (Warm Vulcanized Rubber)",
+      "German Bock #6 Fine Iridosmin tip nib",
+      "1.8 ml ink capacity with amber ink window"
+    ],
+    "price": 3899,
+    "originalPrice": 4899,
+    "rating": 4.9,
+    "reviewCount": 84,
+    "images": [
+      "https://images.unsplash.com/photo-1585336261026-77cc7c3583a8?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 11,
+    "featured": true,
+    "bestseller": false,
+    "isNew": true,
+    "specifications": {
+      "Nib": "Bock #6 Fine Steel",
+      "Filling": "Internal Piston"
+    },
+    "tags": [
+      "Fountain Pen",
+      "Ebonite",
+      "Writing"
+    ]
+  },
+  {
+    "id": "stn-11",
+    "name": "Japanese Archival Technical Fineliner Set (6 Pens)",
+    "slug": "japanese-archival-fineliner-set",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Pens",
+    "description": "Waterproof, smear-free fade-resistant technical pigment pens across sizes 0.05mm, 0.1mm, 0.3mm, 0.5mm, 0.8mm, and brush tip.",
+    "details": [
+      "Archival black pigment ink safe with watercolors",
+      "Metal-jacketed needle tips for straightedge drafting",
+      "Includes brushed tin carry box"
     ],
     "price": 1199,
     "originalPrice": 1599,
@@ -2377,824 +4642,265 @@ export const products = [
     "reviewCount": 172,
     "images": [
       "https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1585336261026-77cc7c3583a8?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1585336261026-77cc7c3583a8?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 35,
     "featured": false,
     "bestseller": true,
     "isNew": false,
     "specifications": {
-      "Set Size": "6 Pens (0.05, 0.1, 0.3, 0.5, 0.8, Brush)",
-      "Ink": "Waterproof Acid-Free Black Pigment",
+      "Count": "6 Precision Pens",
       "Origin": "Made in Japan"
     },
     "tags": [
-      "Pens",
       "Fineliners",
-      "Drawing",
-      "Art"
+      "Pens",
+      "Drawing"
     ]
   },
   {
-    "id": "offcut-1",
-    "name": "Raw Hem Boxy Overshirt",
-    "slug": "offcut-raw-hem-boxy-overshirt",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "Part of the Offcut limited-run collection. Heavyweight distressed charcoal canvas cut with drop shoulders, frayed raw hem, and matte black industrial snaps.",
+    "id": "stn-12",
+    "name": "Solid American Black Walnut Desk Catchall & Dock",
+    "slug": "walnut-desk-catchall-dock",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Desk Accessories",
+    "description": "CNC-carved solid American walnut valet organizer featuring sculpted pen grooves, magnetic paperclip well, and phone stand slot.",
     "details": [
-      "100% 14oz Distressed cotton duck canvas",
-      "Raw unfinished fray hem",
-      "Industrial matte black snaps",
-      "Signature gothic Offcut locker loop"
+      "100% Solid Kiln-Dried Black Walnut",
+      "Natural cork underside pad",
+      "Fits phones up to 12mm thick with case"
     ],
-    "price": 15490,
-    "originalPrice": 18990,
-    "rating": 4.9,
-    "reviewCount": 48,
-    "images": [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=1200&q=90",
-      "https://images.unsplash.com/photo-1509967419530-da38b4704bc6?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 5,
-    "featured": true,
-    "bestseller": true,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Offcut Drop 01",
-      "Cut": "Boxy Dropped Shoulder",
-      "Origin": "Hand-finished in limited batch of 50"
-    },
-    "tags": [
-      "Offcut",
-      "Streetwear",
-      "Limited Run",
-      "Exclusive"
-    ]
-  },
-  {
-    "id": "offcut-2",
-    "name": "Heavyweight Loopback Hoodie",
-    "slug": "offcut-heavyweight-loopback-hoodie",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "500 GSM custom loopback fleece engineered for the ultimate drape. Wide double-layered hood without strings, articulated sleeve darts, and tonal ribbing.",
-    "details": [
-      "500 GSM ultra-heavy combed cotton fleece",
-      "Stringless structured hood",
-      "Articulated elbow pleats",
-      "Pre-washed with volcanic pumice stone"
-    ],
-    "price": 11490,
-    "originalPrice": 14200,
-    "rating": 5,
-    "reviewCount": 62,
-    "images": [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=1200&q=90",
-      "https://images.unsplash.com/photo-1556905055-8f358a7a47b2?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 7,
-    "featured": true,
-    "bestseller": true,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Offcut Drop 01",
-      "Weight": "500 GSM Fleece",
-      "Fit": "Oversized Boxy"
-    },
-    "tags": [
-      "Offcut",
-      "Streetwear",
-      "Hoodie",
-      "Limited Run"
-    ]
-  },
-  {
-    "id": "offcut-3",
-    "name": "Double-Pleat Wide Leg Trouser",
-    "slug": "offcut-double-pleat-wide-leg-trouser",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "Voluminous skate-tailored trousers in washed black gabardine. Deep forward pleats create an effortless drape over chunky footwear.",
-    "details": [
-      "Heavy cotton gabardine with soft enzyme wash",
-      "Double front forward pleats",
-      "Internal drawstring waistband with exterior belt loops",
-      "Deep slash pockets and hidden coin pocket"
-    ],
-    "price": 17990,
-    "originalPrice": 21500,
-    "rating": 4.8,
-    "reviewCount": 39,
-    "images": [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=1200&q=90",
-      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 4,
-    "featured": true,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Offcut Drop 01",
-      "Rise": "High Rise",
-      "Leg": "Ultra-wide Straight"
-    },
-    "tags": [
-      "Offcut",
-      "Streetwear",
-      "Trousers",
-      "Limited Run"
-    ]
-  },
-  {
-    "id": "offcut-4",
-    "name": "Distressed Denim Chore Jacket",
-    "slug": "offcut-distressed-denim-chore-jacket",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "14.5 oz Japanese selvedge denim treated with hand-distressed abrasions and natural sun fading. Four patch pockets with contrast bartack reinforcement.",
-    "details": [
-      "14.5 oz Okayama selvedge denim",
-      "Hand-finished abrasions and sun fade",
-      "Chore workwear quad-pocket configuration",
-      "Custom blackened copper rivets"
-    ],
-    "price": 24990,
-    "originalPrice": 29500,
-    "rating": 4.9,
-    "reviewCount": 31,
-    "images": [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=1200&q=90",
-      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 3,
-    "featured": true,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Offcut Drop 01",
-      "Fabric": "14.5oz Okayama Selvedge"
-    },
-    "tags": [
-      "Offcut",
-      "Streetwear",
-      "Denim",
-      "Chore"
-    ]
-  },
-  {
-    "id": "offcut-5",
-    "name": "Acid Wash Graphic Tee",
-    "slug": "offcut-acid-wash-graphic-tee",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "300 GSM combed cotton blank featuring mineral acid wash and subtle fractured typographic print on the reverse. Drop-shoulder cut.",
-    "details": [
-      "300 GSM Heavy single jersey",
-      "Mineral acid washed finish",
-      "Thick 1.5\" ribbed collar",
-      "Discharge screenprinted graphics"
-    ],
-    "price": 6990,
-    "originalPrice": 8500,
+    "price": 2499,
+    "originalPrice": 3299,
     "rating": 4.9,
     "reviewCount": 88,
     "images": [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=1200&q=90",
-      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 12,
-    "featured": true,
-    "bestseller": true,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Offcut Drop 01",
-      "Fit": "Boxy Skate Fit"
-    },
-    "tags": [
-      "Offcut",
-      "Streetwear",
-      "Graphic Tee"
-    ]
-  },
-  {
-    "id": "offcut-6",
-    "name": "Waxed Cotton Bomber",
-    "slug": "offcut-waxed-cotton-bomber",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "Weather-resistant Scottish waxed cotton outer with insulated diamond-quilted cupro lining. Chunky 2-way industrial zipper.",
-    "details": [
-      "Scottish waxed canvas outer shell",
-      "Diamond-quilted thermal insulation",
-      "Heavy two-way antique silver zipper",
-      "Ribbed wool collar, cuffs, and hem"
-    ],
-    "price": 21490,
-    "originalPrice": 26000,
-    "rating": 4.8,
-    "reviewCount": 27,
-    "images": [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=1200&q=90",
-      "https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 4,
-    "featured": true,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Offcut Drop 01",
-      "Shell": "Scottish Waxed Cotton"
-    },
-    "tags": [
-      "Offcut",
-      "Bomber",
-      "Waxed",
-      "Outerwear"
-    ]
-  },
-  {
-    "id": "offcut-7",
-    "name": "Ribbed Wool Knit Beanie & Zip",
-    "slug": "offcut-ribbed-wool-knit-beanie-zip",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "Heavyweight half-zip sweater spun from boiled Shetland wool. High funnel neck with brushed silver ring pull.",
-    "details": [
-      "100% Pure Shetland Wool",
-      "Ring pull metal zipper",
-      "Oversized ribbed cuffs and waistband",
-      "Naturally water-repellent yarn"
-    ],
-    "price": 14290,
-    "originalPrice": 17500,
-    "rating": 4.9,
-    "reviewCount": 45,
-    "images": [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=1200&q=90",
-      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 6,
-    "featured": true,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Offcut Drop 01",
-      "Knit": "Heavy Half-Zip Funnel"
-    },
-    "tags": [
-      "Offcut",
-      "Knitwear",
-      "Shetland"
-    ]
-  },
-  {
-    "id": "offcut-8",
-    "name": "Thermal Waffle Longsleeve",
-    "slug": "offcut-thermal-waffle-longsleeve",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "Layering essential knit from 350 GSM thermal honeycomb waffle cotton. Extended thumbhole cuffs and curved raw hem.",
-    "details": [
-      "350 GSM Honeycomb waffle knit",
-      "Thumbhole cuff detail",
-      "Overlock contrast seam stitching",
-      "Pre-shrunk garment dyed"
-    ],
-    "price": 7790,
-    "originalPrice": 9500,
-    "rating": 4.7,
-    "reviewCount": 56,
-    "images": [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=1200&q=90",
-      "https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80"
     ],
     "stock": 14,
-    "featured": true,
+    "featured": false,
     "bestseller": true,
-    "isNew": true,
+    "isNew": false,
     "specifications": {
-      "Collection": "Offcut Drop 01",
-      "Fabric": "350 GSM Thermal Cotton"
+      "Dimensions": "30 × 12 × 2.5 cm",
+      "Material": "Solid Walnut"
     },
     "tags": [
-      "Offcut",
-      "Thermal",
-      "Streetwear"
+      "Walnut",
+      "Desk Accessories",
+      "Organizer"
     ]
   },
   {
-    "id": "offcut-9",
-    "name": "Structured Trench Coat",
-    "slug": "offcut-structured-trench-coat",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "An oversized avant-garde trench with exaggerated raglan shoulders and sweeping calf-length cut. Deep storm flap and raw hardware.",
+    "id": "stn-13",
+    "name": "300 GSM Cold-Press 100% Cotton Watercolor Pad",
+    "slug": "cold-press-cotton-watercolor-pad",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Art Supplies",
+    "description": "Four-sided gummed watercolor block bound with mould-made 300 GSM 100% pure cotton rag sheets that stay drum-flat even under heavy washes.",
     "details": [
-      "Heavy cotton twill gabardine (420 GSM)",
-      "Extended storm flap and collar storm latch",
-      "Detachable utility buckle belt",
-      "Unlined interior with taped contrast seams"
+      "20 Sheets of 300 GSM 100% Cotton Rag",
+      "4-side glue block eliminates stretching tape",
+      "Acid-free & archival pH neutral"
     ],
-    "price": 19990,
-    "originalPrice": 24000,
-    "rating": 5,
-    "reviewCount": 38,
+    "price": 1499,
+    "originalPrice": 1899,
+    "rating": 4.9,
+    "reviewCount": 95,
     "images": [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=1200&q=90",
-      "https://images.unsplash.com/photo-1544441893-675973e31985?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 5,
-    "featured": true,
+    "stock": 22,
+    "featured": false,
     "bestseller": false,
     "isNew": true,
     "specifications": {
-      "Collection": "Offcut Drop 01",
-      "Length": "Calf Length (124cm)"
+      "Size": "26 × 36 cm",
+      "Weight": "300 GSM Cotton"
     },
     "tags": [
-      "Offcut",
-      "Trench",
-      "Avant-Garde"
+      "Art Supplies",
+      "Watercolor",
+      "Cotton Paper"
     ]
   },
   {
-    "id": "offcut-10",
-    "name": "Vintage Tint Relaxed Denim",
-    "slug": "offcut-vintage-tint-relaxed-denim",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Streetwear",
-    "description": "13 oz rigid denim washed with subtle dirty green-tint patina. Relaxed straight silhouette designed to drape over boots and sneakers.",
+    "id": "stn-14",
+    "name": "Designers Opaque Matte Gouache Paint Set (18 Tubes)",
+    "slug": "designers-matte-gouache-set-18",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Art Supplies",
+    "description": "High-pigment velvety matte artist gouache engineered for crisp flat graphic washes, architectural renderings, and illustration.",
     "details": [
-      "13 oz 100% Cotton rigid denim",
-      "Vintage dirty tint wash treatment",
-      "Custom shank buttons and reinforced coin pocket",
-      "Clean straight leg fit"
+      "18 × 12ml Aluminum Tubes in balanced earthy palette",
+      "Velvety lightfast matte dry-down",
+      "Reactivates smoothly on ceramic palette"
     ],
-    "price": 12990,
-    "originalPrice": 16000,
+    "price": 2299,
+    "originalPrice": 2899,
     "rating": 4.8,
-    "reviewCount": 44,
+    "reviewCount": 68,
     "images": [
-      "https://images.higgs.ai/?default=1&output=webp&url=https%3A%2F%2Fd8j0ntlcm91z4.cloudfront.net%2Fuser_38xzZboKViGWJOttwIXH07lWA1P%2Fhf_20261107_130252_7b1b8485-d5c5-440c-8921-f5ae01054c6a.png&w=1200&q=90",
-      "https://images.unsplash.com/photo-1541099649105-f69ad21f3246?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1589829085413-56de8ae18c73?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 8,
-    "featured": true,
-    "bestseller": true,
+    "stock": 15,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Tubes": "18 Colors (12ml)",
+      "Finish": "Opaque Matte"
+    },
+    "tags": [
+      "Gouache",
+      "Art Supplies",
+      "Illustration"
+    ]
+  },
+  {
+    "id": "stn-15",
+    "name": "Hand-Forged High-Carbon Tailor & Studio Shears",
+    "slug": "hand-forged-high-carbon-studio-shears",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Desk Accessories",
+    "description": "Black-oxide finished Japanese high-carbon steel scissors balanced to glide through thick card stock, fabric, and linen threads.",
+    "details": [
+      "Razor-sharp Blue Paper Carbon Steel blades",
+      "Ergonomic matte-enamel asymmetrical handles",
+      "Fitted suede protective blade sheath"
+    ],
+    "price": 1999,
+    "originalPrice": 2599,
+    "rating": 4.9,
+    "reviewCount": 74,
+    "images": [
+      "https://images.unsplash.com/photo-1511467687858-23d96c32e4ae?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 12,
+    "featured": false,
+    "bestseller": false,
     "isNew": true,
     "specifications": {
-      "Collection": "Offcut Drop 01",
-      "Wash": "Vintage Tinted Indigo"
+      "Length": "20 cm / 8 inches",
+      "Blade": "High-Carbon Steel"
     },
     "tags": [
-      "Offcut",
-      "Denim",
-      "Jeans",
-      "Streetwear"
+      "Scissors",
+      "Desk Accessories",
+      "Craft"
     ]
   },
   {
-    "id": "maison-t1",
-    "name": "Maison Silk Bias Camisole",
-    "slug": "maison-silk-bias-camisole",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Shirts",
-    "description": "Featured in the Maison Edit Lookbook. Pure silk charmeuse cut on the bias with delicate rouleau straps and subtle cowl front.",
+    "id": "stn-16",
+    "name": "Monthly & Weekly Project Desk Pad Calendar (A3)",
+    "slug": "monthly-weekly-project-desk-pad-a3",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Planners",
+    "description": "52 tear-off undated weekly & priority matrix sheets printed on thick 110 GSM recycled ivory cartridge paper with rigid backing board.",
     "details": [
-      "100% Grade 6A Mulberry Silk",
-      "Bias cut for fluid drape",
-      "Adjustable micro straps"
+      "52 Tear-off weekly master spreads",
+      "Dedicated Pomodoro focus grid & habit tracker",
+      "No glare natural cream uncoated paper"
     ],
-    "price": 14900,
-    "originalPrice": 18000,
+    "price": 799,
+    "originalPrice": 1099,
+    "rating": 4.7,
+    "reviewCount": 164,
+    "images": [
+      "https://images.unsplash.com/photo-1506784983877-45594efa4cbe?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 38,
+    "featured": false,
+    "bestseller": true,
+    "isNew": false,
+    "specifications": {
+      "Size": "A3 Landscape (420 × 297 mm)",
+      "Sheets": "52 Sheets"
+    },
+    "tags": [
+      "Planner",
+      "Desk Pad",
+      "Under 999"
+    ]
+  },
+  {
+    "id": "stn-17",
+    "name": "Japanese Washi Pattern & Grid Tape Box (12 Rolls)",
+    "slug": "japanese-washi-grid-tape-box",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Art Supplies",
+    "description": "Curated stationery box of 12 muted minimalist rice-paper masking tapes in architectural grids, botanic sketches, and solid neutral tones.",
+    "details": [
+      "Translucent mulberry paper washi adhesive",
+      "Repositionable with zero paper tearing",
+      "15 mm × 10m per roll (12 rolls)"
+    ],
+    "price": 949,
+    "originalPrice": 1299,
+    "rating": 4.8,
+    "reviewCount": 118,
+    "images": [
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1513519245088-0e12902e5a38?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "stock": 30,
+    "featured": false,
+    "bestseller": false,
+    "isNew": false,
+    "specifications": {
+      "Quantity": "12 Rolls",
+      "Origin": "Kurashiki, Japan"
+    },
+    "tags": [
+      "Washi Tape",
+      "Art Supplies",
+      "Under 999"
+    ]
+  },
+  {
+    "id": "stn-18",
+    "name": "Turned Brass Wax Seal Stamp & Sealing Wax Kit",
+    "slug": "turned-brass-wax-seal-kit",
+    "category": "stationery",
+    "categoryName": "Stationery",
+    "subcategory": "Notebooks",
+    "description": "Weighted turned-brass seal stamp engraved with an olive branch emblem, boxed with three sticks of burgundy and sage sealing wax.",
+    "details": [
+      "Solid lathe-turned architectural brass head",
+      "Removable oiled rosewood handle",
+      "Includes 3 non-cracking flexible wax sticks"
+    ],
+    "price": 1799,
+    "originalPrice": 2299,
     "rating": 4.9,
     "reviewCount": 54,
     "images": [
-      "https://images.unsplash.com/photo-1566174053879-31528523f8ae?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1000&q=80"
+      "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?auto=format&fit=crop&w=1000&q=80"
     ],
-    "stock": 9,
-    "featured": true,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Top"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Silk",
-      "Luxury"
-    ]
-  },
-  {
-    "id": "maison-t2",
-    "name": "Maison Oversized Cashmere Crew",
-    "slug": "maison-oversized-cashmere-crew",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Knitwear",
-    "description": "Pure 4-ply Mongolian cashmere spun with exceptional loft and warmth. Relaxed silhouette with deep ribbed cuffs.",
-    "details": [
-      "100% Mongolian Cashmere",
-      "4-ply soft knit",
-      "Ribbed crew collar and cuffs"
-    ],
-    "price": 26500,
-    "originalPrice": 32000,
-    "rating": 5,
-    "reviewCount": 42,
-    "images": [
-      "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 7,
-    "featured": true,
-    "bestseller": true,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Top"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Cashmere",
-      "Knitwear"
-    ]
-  },
-  {
-    "id": "maison-t3",
-    "name": "Maison Structured Poplin Shirt",
-    "slug": "maison-structured-poplin-shirt",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Shirts",
-    "description": "High-twist crisp organic cotton poplin tailored with an architectural collar and clean French placket.",
-    "details": [
-      "100% Organic Cotton Poplin",
-      "Concealed button placket",
-      "Elongated two-button cuffs"
-    ],
-    "price": 17200,
-    "originalPrice": 21000,
-    "rating": 4.8,
-    "reviewCount": 38,
-    "images": [
-      "https://images.unsplash.com/photo-1603252109303-a151d84b7012?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 12,
+    "stock": 16,
     "featured": false,
     "bestseller": false,
     "isNew": true,
     "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Top"
+      "Seal Diameter": "25 mm Botanical",
+      "Material": "Solid Brass & Rosewood"
     },
     "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Poplin",
-      "Shirt"
-    ]
-  },
-  {
-    "id": "maison-k1",
-    "name": "Maison Fluid Satin Midi Skirt",
-    "slug": "maison-fluid-satin-midi-skirt",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Dresses",
-    "description": "Heavy silk-blend satin cut on the bias for a liquid-like silhouette that catches light as you move.",
-    "details": [
-      "Heavyweight silk-satin blend",
-      "Elasticated concealed waistband",
-      "Midi length"
-    ],
-    "price": 19800,
-    "originalPrice": 24000,
-    "rating": 4.9,
-    "reviewCount": 67,
-    "images": [
-      "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1551163943-3f6a855d1153?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 10,
-    "featured": true,
-    "bestseller": true,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Skirt"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Satin",
-      "Skirt"
-    ]
-  },
-  {
-    "id": "maison-k2",
-    "name": "Maison Tailored Wool Mini Skirt",
-    "slug": "maison-tailored-wool-mini-skirt",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Dresses",
-    "description": "Structured A-line mini skirt crafted from lightweight virgin wool crepe with clean darted waist.",
-    "details": [
-      "100% Virgin Wool Crepe",
-      "Full cupro lining",
-      "Concealed back zip"
-    ],
-    "price": 15600,
-    "originalPrice": 19000,
-    "rating": 4.7,
-    "reviewCount": 32,
-    "images": [
-      "https://images.unsplash.com/photo-1506629082955-511b1aa562c8?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 8,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Skirt"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Wool",
-      "Mini Skirt"
-    ]
-  },
-  {
-    "id": "maison-k3",
-    "name": "Maison Pleated Column Skirt",
-    "slug": "maison-pleated-column-skirt",
-    "category": "fashion",
-    "categoryName": "Fashion",
-    "subcategory": "Dresses",
-    "description": "Sharp accordion knife pleats in a sleek straight column silhouette. Hits at the lower calf.",
-    "details": [
-      "Heat-set permanent knife pleats",
-      "Side seam invisible zip",
-      "Fluid movement"
-    ],
-    "price": 21400,
-    "originalPrice": 26000,
-    "rating": 4.9,
-    "reviewCount": 45,
-    "images": [
-      "https://images.unsplash.com/photo-1583496661160-fb5886a0aaaa?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1515372039744-b8f02a3ae446?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 6,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Skirt"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Pleats",
-      "Column"
-    ]
-  },
-  {
-    "id": "maison-s1",
-    "name": "Maison Leather Ankle Boots",
-    "slug": "maison-leather-ankle-boots",
-    "category": "accessories",
-    "categoryName": "Accessories",
-    "subcategory": "Leather Goods",
-    "description": "Supple Italian nappa leather ankle boots with sleek square toe and sculpted 55mm block heel.",
-    "details": [
-      "100% Italian Nappa Leather",
-      "55mm leather-wrapped heel",
-      "Interior ankle zipper"
-    ],
-    "price": 31200,
-    "originalPrice": 38000,
-    "rating": 4.9,
-    "reviewCount": 52,
-    "images": [
-      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 7,
-    "featured": true,
-    "bestseller": true,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Shoes"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Boots",
-      "Footwear"
-    ]
-  },
-  {
-    "id": "maison-s2",
-    "name": "Maison Minimal Strappy Sandals",
-    "slug": "maison-minimal-strappy-sandals",
-    "category": "accessories",
-    "categoryName": "Accessories",
-    "subcategory": "Leather Goods",
-    "description": "Whisper-thin leather rouleau straps with delicate ankle buckle and cushioned footbed.",
-    "details": [
-      "Genuine calfskin straps",
-      "Lightly padded leather insole",
-      "45mm kitten heel"
-    ],
-    "price": 23800,
-    "originalPrice": 29000,
-    "rating": 4.8,
-    "reviewCount": 40,
-    "images": [
-      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 9,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Shoes"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Sandals",
-      "Heels"
-    ]
-  },
-  {
-    "id": "maison-s3",
-    "name": "Maison Sculptural Kitten Heels",
-    "slug": "maison-sculptural-kitten-heels",
-    "category": "accessories",
-    "categoryName": "Accessories",
-    "subcategory": "Leather Goods",
-    "description": "Pointed toe pumps with an architecturally curved metal-core kitten heel.",
-    "details": [
-      "Glazed box calf leather",
-      "Pointed toe silhouette",
-      "40mm curved heel"
-    ],
-    "price": 27900,
-    "originalPrice": 34000,
-    "rating": 4.9,
-    "reviewCount": 36,
-    "images": [
-      "https://images.unsplash.com/photo-1543163521-1bf539c55dd2?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1595950653106-6c9ebd614d3a?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 5,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Shoes"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Kitten Heels",
-      "Pumps"
-    ]
-  },
-  {
-    "id": "maison-g1",
-    "name": "Maison Calfskin Shoulder Bag",
-    "slug": "maison-calfskin-shoulder-bag",
-    "category": "accessories",
-    "categoryName": "Accessories",
-    "subcategory": "Bags",
-    "description": "Curved baguette shoulder bag in silky calfskin with magnetic flap closure and custom brass buckle.",
-    "details": [
-      "Full grain smooth calfskin",
-      "Microfiber faux-suede lining",
-      "Adjustable shoulder strap"
-    ],
-    "price": 36900,
-    "originalPrice": 45000,
-    "rating": 5,
-    "reviewCount": 61,
-    "images": [
-      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 6,
-    "featured": true,
-    "bestseller": true,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Bag"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Bag",
-      "Calfskin"
-    ]
-  },
-  {
-    "id": "maison-g2",
-    "name": "Maison Woven Leather Clutch",
-    "slug": "maison-woven-leather-clutch",
-    "category": "accessories",
-    "categoryName": "Accessories",
-    "subcategory": "Bags",
-    "description": "Hand-woven strips of nappa leather in an oversized soft pillow clutch with magnetic frame.",
-    "details": [
-      "100% Hand-woven Nappa Leather",
-      "Magnetic frame top closure",
-      "Detachable delicate chain strap"
-    ],
-    "price": 25400,
-    "originalPrice": 31000,
-    "rating": 4.8,
-    "reviewCount": 29,
-    "images": [
-      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 8,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Bag"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Clutch",
-      "Woven"
-    ]
-  },
-  {
-    "id": "maison-g3",
-    "name": "Maison Structured Crossbody",
-    "slug": "maison-structured-crossbody",
-    "category": "accessories",
-    "categoryName": "Accessories",
-    "subcategory": "Bags",
-    "description": "Boxy geometric crossbody with accordion compartments and lock closure in brushed gold.",
-    "details": [
-      "Firm palmellato grain leather",
-      "Three interior divided compartments",
-      "Adjustable crossbody strap"
-    ],
-    "price": 32000,
-    "originalPrice": 39000,
-    "rating": 4.9,
-    "reviewCount": 44,
-    "images": [
-      "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?auto=format&fit=crop&w=1000&q=80",
-      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=1000&q=80"
-    ],
-    "stock": 7,
-    "featured": false,
-    "bestseller": false,
-    "isNew": true,
-    "specifications": {
-      "Collection": "Maison Edit",
-      "Type": "Bag"
-    },
-    "tags": [
-      "Maison Edit",
-      "Try-On",
-      "Crossbody",
-      "Structured"
+      "Wax Seal",
+      "Letter Writing",
+      "Gift"
     ]
   }
 ];

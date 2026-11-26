@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import { CheckCircle2, AlertCircle, Info, X, ShoppingBag } from 'lucide-react';
 import { useToastStore } from '../store/toastStore';
 import { formatPrice } from '../utils/formatPrice';
+import ProductMedia from './ProductMedia';
 
 export default function Toast() {
   const { toasts, removeToast } = useToastStore();
@@ -59,11 +60,7 @@ export default function Toast() {
                     flexShrink: 0
                   }}
                 >
-                  <img
-                    src={toast.product.images?.[0] || toast.product.image}
-                    alt={toast.product.name}
-                    style={{ width: '100%', height: '100%', objectFit: 'cover' }}
-                  />
+                  <ProductMedia product={toast.product} alt={toast.product.name} />
                 </div>
               ) : (
                 <div
